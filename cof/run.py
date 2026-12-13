@@ -11,6 +11,40 @@ from .data import KST, log
 OUT = os.path.join(os.path.dirname(__file__), "..", "docs", "data")
 
 
+def _num(x):
+    try:
+        x = float(x)
+        return None if x != x else x
+    except Exception:
+        return None
+
+
+def chart_series(panel, t):
+    """차트용 일봉: [{t, o, h, l, c, v(거래대금)}]"""
+    out = []
+    for d in panel["close"].index:
+        row = {k: _num(panel[col].at[d, t]) if t in panel[col].columns else None
+               for k, col in (("o", "open"), ("h", "high"), ("l", "low"), ("c", "close"), ("v", "value"))}
+        if not row["c"] or not row["h"] or not row["l"]:
+            continue  # 거래정지·상장 전
+        row["o"] = row["o"] or row["c"]
+        row["t"] = f"{d[:4]}-{d[4:6]}-{d[6:]}"
+        out.append(row)
+    return out
+
+
+def flow_series(flow):
+    """외국인·기관 일별 순매수(억원)"""
+    if flow is None or flow.empty:
+        return []
+    out = []
+    for d, r in flow.tail(C.SWING_FLOW_DAYS).iterrows():
+        ds = d.strftime("%Y-%m-%d") if hasattr(d, "strftime") else str(d)[:10]
+        out.append({"t": ds, "f": round((_num(r["foreign"]) or 0) / 1e8, 1),
+                    "i": round((_num(r["inst"]) or 0) / 1e8, 1)})
+    return out
+
+
 def main():
     t0 = time.time()
     day = os.environ.get("COF_DATE") or data.latest_business_day()
@@ -23,17 +57,21 @@ def main():
     log("engine", f"후보 {len(cands)}종목")
 
     secs = data.sectors(day)
-    flows = {}
+    flows, raw = {}, {}
     start = days[-C.SWING_FLOW_DAYS]
     for t in cands:
-        flows[t] = engine.flow_stats(data.investor_flow(t, start, day))
+        raw[t] = data.investor_flow(t, start, day)
+        flows[t] = engine.flow_stats(raw[t])
         time.sleep(0.2)
     picks = engine.judge(ind, flows, secs)
     for p in picks:
         p["name"] = nm.get(p["ticker"], p["ticker"])
+        p["chart"] = chart_series(panel, p["ticker"])
+        p["flow_series"] = flow_series(raw.get(p["ticker"]))
         p["news"] = news.fetch(p["name"], C.NEWS_PER_STOCK)
         log("news", f"{p['name']} {len(p['news'])}건")
     scenario.build(picks, log)
+    picks.sort(key=lambda p: (-(p.get("scenario") or {}).get("up", 0), -(p["value"] or 0)))  # 상승 점수 높은 순
 
     result = {
         "date": day,

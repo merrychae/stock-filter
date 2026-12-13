@@ -48,6 +48,7 @@ def market_panel(days):
 
     return {
         "days": days,
+        "open": pivot("시가"),
         "close": pivot("종가"),
         "high": pivot("고가"),
         "low": pivot("저가"),

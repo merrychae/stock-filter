@@ -18,14 +18,15 @@ def fetch(name, limit=5):
         root = ET.fromstring(r.content)
     except Exception:
         return []
-    items = []
+    items, seen = [], set()
     for it in root.iter("item"):
         title = (it.findtext("title") or "").strip()
         src = (it.findtext("source") or "").strip()
         if src and title.endswith(" - " + src):
             title = title[: -len(src) - 3]
-        if name not in title:
+        if name not in title or title in seen:
             continue
+        seen.add(title)
         try:
             date = parsedate_to_datetime(it.findtext("pubDate")).astimezone().strftime("%m-%d")
         except Exception:
