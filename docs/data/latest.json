@@ -1,6 +1,6 @@
 {
  "date": "20261211",
- "generated_at": "2026-12-13 23:50",
+ "generated_at": "2026-12-14 06:31",
  "criteria": {
   "단타": "거래대금 x3 · +5~25% · CLV 0.6 · 당일+전일 수급 · 테마 동반 (4/5 이상)",
   "스윙": "순매수일 60% · 누적 양수 · 정배열 · 이격 0~20%"
@@ -1312,6 +1312,12 @@
    ],
    "news": [
     {
+     "date": "12-13",
+     "title": "검찰, ‘지분고가 매입 의혹’ 현대오토에버 등 압수수색",
+     "source": "JTBC",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KdHgtN1JsV2F4U3VCYTFfYWxaNFdKNF9mQkMtOERvR2FVN2hkbFluQ0pNdEszYV82c29odjg2MGtXRUdXMlo1MnBBRjJIeWV4bmlndA?oc=5"
+    },
+    {
      "date": "12-11",
      "title": "1653억 GPU 서버 공급 맡은 현대오토에버, AI 운영사업 본격 시동",
      "source": "한스경제",
@@ -1319,7 +1325,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-11 1653억 GPU 서버 공급 맡은 현대오토에버, AI 운영사업 본격 시동",
+    "재료": "12-13 검찰, ‘지분고가 매입 의혹’ 현대오토에버 등 압수수색 / 12-11 1653억 GPU 서버 공급 맡은 현대오토에버, AI 운영사업 본격 시동",
     "자금": "외국인 20일 중 5일 순매수, 누적 -437.0억, 당일 -131.1억 · 기관 당일 +117.4억, 누적 +1,401.9억",
     "위치": "20일선 대비 +18.0%, 거래대금 평소 1.2배, 고가 대비 밀린 마감",
     "up": 70,
@@ -1975,12 +1981,6 @@
    ],
    "news": [
     {
-     "date": "12-10",
-     "title": "'신약개발 공장화' 내건 프로티나, 잇단 계약에 수익화 탄력",
-     "source": "히트뉴스",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xU2M1a21xM1dPbmdoUW5zdEhINnBiTVFnN09RVkpjeVh4ZEgtVUx1RnhZQ1k2NmdmSk90Wlp3M281b2hlZ21hVS13NTlFelR6aHktVDROQW1UckN5WTljczByQlJGcjdzSnA4?oc=5"
-    },
-    {
      "date": "12-11",
      "title": "[장중수급포착] 프로티나, 외국인/기관 동시 순매수… 주가 +2.23%",
      "source": "뉴스핌",
@@ -1988,7 +1988,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-10 '신약개발 공장화' 내건 프로티나, 잇단 계약에 수익화 탄력 / 12-11 [장중수급포착] 프로티나, 외국인/기관 동시 순매수… 주가 +2.23%",
+    "재료": "12-11 [장중수급포착] 프로티나, 외국인/기관 동시 순매수… 주가 +2.23%",
     "자금": "외국인 20일 중 11일 순매수, 누적 +22.0억, 당일 +2.4억 · 기관 당일 +3.9억, 누적 +248.9억",
     "위치": "20일선 대비 +6.4%, 거래대금 평소 1.1배, 고가 대비 밀린 마감",
     "up": 70,
@@ -3298,40 +3298,9 @@
      "i": -0.9
     }
    ],
-   "news": [
-    {
-     "date": "12-11",
-     "title": "HLB이노베이션 CAR-T, ASH 주목 연구 6위 선정",
-     "source": "데일리팜",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80WTVXaFVkeHNDamE3WEdoRzlSdTdGZ3BtblV3R01DaVhhUmtRTnlXV3BfNzJzQU5sZElXMmFHamEzMlRRTHFuQkhCa09fS3piZmZzRjJ3?oc=5"
-    },
-    {
-     "date": "12-11",
-     "title": "HLB이노베이션, 美 림프종 권위자 선정 ‘ASH 주목 연구 톱10’",
-     "source": "메드월드뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PSjgyYTh1VXo0d0hHTHNpdmZoTGdfMGtKUm1jNlRlNDZKc2JKUXRpOXRHSk9hTmJWM2xvNnJ3VHlndk9mZ2hlX0QyQ2M1VjRFNkpfc1VCMXJUYWRPNVdVTzhGWThHd3BFb3BwTVp3?oc=5"
-    },
-    {
-     "date": "12-11",
-     "title": "HLB이노베이션, 美 ASH서 차세대 CAR-T 임상 구두 발표…유효성·안전성 주목",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12WGs0YjNnWnQ4RTd0Q0VpVGdrVGRwQ1R2RHRQODVrcThLbjJ0Qkd1VmR5cUdodGhEU1k1cDdFNmJWNFRsWXF4Y1A5Y1NJWTVoYjJ1VjVGOFdZejNj?oc=5"
-    },
-    {
-     "date": "12-10",
-     "title": "HLB이노베이션, CAR-T 치료제 미국혈액암학회 10대 연구 선정",
-     "source": "한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12WVl5bEV4M3BqNzl6T1BIZWtoWTUzRFlnaHY1cUNIUnlNTVltWU5iUGctd0xxQVVpSUpkaDJjMlNScEhuMUdheUlVcDUyWWx4RXlISmRqdEM1Zw?oc=5"
-    },
-    {
-     "date": "12-10",
-     "title": "HLB이노베이션 CAR-T 치료제, 美 혈액암 전문가 주목 연구 선정",
-     "source": "뉴스1",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15VEJQMTU3TUJNNjc1Vm1nUUZ6RWp0TnM1V2tmSFBIU2wxbHpnam8tYzB2NTZlUkhCUHA4VVJMbXpXbFpYekRVMFF1OUdmc09LcG5ZN0tLcG1neWtCdkhNNw?oc=5"
-    }
-   ],
+   "news": [],
    "scenario": {
-    "재료": "12-11 HLB이노베이션 CAR-T, ASH 주목 연구 6위 선정 / 12-11 HLB이노베이션, 美 림프종 권위자 선정 ‘ASH 주목 연구 톱10’ / 12-11 HLB이노베이션, 美 ASH서 차세대 CAR-T 임상 구두 발표…유효성·안전성 주목",
+    "재료": "직접 재료 기사 없음",
     "자금": "외국인 20일 중 12일 순매수, 누적 +39.7억, 당일 -4.4억 · 기관 당일 -0.9억, 누적 +44.9억",
     "위치": "20일선 대비 +17.1%, 거래대금 평소 1.1배, 고가 대비 밀린 마감",
     "up": 70,
@@ -3999,6 +3968,12 @@
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hVWNWYjg2aWVaTXhGV0Q3R0p6SkhocjFsM3lLTUpMWFk5RmxTbWZrSnY3ZGVRS2VWVC1IU3NUUUFwQkdFczh1aXV5MUtEUUdmbXRnZUQ4eW0weU3SAWBBVV95cUxQWFhTSE53ak9KNF9LSTdDQzJfNXE4enlLams5aEJ4LW9uVEhQRWtkVndjWVJ3Qm5RZmdUVGl5Q3pDZU00U1ZxX1dES3V2VVd0Zk9RVDd2U3V0M0kwNXVaWnM?oc=5"
     },
     {
+     "date": "12-13",
+     "title": "메탈리카X스피어13 The Memory Remains",
+     "source": "브런치",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5lb3FicU9OMHQ1c0xTNXpaNjNYX25kYy1yUGNnSzdSdFNVSGlwaGRQcHVPUlVwZ0ZoOEVTTUpfaTl2YWNGTmpKb1VRUQ?oc=5"
+    },
+    {
      "date": "12-11",
      "title": "유스피어, 기안84 기획·소연 곡 '사랑타령' 25일 발매…'기안가요제'서 첫선",
      "source": "뉴시스",
@@ -4009,16 +3984,10 @@
      "title": "기안84가 기획한 유스피어 신곡, 크리스마스에 베일 벗는다…‘사랑타령’ 25일 발매",
      "source": "알파경제",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pMkY4SVc3M1VGZmlpLUZSUi1uaVdtdkNfWmJibzhVUEtoMXJWOFNYaW5raWt1OUhWS01BSWlTalNaeVBxeC1zMUtySVl2aGp6eDV3UkZwTHdJZFN5ZlBpMDZNaDRLemYtb181blFB?oc=5"
-    },
-    {
-     "date": "12-11",
-     "title": "유스피어, 25일 신곡 '사랑타령' 발매…'기안가요제'에서 최초 공개",
-     "source": "뉴스1",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FSnc0X1ZZTnZVY1FhQjg2MVBDQjNnQmJfU2JqRHl5bGVod0ZTMm85ck01M09kYjlsTHA5R0tRbEhkV0QyT3c5Y0NSUUkxV2RVTFBpMldrcw?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-11 유스피어, 신곡 ‘사랑타령’ 25일 발매…‘기안가요제’서 무대 첫 공개 / 12-11 [가요소식] 유스피어, 기안84 기획 신곡 '사랑타령' 발표 / 12-11 유스피어, 기안84 기획·소연 곡 '사랑타령' 25일 발매…'기안가요제'서 첫선",
+    "재료": "12-11 유스피어, 신곡 ‘사랑타령’ 25일 발매…‘기안가요제’서 무대 첫 공개 / 12-11 [가요소식] 유스피어, 기안84 기획 신곡 '사랑타령' 발표 / 12-13 메탈리카X스피어13 The Memory Remains",
     "자금": "외국인 20일 중 12일 순매수, 누적 +92.4억, 당일 +29.7억 · 기관 당일 -14.6억, 누적 +684.1억",
     "위치": "20일선 대비 +16.4%, 거래대금 평소 1.1배, 고가 대비 밀린 마감",
     "up": 60,
@@ -4680,12 +4649,6 @@
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wd01PaXRZcC1UdTVjTFJIQWs3VU8xV0xBUkNtN2tpMnZqLUhBV09WRl8zeXoyR2FJb0FuUERCbi1hXzJvcTg4bnVUV3J0MUp6Yl9SMndDZ0hUY29mQ3N1empfaw?oc=5"
     },
     {
-     "date": "12-10",
-     "title": "'모두의 AI' 출격 앞둔 SKT, 노타와 손잡은 이유는",
-     "source": "Daum",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16RDdORS1iblNSZkplYUVsOU9xM1kybGV5a2M2U19NNWxhSF9MNHFpVWhmaDcxMl9veFpLT1BBMVB6RDlhb250ak8yWQ?oc=5"
-    },
-    {
      "date": "12-12",
      "title": "SK텔레콤, 노타와 협업해 독자 AI 모델 ‘A.X K2’ 추론 효율 고도화",
      "source": "더퍼블릭",
@@ -4702,10 +4665,16 @@
      "title": "SKT·노타, A.X K2 전문가 모듈 20% 줄여…자체 평가서 첫 응답 시간 17.2% 단축",
      "source": "데일리팝",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3OXBPQ0JkeEtnS1VMVjNBZHlYVUlRV2oyVHplS3JiNi0xc0Q1TDFiR014aExoSG42cXF0Y19yNUpGUk5McGdPT1kzTko2R3NSQktac3ZlTVoyYlQ2UW56NFJST2wwajFG?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "노타, AI 경량화 플랫폼으로 양산 연계…종가 1만6,670원",
+     "source": "잡포스트",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lcGJpZTBRbkV0dFM3WEFtbkZzRFlLZ3JLcmctbmFGUzdPYzBiT0ZlZ2NLWTlIOFVQY3pGUG1VN01lT1lXNHpwZERfZUREZHJVTkEwM3FKdWF1a0tQcmNON2hlOXUyMm4tSDZmUHh30gFyQVVfeXFMUFp1emhHVC1IT0JhWFBlejZTX3c4d3JWSnM1NjJjZi03LXpqaFZRNjNaQURrczdFU2hQN2xBZDhRd2lrZmN5X1JlOHhIYkdLVGRWLS1wX3NoSUgzeUhlQmhTSG1jZlZqeXI4TjlFeVl0UWJ3?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-12 [통신리뷰] SKT, 노타와 'A.X K2' 경량화…AI 응답 속도·처리 효율 높인다(12월2주차) / 12-10 '모두의 AI' 출격 앞둔 SKT, 노타와 손잡은 이유는 / 12-12 SK텔레콤, 노타와 협업해 독자 AI 모델 ‘A.X K2’ 추론 효율 고도화",
+    "재료": "12-12 [통신리뷰] SKT, 노타와 'A.X K2' 경량화…AI 응답 속도·처리 효율 높인다(12월2주차) / 12-12 SK텔레콤, 노타와 협업해 독자 AI 모델 ‘A.X K2’ 추론 효율 고도화 / 12-11 [특징주] 노타, SKT '모두의 AI' 출격 앞둔 추론 최적화 협력에 1만6000원대 안착",
     "자금": "외국인 20일 중 9일 순매수, 누적 -9.8억, 당일 -31.7억 · 기관 당일 +45.3억, 누적 +48.6억",
     "위치": "20일선 대비 +24.2%, 거래대금 평소 6.0배, 고가권 마감",
     "up": 60,
@@ -5368,19 +5337,13 @@
     },
     {
      "date": "12-10",
-     "title": "티로보틱스, 미국에 지게차형 AGV 133억원 공급",
-     "source": "비건뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kRUtoYWczdEpNcFliYmV4V2VHM01oVzFaSzVkVnRNRzMycE1qMkhNdllpdHJXSEtrUlhsbllsekl3M0p1NWN2dlBwdS04b1RIMkRRd01BenlueUhaRmR4XzE0N2lOZw?oc=5"
-    },
-    {
-     "date": "12-10",
      "title": "티로보틱스, 美 BESS 기업에 132억대 AGV 공급",
      "source": "국민기자뉴스",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JVXhvSGVMTDJzZmF6UnNqckpiMFNPSVZIaFdOYzZQU1lhS3lsLWV1T1dRV1hlMEVLY2ZXSTBkSGstTVlNOVNKZC1XU2xKamN6elB0eVBjWkMxbkpkWVpYSVJqZngtTzDSAWdBVV95cUxOSVV4b0hlTEwyc2ZhelJzanJKYjBTT0lWSGhXTmM2UFNZYUt5bC1ldU9XUVdYZTBFS2NmV0kwZEhrLU1ZTTlTSmQtV1NsSmpjenpQdHlQY1pDMW5KZFlaWElSamZ4LU8w?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-11 티로보틱스, 美 ESS 시장서 잇단 대규모 수주…포드에너지향 누적 수주액 약 360억원 / 12-10 티로보틱스, 미국에 지게차형 AGV 133억원 공급 / 12-10 티로보틱스, 美 BESS 기업에 132억대 AGV 공급",
+    "재료": "12-11 티로보틱스, 美 ESS 시장서 잇단 대규모 수주…포드에너지향 누적 수주액 약 360억원 / 12-10 티로보틱스, 美 BESS 기업에 132억대 AGV 공급",
     "자금": "외국인 20일 중 13일 순매수, 누적 +24.4억, 당일 -11.4억 · 기관 당일 +10.3억, 누적 +20.5억",
     "위치": "20일선 대비 +19.0%, 거래대금 평소 3.1배, 고가 대비 밀린 마감",
     "up": 60,
@@ -10664,6 +10627,12 @@
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWVUpoVFN4c1pIRndiVmViZ0dQak51SEtMTElWZEItYTVuVk9uX0FFNGJFVGtob05fMjRaZEJNU1lJWElEOG5jZG14QUh0Y21ScVNoVEV3?oc=5"
     },
     {
+     "date": "12-12",
+     "title": "대한항공·아시아나항공 통합, 17일 새벽 홈페이지 점검…체크인은 가능",
+     "source": "제민일보",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKLW9ndXFMTTk5Q2VTYm9zNk5KRmlEOTltRW9SY3BmWWNqaTd4OFZrTHNmN01VQVM4Q19YeDR5MVR3RWdNZmFyT1hVUXJlc0psUEdZOURwdWtOVVJ6YTgxajA1eWkwWjg?oc=5"
+    },
+    {
      "date": "12-11",
      "title": "“굿바이 아시아나항공”…38년 만에 찍는 마침표, 통합 이후에는",
      "source": "매일경제",
@@ -10671,19 +10640,13 @@
     },
     {
      "date": "12-12",
-     "title": "대한항공·아시아나항공 통합, 17일 새벽 홈페이지 점검…체크인은 가능",
-     "source": "제민일보",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKLW9ndXFMTTk5Q2VTYm9zNk5KRmlEOTltRW9SY3BmWWNqaTd4OFZrTHNmN01VQVM4Q19YeDR5MVR3RWdNZmFyT1hVUXJlc0psUEdZOURwdWtOVVJ6YTgxajA1eWkwWjg?oc=5"
-    },
-    {
-     "date": "12-12",
      "title": "아시아나항공, 대한항공에 인수되며 38년 역사 마무리",
-     "source": "데일리바이트(DAILY BYTE)",
+     "source": "데일리바이트",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbTk0eDNsLVRTNzdrVEFwdUI2SWY2YUJzem01OTFoVEVfQXhDUjBpZ0JmQkt1VzVBNXV5WndEUEZCWmhZT1JpR0kzOU5WN1ZBWGI2aE1HeEp1R1VwVDZLUk9PSE1MdWJXTGQ0ckZCMkxSYkMzMG4xMkp0eFhYb1VlOXVhR0FXb2ZmblA3ZGVEV1haV3JyMEE?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-13 38년 역사 마침표… 아시아나항공 마지막 편명 기념 고별 행사 개최 / 12-13 한가인·이보영도 ‘여기’서 떴는데…38년 만에 날개 접는 아시아나항공 / 12-11 “굿바이 아시아나항공”…38년 만에 찍는 마침표, 통합 이후에는",
+    "재료": "12-13 38년 역사 마침표… 아시아나항공 마지막 편명 기념 고별 행사 개최 / 12-13 한가인·이보영도 ‘여기’서 떴는데…38년 만에 날개 접는 아시아나항공 / 12-12 대한항공·아시아나항공 통합, 17일 새벽 홈페이지 점검…체크인은 가능",
     "자금": "외국인 20일 중 9일 순매수, 누적 -35.3억, 당일 -34.1억 · 기관 당일 +41.7억, 누적 +100.5억",
     "위치": "20일선 대비 +1.6%, 거래대금 평소 13.0배, 고가권 마감",
     "up": 50,
@@ -11995,16 +11958,16 @@
    ],
    "news": [
     {
-     "date": "12-11",
-     "title": "통신장비 상장사 브랜드평판 RFHIC 1위…케이엠더블유·쏠리드 뒤이어",
-     "source": "포인트데일리",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OakNGSnNKYWhMTllod1o0Y2J2R29mUnVjazh5Y05mUDlqTFppWGxaWWVJcW1mOURoSElEX2tWTzhNUkFOdHZkV19MWHpjMnV6TElPNDNPNUVHZ3dwX1lWLWJ3RTZramdlRG82ZlRoeEzSAXRBVV95cUxOMjM4MjZGNjN2YTRtTlVyLXZvZDNZY3ZIdEh6RUJxTUZDT2oyQXByU0pLVHoxaTcyWkd2Z3Z0TG4xOVN2X21Ha2dQWHdUUnVWVTRxOEdqSlRna2t4dmNxTTVuWmtRSVpYNnlrcGh3WTRLaEN1UQ?oc=5"
-    },
-    {
      "date": "12-10",
      "title": "RFHIC, 통신장비 브랜드평판 1위…케이엠더블유·쏠리드 추격",
      "source": "핀포인트뉴스",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tU3FHQTlkM01mbVkyaTc1YUxPTEt4SFRTS0JhZ3JXd1JIdk5lZ0lsNXYydVdSMFJaTEVXbl9XMUp6TmdlX1cwYWNtNk9oOGxUanBiNW9iLXZsdmpYMElISGVORV9BODRLazJmTExCSkttVjTSAXdBVV95cUxNdjhfcjlQbjFVTEZRTUlDZ1RfOW1SUHVXSGVEM0FfVE1EMndUVy00X3lRMzRjNUxoZkNpUDB1MVJZVm42MmVqSGN4QWhKX3Z4SHNqdk9oY2UzZk5QNUlLRTNGNmo0eGxBbjJOOURyMjZUTDRmUXp2aw?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "통신장비 상장사 브랜드평판 RFHIC 1위…케이엠더블유·쏠리드 뒤이어",
+     "source": "포인트데일리",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OakNGSnNKYWhMTllod1o0Y2J2R29mUnVjazh5Y05mUDlqTFppWGxaWWVJcW1mOURoSElEX2tWTzhNUkFOdHZkV19MWHpjMnV6TElPNDNPNUVHZ3dwX1lWLWJ3RTZramdlRG82ZlRoeEzSAXRBVV95cUxOMjM4MjZGNjN2YTRtTlVyLXZvZDNZY3ZIdEh6RUJxTUZDT2oyQXByU0pLVHoxaTcyWkd2Z3Z0TG4xOVN2X21Ha2dQWHdUUnVWVTRxOEdqSlRna2t4dmNxTTVuWmtRSVpYNnlrcGh3WTRLaEN1UQ?oc=5"
     },
     {
      "date": "12-11",
@@ -12020,7 +11983,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-11 통신장비 상장사 브랜드평판 RFHIC 1위…케이엠더블유·쏠리드 뒤이어 / 12-10 RFHIC, 통신장비 브랜드평판 1위…케이엠더블유·쏠리드 추격 / 12-11 통신장비 상장기업 2026년 12월 브랜드평판... RFHIC, 케이엠더블유, 쏠리드 順",
+    "재료": "12-10 RFHIC, 통신장비 브랜드평판 1위…케이엠더블유·쏠리드 추격 / 12-11 통신장비 상장사 브랜드평판 RFHIC 1위…케이엠더블유·쏠리드 뒤이어 / 12-11 통신장비 상장기업 2026년 12월 브랜드평판... RFHIC, 케이엠더블유, 쏠리드 順",
     "자금": "외국인 20일 중 11일 순매수, 누적 +35.7억, 당일 -23.4억 · 기관 당일 +21.2억, 누적 +1.7억",
     "위치": "20일선 대비 +4.1%, 거래대금 평소 1.1배, 고가권 마감",
     "up": 50,
@@ -13372,17 +13335,11 @@
      "date": "12-12",
      "title": "중동서 판 커지는 ‘K-보툴리눔 톡신’…대웅·휴젤·메디톡스 영토 확장",
      "source": "세계일보",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IdWJiVGR4YkI1YnRBbVEwTmFkMUM0WHFFb19lenZGVk5qY29ERXMxVHlYaFd0TXgwUElyaFNnbXV0WldTU2lEdGZydjY1aGhn0gFUQVVfeXFMTXdQVl9yWUdkMGQ3M3Bta2VxYzZiU0pvQUpQbkFuNE1IS2FJdkp0enlYeTFaRE9JX2RQS1BCS2pfbnBhUC1KUTlWOWFwZEpWVkZlcUFM?oc=5"
-    },
-    {
-     "date": "12-10",
-     "title": "휴젤, 대만 톡신 시장 1위 정조준…2027년 점유율 35% 목표",
-     "source": "약업신문",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWnU0ZEFLTlZ0cjFpOXBaSGYyLXd4N2JNYzVoQjkxSnYxeHF6Z2FUVnhkSnpub1RfdGh3WGc3emdhRFJXc3hITVh6MWVVSVdtS3YzMHZVSjhia0ktVW0zZDRXSjh5VnBWb2lPVWw0d2ZSdmcxVS1aRWp4am5oM2RsNGE2TkpnYVlSX3h2WmNQbVBfMnJJckVzdC0zVXh6Zw?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGNE40WEppdFJ4dkZ4LTV4QjQzSklXWFp6N0tvTnUzRmJFSHIyZS1FZUFnQjJ6Y1QwRVZDWFZHclBTNlgtSk9hNDMtTHZHUG5hUnhZWXlQa0TSAVRBVV95cUxNd1BWX3JZR2QwZDczcG1rZXFjNmJTSm9BSlBuQW40TUhLYUl2SnR6eVh5MVpET0lfZFBLUEJLal9ucGFQLUpROVY5YXBkSlZWRmVxQUw?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-13 [바이오 브리프] GC녹십자·휴젤·온코닉테라퓨틱스·파마리서치 / 12-12 중동서 판 커지는 ‘K-보툴리눔 톡신’…대웅·휴젤·메디톡스 영토 확장 / 12-10 휴젤, 대만 톡신 시장 1위 정조준…2027년 점유율 35% 목표",
+    "재료": "12-13 [바이오 브리프] GC녹십자·휴젤·온코닉테라퓨틱스·파마리서치 / 12-12 중동서 판 커지는 ‘K-보툴리눔 톡신’…대웅·휴젤·메디톡스 영토 확장",
     "자금": "외국인 20일 중 11일 순매수, 누적 -32.1억, 당일 +2.2억 · 기관 당일 +2.7억, 누적 +165.8억",
     "위치": "20일선 대비 +3.0%, 거래대금 평소 0.5배, 고가권 마감",
     "up": 50,
@@ -14042,16 +13999,10 @@
      "title": "덴티움, 예측 가능한 골이식 임상 해법 제시",
      "source": "치과신문",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rcDdGNElqYko0RWVDaUNiTlRnTDlNTDNRc3d4YnN1amVLVmZVdmR4WHpWT0d3dmtuZmNQZXJpZ1pzSkd5Y2RNWkRUVDdnOExYbHRkSTFGdlZJLTRqSWNsdw?oc=5"
-    },
-    {
-     "date": "12-10",
-     "title": "덴티움, 다낭 심포지엄에 1500명 집결…AI 임플란트 공유",
-     "source": "글로벌이코노믹",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN3JxT1VTbk1VUW01MkJwTEptSVYyUUVsWmEySWpJeEVmNXM5VldDUExtcy05YnJpWFVYOWlTMWtLRU1fem41ckxDX1U1dmk4dkR5eVV3dTgwcHAyT1hkbVE1dW9kc21EYTB4OUQzMmQ1TkhPUlE2dTgwRVozN2JwOQ?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-12 덴티움, 예측 가능한 골이식 임상 해법 제시 / 12-10 덴티움, 다낭 심포지엄에 1500명 집결…AI 임플란트 공유",
+    "재료": "12-12 덴티움, 예측 가능한 골이식 임상 해법 제시",
     "자금": "외국인 20일 중 7일 순매수, 누적 +0.6억, 당일 +5.3억 · 기관 당일 -1.2억, 누적 +89.3억",
     "위치": "20일선 대비 +5.2%, 거래대금 평소 2.5배, 고가 대비 밀린 마감",
     "up": 50,
@@ -14707,6 +14658,18 @@
    ],
    "news": [
     {
+     "date": "12-13",
+     "title": "한국피아이엠 11일 8만4400원 마감…주간 57.17% 상승",
+     "source": "비건뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LSi1pTmNUV3VxdTNsS1o2RnU0ZzNTcGtOLVk5R1ZtdzRlMjhsdThlYnVRdzkzWlUyRjI4cGlQQVg2dnNLM1lkS3NSaDB5MkMycVBkRmZGOWNhT00xWE9FcnhxbDNWQQ?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "한국피아이엠, 美 휴머노이드 기업 양산 공급업체 선정",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iZk5Gamo1TURTZGxyT0hFSlVmenFKQzFUc0J1SVJ6UV9fUXprTzR3SXdiM2FGSURLcHFKdFlmMVN1S1cwa2E4ejVWWW1Wbi1UcGFPb0hQb1hYSEtvb0had9IBeEFVX3lxTE0zcmctZnVobEpTUDM2c0psSlJmdEJuX1A0OVlHZy1WdFZ5VGZheXI1SllRTVZDeUx4bDV6SGZZaWtKVThkYXMwRDBUd25ERG96dXJKdTMyQ0djODVQcHUzX1hjQldkRlEydkFWcjRrSEUxUmhVc1Zzdg?oc=5"
+    },
+    {
      "date": "12-11",
      "title": "한국피아이엠, 美 휴머노이드 로봇 양산 공급업체 선정",
      "source": "뉴스핌",
@@ -14719,26 +14682,14 @@
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kT19lNUh6UUpIdzFkV1h3X0dmbmtiYVAtY1RlaVdQUUVJMWhnUWlZRktDeFdjUkFLRXhuRzQwYzRGb2x6VmxBR1dUVFItc29vM3R1TEdtWGNEYXVwbjhBVlNxSjBla0NHdHc?oc=5"
     },
     {
-     "date": "12-11",
-     "title": "한국피아이엠, 美 휴머노이드 기업 양산 공급업체 선정",
-     "source": "뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iZk5Gamo1TURTZGxyT0hFSlVmenFKQzFUc0J1SVJ6UV9fUXprTzR3SXdiM2FGSURLcHFKdFlmMVN1S1cwa2E4ejVWWW1Wbi1UcGFPb0hQb1hYSEtvb0had9IBeEFVX3lxTE0zcmctZnVobEpTUDM2c0psSlJmdEJuX1A0OVlHZy1WdFZ5VGZheXI1SllRTVZDeUx4bDV6SGZZaWtKVThkYXMwRDBUd25ERG96dXJKdTMyQ0djODVQcHUzX1hjQldkRlEydkFWcjRrSEUxUmhVc1Zzdg?oc=5"
-    },
-    {
-     "date": "12-10",
-     "title": "[서치 e종목] 한국피아이엠, 휴머노이드 초소형 감속기·신사업으로 주가 탄력?",
-     "source": "데일리인베스트",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iQTFuM0E0eTQ1c3NNUktTQTV4RnZIUmJyTllDaEViZVJlV09UaHJvc1pVRDNTLXBCNnd0UW5jY2JlUTA3NDQ5V0NXSWVWMnNJZ0RBOUMya1h4bDJLSmswUWwwazhhZExtQVk3ddIBb0FVX3lxTFBVWVR5ak14NnBJOGhMYnprSnducmNUVE1wTUxWdUZhbVlUMjZCX213N3NsdzhvR3AxRnI2cDNsSDk2Q0hWanJBYlNVa2NJUHRVdm8xc0VPWFZBakVrUXNDa3BBa2Y1TmkyZjEzNHNqbw?oc=5"
-    },
-    {
-     "date": "12-11",
-     "title": "한국피아이엠, 美 휴머노이드 선도기업 양산 공급망 진입",
-     "source": "이투데이",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10YlpSTm9jWW53cmdSY3NnR3lFaVpuRFoxX3NGYktfdFdjR1VQTmI4Q0g0V2JPcm1nR3dXdUViQU9saEZpa1llZWZ6a2d0WS1JQkhkdw?oc=5"
+     "date": "12-12",
+     "title": "삼현 8만원선 지켰다…한국피아이엠 19.21% 상승, 시장 관심사는?",
+     "source": "CBC뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxQlQ2ak4xS0MxcldpSEhTemRsWUhRU0prWXlfTGozMl9ZMEVFeEVVaFI2QzJrdXJEdlc2RmJsemVhUmhnRGFYMkFKMkFFcGFxUzBMTUFINlZSb2pjaEY4cVRwXy1qeng3?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-11 한국피아이엠, 美 휴머노이드 로봇 양산 공급업체 선정 / 12-11 한국피아이엠, 美 휴머노이드 선도기업 양산 공급업체 등록 / 12-11 한국피아이엠, 美 휴머노이드 기업 양산 공급업체 선정",
+    "재료": "12-13 한국피아이엠 11일 8만4400원 마감…주간 57.17% 상승 / 12-11 한국피아이엠, 美 휴머노이드 기업 양산 공급업체 선정 / 12-11 한국피아이엠, 美 휴머노이드 로봇 양산 공급업체 선정",
     "자금": "외국인 20일 중 10일 순매수, 누적 +4.8억, 당일 +6.3억 · 기관 당일 -15.2억, 누적 -1.9억",
     "위치": "20일선 대비 +54.3%, 거래대금 평소 11.4배, 고가권 마감",
     "up": 40,
@@ -15394,6 +15345,12 @@
    ],
    "news": [
     {
+     "date": "12-13",
+     "title": "제2의 레인보우로보틱스 찾기 분주…삼성 인수설에 관련 테마주 '요동'",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzczFoOVI2WW5jekxUS3pLTGhwbG9wUGh2QWlLRkZ5dDQ0ZWpTQy1RckI0cVI0cG0yWHNrWHRjZjFnRTM5d3QybjF6QWZGS2ZQRFJ3VzFZME05MWRvOUpiUjFOMWdEQVFMVm9WeFlKSW9NTWZ4Q21n0gF3QVVfeXFMUDNzMWg5UjZZbmN6TFRLektMaHBsb3BQaHZBaUtGRnl0NDRlalNDLVFyQjRxUjRwbTJYc2tYdGNmMWdFMzl3dDJuMXpBZkZLZlBEUndXMVkwTTkxZG85SmJSMU4xZ0RBUUxWb1Z4WUpJb01NZnhDbWc?oc=5"
+    },
+    {
      "date": "12-12",
      "title": "레인보우로보틱스·로보티즈 상승, 에코프로 하락…ISA 손익통산·200만원 비과세 주목",
      "source": "CBC뉴스",
@@ -15407,25 +15364,19 @@
     },
     {
      "date": "12-11",
-     "title": "코스피 4% 급락에도 로봇주는 올랐다…레인보우로보틱스·두산로보틱스 폭풍질주",
-     "source": "핀포인트뉴스",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nOG4tYjJvS081SldYbEVheTQxUEJhZlB4SjNGeDdwTEZLd21NWWpjX3ZtMGEwbjlvNnFUSEloMzhpV0hWdWNQbGNPS0FHLVI4MGFkQTRsSV9fYVNrYXhzNmQwMkNSM0o5Ry0yaWdZVlFsWmxkZzlJ0gF3QVVfeXFMT2c4bi1iMm9LTzVKV1hsRWF5NDFQQmFmUHhKM0Z4N3BMRkt3bU1ZamNfdm0wYTBuOW82cVRISWgzOGlXSFZ1Y1BsY09LQUctUjgwYWRBNGxJX19hU2theHM2ZDAyQ1IzSjlHLTJpZ1lWUWxabGRnOUk?oc=5"
-    },
-    {
-     "date": "12-11",
      "title": "[종목뷰]레인보우로보틱스, 삼성전자 협력 강화에 성장 기대···목표가 상향",
      "source": "현대경제신문",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tV0Q2ZGNSeFpKZFJ3dzN4X05WdTRJQTZld2Q0NTAweGxIOHNJanZmbUlrV1Rsb3JIdE9ETDZsOWg5MEU0bFhzZ1Z0aDBmQ0RqSnA2SXkyZGdtSWxKakZrQmZ1LV9HWmvSAWtBVV95cUxPaUgyYzhIMWZaNUR3UC1VMXJrWUFmTDg1YnFwRmpFWUlYQ05iaHowTkFnWUQxa2dRbjJRbUpkc09ERXA2MkZkNm1zbXk1OUtVTnBQY0YyN3Z0ZllsOHkwWjh6c3VNT2JHQ2JyRQ?oc=5"
     },
     {
-     "date": "12-10",
-     "title": "IM증권 \"에스피지, 레인보우로보틱스향 감속기 공급 업체, 목표가 17만원 제시\"",
-     "source": "이머니뉴스",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjOF9Ndm9abTVINkdjeW1WekJpdHJXNU9rRm1PWURxWlNCQ1U2ZFdyVWFlMFZlLXdVa04tTFFaTlpWbFBHWWp6S21YTnNHQXBEeFJnaFA2Ukw5RTdGZ3BycEV6UXdEdHVWTGROQ041blk?oc=5"
+     "date": "12-11",
+     "title": "레인보우로보틱스·두산로보틱스 등 로봇주 혼조…하이젠알앤엠 20%대 강세",
+     "source": "CBC뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DLUFDNkJsY2ViSVBhbEIzY05JaEhfRE5TMWxmRHBFcHNwUXlmM1VaRlJfSjBSaDRKZC1PTF82MzNBaUIyVjBLS0pYVXQ2YzN2cllzX1JaTTVfUzU3QlJ0QTNSY3dneFho?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-12 레인보우로보틱스·로보티즈 상승, 에코프로 하락…ISA 손익통산·200만원 비과세 주목 / 12-11 주도주가 사라진 국내 증시, 레인보우로보틱스 등 로봇주 강세에 눈길 / 12-11 코스피 4% 급락에도 로봇주는 올랐다…레인보우로보틱스·두산로보틱스 폭풍질주",
+    "재료": "12-13 제2의 레인보우로보틱스 찾기 분주…삼성 인수설에 관련 테마주 '요동' / 12-12 레인보우로보틱스·로보티즈 상승, 에코프로 하락…ISA 손익통산·200만원 비과세 주목 / 12-11 주도주가 사라진 국내 증시, 레인보우로보틱스 등 로봇주 강세에 눈길",
     "자금": "외국인 20일 중 11일 순매수, 누적 -307.6억, 당일 +1.4억 · 기관 당일 +134.5억, 누적 +1,712.6억",
     "위치": "20일선 대비 +12.8%, 거래대금 평소 1.0배, 고가권 마감",
     "up": 40,
@@ -16087,16 +16038,16 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4OUdUTFZ5Z2p3ek81TnFJS05YWVlQMEVqdzRJZHFCTnI5MzNuWlo5Qk9COWh6WHpzeWUzTDFqa09NT1hrS1gxU19jYXcyeHJaODBheFBrSlU0YTJuRHFhQXBrbUN0VFc2?oc=5"
     },
     {
-     "date": "12-10",
-     "title": "[고래사냥] '더핑크퐁컴퍼니·화신정공·한라캐스트'! 내일장 고래 종목은?!",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FdURZNzFmVTNOYzlfUXFQU0lkbG9neHJSbGU2SmNhcWlsLTkwcXpPUGJwRThzMVhwQzI4Qmo5Y1M1aVNNRk1DREhBOWdUaXkyVVFPbFpkZ0dYWmJuRWUyUFFzSUNJUjBy0gFuQVVfeXFMTlVrTnQyTVNZbWlybFRXRkJhM0ZENnhaYlBKVWo1cjNpanVGNWdNVTc1UzVPdjZBc2xmckdpOUFzS1JuMEREc1pQVVBjMHlCSG9OZVNtRnVJM2h0OWZKUHZaSWt3MnNCWExEaW9EbUE?oc=5"
-    },
-    {
      "date": "12-11",
      "title": "화신정공 주가, 급등세... 어떤 회사길래?",
      "source": "금강일보",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIWno2TkkxcGNwYTg1SUR4S2ROUGpEMWxkbUlaY1c2SVF6RzVrUURGeVlrS1A0QUUtekFhWFVrN24zQUJ6Ukw1Q3lPREIwNFpvaDJ5eG41a0dpYV91ZjFaLXNzdGprWTdPN2c?oc=5"
+    },
+    {
+     "date": "12-10",
+     "title": "[고래사냥] '더핑크퐁컴퍼니·화신정공·한라캐스트'! 내일장 고래 종목은?!",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FdURZNzFmVTNOYzlfUXFQU0lkbG9neHJSbGU2SmNhcWlsLTkwcXpPUGJwRThzMVhwQzI4Qmo5Y1M1aVNNRk1DREhBOWdUaXkyVVFPbFpkZ0dYWmJuRWUyUFFzSUNJUjBy0gFuQVVfeXFMTlVrTnQyTVNZbWlybFRXRkJhM0ZENnhaYlBKVWo1cjNpanVGNWdNVTc1UzVPdjZBc2xmckdpOUFzS1JuMEREc1pQVVBjMHlCSG9OZVNtRnVJM2h0OWZKUHZaSWt3MnNCWExEaW9EbUE?oc=5"
     },
     {
      "date": "12-11",
@@ -16106,7 +16057,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-13 화신정공 3,635원 마감…코스닥 급락 속 19.57% 상승 / 12-10 [고래사냥] '더핑크퐁컴퍼니·화신정공·한라캐스트'! 내일장 고래 종목은?! / 12-11 화신정공 주가, 급등세... 어떤 회사길래?",
+    "재료": "12-13 화신정공 3,635원 마감…코스닥 급락 속 19.57% 상승 / 12-11 화신정공 주가, 급등세... 어떤 회사길래? / 12-10 [고래사냥] '더핑크퐁컴퍼니·화신정공·한라캐스트'! 내일장 고래 종목은?!",
     "자금": "외국인 20일 중 13일 순매수, 누적 -36.6억, 당일 -39.1억 · 기관 당일 +0.4억, 누적 +0.3억",
     "위치": "20일선 대비 +39.6%, 거래대금 평소 22.0배, 고가권 마감",
     "up": 40,
@@ -16780,16 +16731,16 @@
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TQW1OVU5lSDMzMjdLYUY0SGRSb0dQMHhfMjcxN2xDMl9xNVJPbDA0Z21BN0tBckY4ZTFWVmlEYTgyb1NvUk9XbGpPMnhQeVlLMnc3VjN1aEdJVl90MTVrUmVKVXIxTGd4SVZXTW1QQ1LSAXNBVV95cUxNUzdVWWFWNEFmU0xvQWJsemZtQmhuSi1PWllfdlozM01BVEJiZGNtMzlIMVBManE1QXNoT2V5a1M3ZnZzMzhVci1tbGRmSFVaYlAxZTFqVTZQZjNxSFlXVnY2NDctRlh4MnQwQ3V1N0Yzcngw?oc=5"
     },
     {
-     "date": "12-10",
-     "title": "[브랜드평판] RFHIC, 통신장비 상장기업 12월 1위···케이엠더블유·쏠리드 뒤이어",
-     "source": "이넷뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53NFk3bHBFT3pBcGpJVUFrN1NmQkh3ci1ReTdvZDVkUjFlMWVpV1ZaTzY1X2dIRGdvX0xkZmE2cXpnRTVfbkkyZnJFUzhia2d3UkdtWFdXMGNDMWtRZVM3cklDVGMtMmJlUjVEU9IBcEFVX3lxTE1QMVVoWEhiZTFFU2h0MDhOOXF5Y2ZyUnZnV3E1dGlpZGRzVVgyS0VBaW5DVHd3d0kyRjR2d19INmUtQzgwZ2huNXFzaVhSZHB2dU5qOTVPbGJRWlk1YjhvZlU2enVPMnVyZ3VCX1pUdUc?oc=5"
-    },
-    {
      "date": "12-11",
      "title": "통신장비 상장사 브랜드평판 RFHIC 1위…케이엠더블유·쏠리드 뒤이어",
      "source": "포인트데일리",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OakNGSnNKYWhMTllod1o0Y2J2R29mUnVjazh5Y05mUDlqTFppWGxaWWVJcW1mOURoSElEX2tWTzhNUkFOdHZkV19MWHpjMnV6TElPNDNPNUVHZ3dwX1lWLWJ3RTZramdlRG82ZlRoeEzSAXRBVV95cUxOMjM4MjZGNjN2YTRtTlVyLXZvZDNZY3ZIdEh6RUJxTUZDT2oyQXByU0pLVHoxaTcyWkd2Z3Z0TG4xOVN2X21Ha2dQWHdUUnVWVTRxOEdqSlRna2t4dmNxTTVuWmtRSVpYNnlrcGh3WTRLaEN1UQ?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "AI 인프라 온기 네트워크로 확산…중계기 쏠리드·RF부품 RFHIC ‘쌍끌이 질주’",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vcTd4NmFlYmRGZGwyS21mN1RoOXVjUHJ5S0JkTjNoMWRQeEZ2Y1hsM2Z5WE0xU21xYmJ3NzNybEg2MDcxRHZsMEpORDZFVV95bjQ2ZmFVZXQyUjRYbFJvQXl3TnVQaExuOU1NNFpiR1FhY043Z0lZ0gF3QVVfeXFMT29xN3g2YWViZEZkbDJLbWY3VGg5dWNQcnlLQmROM2gxZFB4RnZjWGwzZnlYTTFTbXFiYnc3M3JsSDYwNzFEdmwwSk5ENkVVX3luNDZmYVVldDJSNFhsUm9BeXdOdVBoTG45TU00WmJHUWFjTjdnSVk?oc=5"
     }
    ],
    "scenario": {
@@ -18136,6 +18087,12 @@
    ],
    "news": [
     {
+     "date": "12-13",
+     "title": "네오오토, 오토인더스트리 완전자회사 편입안 16일 표결",
+     "source": "비건뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxbElBcUszcmpJdDJadmhTY3FTVmZ6X2FNREg4NmJYdVdtRXRtTGRCN1dsME9lRWdqYmVHcU5uU0xRYW5iYVNhUmY1aTlOeHY0b29fYkxnLUc2RUI3Z0MwdEdEcDEtUQ?oc=5"
+    },
+    {
      "date": "12-10",
      "title": "[서치 e종목] 네오오토, 내년 오토인더스트리 편입으로 실적↑…주가 상승곡선?",
      "source": "데일리인베스트",
@@ -18155,7 +18112,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-10 [서치 e종목] 네오오토, 내년 오토인더스트리 편입으로 실적↑…주가 상승곡선? / 12-11 [장중수급포착] 네오오토, 외국인/기관 동시 순매수… 주가 +3.64% / 12-10 로봇 사업 키우는 네오오토… 지배구조 개편 기대 속 오버행 부담",
+    "재료": "12-13 네오오토, 오토인더스트리 완전자회사 편입안 16일 표결 / 12-10 [서치 e종목] 네오오토, 내년 오토인더스트리 편입으로 실적↑…주가 상승곡선? / 12-11 [장중수급포착] 네오오토, 외국인/기관 동시 순매수… 주가 +3.64%",
     "자금": "외국인 20일 중 8일 순매수, 누적 +18.6억, 당일 -8.9억 · 기관 당일 +27.9억, 누적 +36.0억",
     "위치": "20일선 대비 +38.6%, 거래대금 평소 8.2배, 고가 대비 밀린 마감",
     "up": 40,
@@ -18817,18 +18774,6 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzVmpFU3FLc2hmWS0zU2thNVMtWGl0NUs2Q2RoYTFHVWIxS0hsT3d4b21yX25jR2pQQXpqdWxrU3ZxSk9Kb0gwX19SbkdMVjNjbWtYVXd4Q1pnX3huQXJUUW5iTlZJX09pNEpzYmo1VGJkQQ?oc=5"
     },
     {
-     "date": "12-10",
-     "title": "[리포트 브리핑]와이제이링크, '북미 데이터센터 공급 본격화로 턴어라운드' Not Rated - KB증권",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TNWdMbjJvb09FY2pFVFVBWnF2TzZRZ3F1MWJ3NElpWldveGJRdzdPemxYZFhqcXMtTHo5LWxfalhRNzVkRUFKS3FsVHhKbXJ2MkVVWndhX1pvNkNR?oc=5"
-    },
-    {
-     "date": "12-12",
-     "title": "[여의도 투자본부 2부] 쏠리드 vs 우림피티에스 vs 와이제이링크 vs 티엑스알로보틱스, 공략법은?",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1seU9QanJ3a3V3d0pnNEUtajFJdzd3d01oRWptNVV0TzFGcS1mN09Dc2NhTXBzX0VZb3lNTUhBRXdWVFV6eUVnUzYzN1VHZi1RckhwWUYzbnhxdFlDYUxNNWRNWHpLY2lu0gFuQVVfeXFMTURwaDlBdFlUSVBFZVh2UHlWX2tkZEZsdFQ4YzYtemI5akhpam5jNkFMTkVYUDQxTFNjZzRBVFdPV3c4cnpJV2pZb29aVV9FNTBkdFdZRURqRHV0U0ZQcXMtd21wQUxUZUdlVG1FQ3c?oc=5"
-    },
-    {
      "date": "12-11",
      "title": "와이제이링크, 테슬라·스페이스X 이어 구글·AMD까지…데이터센터 장비 수주 12배 급증·글로벌 생산능력 확대",
      "source": "파이낸셜포스트",
@@ -18839,10 +18784,22 @@
      "title": "전자장비주 숨 고르기 속 와이제이링크 역주행…급등 이끈 요인은?",
      "source": "핀포인트뉴스",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kTzhlZS1RNnpOU3d3THp2b0Nobk9hXzJtcFZmenpueW8ycGVxN2ZBeWc3eXhIR1hIek9XMWpSWnc2UHNDb2dnbjZnaHZLTzlmZk9ZSWtaSnNuSTdWckJ2WEFZVkZxLXJ4T0M3dUM0NHFwd0nSAXdBVV95cUxNNHJyWWhlN2ZrenB3Nm5KNG1iTXRFUTA0OVAtaTVoZWhGZU43bGtqQThxWFBfel84Q1Y2RlpOUVcweUFlYnB1NWVlX2RvSkE5VTRZVXFNeldMNUlOUjRBelRNQ0xseVVkTWFDTEVSdzF4c3F5Wk93bw?oc=5"
+    },
+    {
+     "date": "12-10",
+     "title": "[리포트 브리핑]와이제이링크, '북미 데이터센터 공급 본격화로 턴어라운드' Not Rated - KB증권",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TNWdMbjJvb09FY2pFVFVBWnF2TzZRZ3F1MWJ3NElpWldveGJRdzdPemxYZFhqcXMtTHo5LWxfalhRNzVkRUFKS3FsVHhKbXJ2MkVVWndhX1pvNkNR?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "[여의도 투자본부 2부] 쏠리드 vs 우림피티에스 vs 와이제이링크 vs 티엑스알로보틱스, 공략법은?",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1seU9QanJ3a3V3d0pnNEUtajFJdzd3d01oRWptNVV0TzFGcS1mN09Dc2NhTXBzX0VZb3lNTUhBRXdWVFV6eUVnUzYzN1VHZi1RckhwWUYzbnhxdFlDYUxNNWRNWHpLY2lu0gFuQVVfeXFMTURwaDlBdFlUSVBFZVh2UHlWX2tkZEZsdFQ4YzYtemI5akhpam5jNkFMTkVYUDQxTFNjZzRBVFdPV3c4cnpJV2pZb29aVV9FNTBkdFdZRURqRHV0U0ZQcXMtd21wQUxUZUdlVG1FQ3c?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-10 와이제이링크, 북미 데이터센터 수주 '10배 이상 폭증'…\"북중미 공급망 재편 직수혜\" / 12-10 [리포트 브리핑]와이제이링크, '북미 데이터센터 공급 본격화로 턴어라운드' Not Rated - KB증권 / 12-12 [여의도 투자본부 2부] 쏠리드 vs 우림피티에스 vs 와이제이링크 vs 티엑스알로보틱스, 공략법은?",
+    "재료": "12-10 와이제이링크, 북미 데이터센터 수주 '10배 이상 폭증'…\"북중미 공급망 재편 직수혜\" / 12-11 와이제이링크, 테슬라·스페이스X 이어 구글·AMD까지…데이터센터 장비 수주 12배 급증·글로벌 생산능력 확대 / 12-11 전자장비주 숨 고르기 속 와이제이링크 역주행…급등 이끈 요인은?",
     "자금": "외국인 20일 중 12일 순매수, 누적 -1.5억, 당일 -11.0억 · 기관 당일 +0.0억, 누적 -0.0억",
     "위치": "20일선 대비 +12.8%, 거래대금 평소 3.7배, 고가권 마감",
     "up": 40,
@@ -19499,6 +19456,12 @@
    "news": [
     {
      "date": "12-13",
+     "title": "중국 예산까지 끌어다 제주항공에 6.6억…사이판 '매일 운항' 승인",
+     "source": "한국신용신문",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pdTQyZkYyakRMdGo3MEN0cHdKVUV5ejhzMnhMdUhzUDJXN2xkLUlsUDVuY2pWRzVJLXRRX21HcnJ0cEtpWko0M2dFcnVaUGtFZUVRbHR5OFJnWmNrNm1VNmh3RXpPNkNFeHZF?oc=5"
+    },
+    {
+     "date": "12-13",
      "title": "진우스님 \"제주항공 참사 진상규명, 희생자에 대한 예의\"",
      "source": "광주타임즈",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hTDNJLXNMRFoyTUNEUGNEbUd2SFlJdWYzYzB4NXJyd0VPamNWb2llUDQ2akE3SnFxNFV3SDJGSk1NaG5zYkwydjlMTS1OcDF2c3lrREpvc3U0WVg3U2szbU1sVGZGQjQwWEE?oc=5"
@@ -19511,25 +19474,19 @@
     },
     {
      "date": "12-13",
-     "title": "제주항공 참사, 추가 수습 유해 1420점 감식 완료… 무안공항서 합동천도재",
-     "source": "조선일보",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVHMwMU85R3p1bDlDaXNDbHBhV2VMYzBTSzZhOUJzU1dwa0ZMMF9sWWl6Q2NlMDFvREhFS1AtSktSdTJUX1BlUHhCamZlbkY4UkkzcHAzWTk5dFQtd0xTSVc0ZlJ5V2c0VE5nSVprN1EwMHZ0VlV3QWM1MFBCeWItMTh5YWN5ZWZLc1I4ZlZn?oc=5"
+     "title": "무안공항서 열린 제주항공 여객기 참사 합동 천도재",
+     "source": "동아일보",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kcDFnbUtlQTh2cEs1b2pXV1hYSklYbkpoTnhzZVNCU2VQN0NEQ3YyY2t2d0JFSU9tMlVBZC1KQ21DNFozUERidmdZeGM5Y3Y5MDVvaWxJN01paTRZUEN3ZFd1cVI1cVZRdDhfekJkY25HblhF?oc=5"
     },
     {
      "date": "12-13",
-     "title": "조계종, 12·29 제주항공 참사 희생자 합동천도재 봉행",
-     "source": "아시아투데이",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuSnZYVlpDWjVya1VFaHdHc2dSUUp6WkZxQmZZR0N6LVNqQzRlVlowTXZNdm1LUzhOQ3VrQXItNVBnbEJpa0cyMjVzZGRkQmQycVpkZGJfRHBSdEJkNVZlQk12QkdYd0ozYjkycDlB?oc=5"
-    },
-    {
-     "date": "12-12",
-     "title": "제주항공 참사 합동천도재…유족 \"진실 밝혀지길\"",
-     "source": "연합뉴스TV",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TeEtMblJwdWhKcERHbkpYNWUzeEJYbHQ0TFV4d2dPTG5ZOW5EUllHck9PcmxFTlFsZHl1LThhejlSUTF2YTZzZG1CU3NTdWJEVnRReWo1akNjb1Z4bUg0aUp0bVAzbDQ?oc=5"
+     "title": "제주항공 참사, 추가 수습 유해 1420점 감식 완료… 무안공항서 합동천도재",
+     "source": "조선일보",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVHMwMU85R3p1bDlDaXNDbHBhV2VMYzBTSzZhOUJzU1dwa0ZMMF9sWWl6Q2NlMDFvREhFS1AtSktSdTJUX1BlUHhCamZlbkY4UkkzcHAzWTk5dFQtd0xTSVc0ZlJ5V2c0VE5nSVprN1EwMHZ0VlV3QWM1MFBCeWItMTh5YWN5ZWZLc1I4ZlZn?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-13 진우스님 \"제주항공 참사 진상규명, 희생자에 대한 예의\" / 12-13 섬마을로 간 망원경…제주항공우주박물관이 넓힌 과학 교실 / 12-13 제주항공 참사, 추가 수습 유해 1420점 감식 완료… 무안공항서 합동천도재",
+    "재료": "12-13 중국 예산까지 끌어다 제주항공에 6.6억…사이판 '매일 운항' 승인 / 12-13 진우스님 \"제주항공 참사 진상규명, 희생자에 대한 예의\" / 12-13 섬마을로 간 망원경…제주항공우주박물관이 넓힌 과학 교실",
     "자금": "외국인 20일 중 15일 순매수, 누적 +212.1억, 당일 -23.1억 · 기관 당일 +90.2억, 누적 +165.4억",
     "위치": "20일선 대비 +18.1%, 거래대금 평소 1.4배, 고가권 마감",
     "up": 40,
@@ -22173,15 +22130,15 @@
     },
     {
      "date": "12-11",
-     "title": "방어주 부각?...장중 롯데웰푸드 '껑충', 농심·오리온도 '선방'",
-     "source": "초이스경제",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kSXIwLXpKWDNHLXM0Y0dFN2p0U09hblFGamg4NTNSQk1JaTYyLVM4c2dqaG5XMlVvTGRRdmRvOXFueGs3X09INzVSV0tKamdxMjVkQXNmYnZXdk10elBremYtSEJrVnNkZjRKMG8wa9IBc0FVX3lxTE9NVFRHZk5vZTlLWVFuYUszdFR2M19tMnhEMURXRjlSVXlUVUR5Y01TZ2NBZXZXYnBtdWVvbzZ0ZkpuemJHRGxGeE1uSHllaXNfbmVrcGNKdUFvMHducXMzdy1TcVRPZ2dTeFR4SUgtZlNMNFU?oc=5"
-    },
-    {
-     "date": "12-11",
      "title": "롯데웰푸드, 칸쵸 초코호빵 초기 생산량 10배 주문 확보…장수 브랜드의 사업적 가치 높인다",
      "source": "업코리아",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xVFVITVprNFotOVVic2xoRDJIV3JEYjRHNktBQmE2czY1Zm9hTHByNVd3TzhweGV0UGhYaWw1VG9VUGE3dy04dWhqdlNiZzdDSVFDa2dJeS1IUDVnMHZwaUVUM0VVX1EzOEIzR3Nn?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "방어주 부각?...장중 롯데웰푸드 '껑충', 농심·오리온도 '선방'",
+     "source": "초이스경제",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kSXIwLXpKWDNHLXM0Y0dFN2p0U09hblFGamg4NTNSQk1JaTYyLVM4c2dqaG5XMlVvTGRRdmRvOXFueGs3X09INzVSV0tKamdxMjVkQXNmYnZXdk10elBremYtSEJrVnNkZjRKMG8wa9IBc0FVX3lxTE9NVFRHZk5vZTlLWVFuYUszdFR2M19tMnhEMURXRjlSVXlUVUR5Y01TZ2NBZXZXYnBtdWVvbzZ0ZkpuemJHRGxGeE1uSHllaXNfbmVrcGNKdUFvMHducXMzdy1TcVRPZ2dTeFR4SUgtZlNMNFU?oc=5"
     },
     {
      "date": "12-11",
@@ -22197,7 +22154,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-12 식품업계 인사 기준은 해외 실적…오리온·롯데웰푸드 승진 / 12-11 방어주 부각?...장중 롯데웰푸드 '껑충', 농심·오리온도 '선방' / 12-11 롯데웰푸드, 칸쵸 초코호빵 초기 생산량 10배 주문 확보…장수 브랜드의 사업적 가치 높인다",
+    "재료": "12-12 식품업계 인사 기준은 해외 실적…오리온·롯데웰푸드 승진 / 12-11 롯데웰푸드, 칸쵸 초코호빵 초기 생산량 10배 주문 확보…장수 브랜드의 사업적 가치 높인다 / 12-11 방어주 부각?...장중 롯데웰푸드 '껑충', 농심·오리온도 '선방'",
     "자금": "외국인 20일 중 11일 순매수, 누적 +8.5억, 당일 -7.7억 · 기관 당일 +17.3억, 누적 +71.9억",
     "위치": "20일선 대비 +10.8%, 거래대금 평소 1.0배, 고가권 마감",
     "up": 40,
@@ -23541,6 +23498,12 @@
    "news": [
     {
      "date": "12-11",
+     "title": "착륙 앞두고 하늘에서 '몸싸움'…진에어 조종실에서 위험천만 [지금이뉴스]",
+     "source": "YTN",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uY1hUQ2NBc0gyblNJZG4xalAwYWdCOXJSSjQ5cEEyTXA1UVpxX2tWZ2tmYmMtZ2xJak9YM01LWVp2ck1LMnVQczRJY0VCczdrY2dKQWd2b2JNYkpvbmc?oc=5"
+    },
+    {
+     "date": "12-11",
      "title": "[흑과백⑬-흑] 진에어, 3사 통합 '규모의 경제'…인천·부산 듀얼 허브 구축",
      "source": "신아일보",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05ajNxTzByQk12ekhtM3dTYnlwVjNCRXl3QXIxQUMtM0dHeUd1TGRwTnVtNzNsY1Z1RUp0WHdUbHNjMldxLWlBOXpQTEJjWTdJLS14RkplRnNEdlZ6Zi1MTWZ5bWhxTnFldTBzSDc2cnE?oc=5"
@@ -23552,26 +23515,20 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUeVVlVXpub1Z5bW11Z3pUNDM2dUxtOVpTVVdMN2IzcXpWYk1DZThpNVFJWUZGSFpCUVg0XzNsR3JRTmsyVEVkU2NBRklZSHdVUS1US2NXdER4TjExcTU3S2NJUWVRcGVI0gFsQVVfeXFMTndLZFFUZHZ6VjE2NlpmdXp0b21tWURNVE04WnRSVlVBZnNIdTk5TllJNUNHTHdYVDF5XzFCUm9lMldhQXQtMTdpcDNac05QNV9jUFh6a25NMWl2SnRORGhVdDBtMUdNQXk3Z3lX?oc=5"
     },
     {
+     "date": "12-11",
+     "title": "LCC 승객 역대 최대…내년 ‘통합 진에어·아시아나 공백’ 재편 앞두고 주도권 경쟁 치열 [비즈360]",
+     "source": "헤럴드경제",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MWHkwS29XVzVYTEdmRC1PVGFHeTNqeURqZlBvbnprY3AxUXFGQ0N3YTRWTzdrWTd0YW9FeGdheGdMZTV4Z2lUZWFWNEtGZi1yZkwtNGZB?oc=5"
+    },
+    {
      "date": "12-12",
      "title": "[롤챔스] 한상용 감독, \"진에어, 스프링 때와는 다르다\"",
      "source": "OSEN",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nREM4UnVRdkFjcFFvSzMtU0pHWDdrX3BVXzZoaXpoa2R0eXhrdE1TekJrRDBVVUZBSXFPb09hMUVHNlhKY182eTZsc0M2WS0tSDZVLQ?oc=5"
-    },
-    {
-     "date": "12-11",
-     "title": "통합앞둔 에어부산·진에어, 김해공항 합산 점유율 42%",
-     "source": "뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rQ1FrZkZpUkhkQUhpQ21RbEdrbE1OeGRIWnFhOXN6OV9wa09rRG9TU21KdHZXU3IzdDhLNjU4WlFZdkVtMVc3QUFwcWZLVFNpSVlyUF9LWTB6ellXby1rRtIBeEFVX3lxTE1tcDdJMFRfLXNYWUFiRV85Z1daTmJMMVZQM2hhenk2VGZyamJQeExXLWM4WU1FN1ptRGlObENTeDgtSFhnVjZCMGVmRXJ4Z2VtS1FmSlh4bWhPVkVTVzdDdEZOV3lMdU1CWmx2cjN5WUhJaEp2NmY4ZQ?oc=5"
-    },
-    {
-     "date": "12-11",
-     "title": "착륙 앞두고 하늘에서 '몸싸움'…진에어 조종실에서 위험천만 [지금이뉴스]",
-     "source": "YTN",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uY1hUQ2NBc0gyblNJZG4xalAwYWdCOXJSSjQ5cEEyTXA1UVpxX2tWZ2tmYmMtZ2xJak9YM01LWVp2ck1LMnVQczRJY0VCczdrY2dKQWd2b2JNYkpvbmc?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-11 [흑과백⑬-흑] 진에어, 3사 통합 '규모의 경제'…인천·부산 듀얼 허브 구축 / 12-11 조원태, 진에어 '장거리'에 셀프 비판…소형기 중심 재편 불가피 / 12-12 [롤챔스] 한상용 감독, \"진에어, 스프링 때와는 다르다\"",
+    "재료": "12-11 착륙 앞두고 하늘에서 '몸싸움'…진에어 조종실에서 위험천만 [지금이뉴스] / 12-11 [흑과백⑬-흑] 진에어, 3사 통합 '규모의 경제'…인천·부산 듀얼 허브 구축 / 12-11 조원태, 진에어 '장거리'에 셀프 비판…소형기 중심 재편 불가피",
     "자금": "외국인 20일 중 15일 순매수, 누적 +64.1억, 당일 +7.0억 · 기관 당일 +8.8억, 누적 +30.9억",
     "위치": "20일선 대비 +9.1%, 거래대금 평소 0.9배, 고가권 마감",
     "up": 40,
@@ -24228,12 +24185,6 @@
    "news": [
     {
      "date": "12-11",
-     "title": "솔트룩스, 정규장 종가 웃돈 1만8630원…미국 증시 약세와 다른 흐름",
-     "source": "CBC뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJUlhKTHVjdVdWejBNaHBnZmUwSUJadWVxNEJvVW9XQ2pjYmFGLUxQa2ZiWmRxYVQwMklBSzVjbnN0WExrRlJkNUtGQ1hDTmdPTVR3SDlYTWp2YjJYVkYxdFp4YkZhMkRU?oc=5"
-    },
-    {
-     "date": "12-11",
      "title": "[특징주] 솔트룩스, CES 2027 대기업 휴머노이드 기대감 확산에 1만8000원 돌파",
      "source": "와이드경제",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GU1dkRGRrZGhCYVpBdGlEUUdqZlJrRi00emNXNUtJQVNiUjFyTkVGb0drcERKV2Nrcm9qdjkxMHpsZXAtVExhZ1JHdlRPRkFaTmEzWFlWby1CZUFGTW1CaGh1UUktM3VyTEFxSg?oc=5"
@@ -24252,7 +24203,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-11 솔트룩스, 정규장 종가 웃돈 1만8630원…미국 증시 약세와 다른 흐름 / 12-11 [특징주] 솔트룩스, CES 2027 대기업 휴머노이드 기대감 확산에 1만8000원 돌파 / 12-11 솔트룩스, 13% 넘는 큰 폭의 주가 상승세 보여",
+    "재료": "12-11 [특징주] 솔트룩스, CES 2027 대기업 휴머노이드 기대감 확산에 1만8000원 돌파 / 12-11 솔트룩스, 13% 넘는 큰 폭의 주가 상승세 보여 / 12-11 [마감분석] 솔트룩스, 14.74% 상승하며 1만 8,600원에 마감",
     "자금": "외국인 20일 중 16일 순매수, 누적 -25.9억, 당일 -16.5억 · 기관 당일 +29.6억, 누적 +29.1억",
     "위치": "20일선 대비 +48.4%, 거래대금 평소 17.6배, 고가권 마감",
     "up": 30,
@@ -25398,9 +25349,9 @@
     },
     {
      "date": "12-13",
-     "title": "[단독] 삼성전자, 리벨리온에 2억 달러 투자한다",
-     "source": "서울경제",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxd3RjZ2ttS2s0SEtRclJ6TWsxX0hMLUgwb2hyOHZaT2RKeGlFV3JHenBxODd5bGZtNHZQTklUMlY5Zks4ZXhVeTlPeF9TeS02TWfSAVNBVV95cUxNTlhzNERhcTY4YjAwYU5SNWF0MG1zbEZ5bjdhZUYyZXNVNWlyNlVlYW9DZ1JqUW9SV09Hal9mSHNraUxkbWRmb0pWdG1aMkxDRjQ2dw?oc=5"
+     "title": "SK하이닉스·삼성전자 HBM 점유율 격차 한자릿수로…HBM4에 시장 판도 변화",
+     "source": "조선일보",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRzlWeElRVEk3Y0VQejNJN0xORmtaR1M2cXByaFlaU05ES0NMUXE2LU4wZFNndHE2endiT1kwOW5VVTJ5RHFSdEhWZENPRTFHMlAtVUxpeGdTWk9mWFNfZ25BNkJJLXhMX1ZTYzJxa2pjcW04NXZkM180M1QwUXM5Vzg5UQ?oc=5"
     },
     {
      "date": "12-13",
@@ -25410,19 +25361,19 @@
     },
     {
      "date": "12-13",
-     "title": "용량 더 키웠다…삼성전자, CES서 키친핏 냉장고 신제품 첫선",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sbUJTXzdYTTZEVDRmMTlxQVpzTkZWLUFpcVpXYnhVNWNnOVJBMVlpZHR1alBxNkJ2LW02UktVbmxTYlNaY2FlVXU5d3o4bVpPTXFueEtXeWQwU3NoeUZMd0dDZGNFTEZLNXdPa9IBckFVX3lxTE5DMnBacHhza1JrcVVrM3NtYUFxUUhscFE0OXkxUDJBUS0zTENFRDJTQTh4akdrTm9lVnY4RG5CZ2tOYzdMbGFMcnExSHpUV3BNLXRmSnBHYTRNSUZZcjQ4RGd1X2FLamZBUk5jZ0hfR1NZUQ?oc=5"
+     "title": "[단독] 삼성전자, 리벨리온에 2억 달러 투자한다",
+     "source": "서울경제",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxd3RjZ2ttS2s0SEtRclJ6TWsxX0hMLUgwb2hyOHZaT2RKeGlFV3JHenBxODd5bGZtNHZQTklUMlY5Zks4ZXhVeTlPeF9TeS02TWfSAVNBVV95cUxNTlhzNERhcTY4YjAwYU5SNWF0MG1zbEZ5bjdhZUYyZXNVNWlyNlVlYW9DZ1JqUW9SV09Hal9mSHNraUxkbWRmb0pWdG1aMkxDRjQ2dw?oc=5"
     },
     {
      "date": "12-13",
-     "title": "삼성전자, 리벨리온에 3000억 규모 지분 투자 검토",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xNGh5RldDb1lwR245bDYzNkNYUFZsX1RCYldhOENLaTFXMFZmTWFVX1lIWmQ3WHFjRktLWDVVM3J4MGpqcUlxSmt0RUhlNnhpTXVwcFJJQWpDQWpT?oc=5"
+     "title": "삼성전자, AI반도체 설계기업 리벨리온 투자 검토",
+     "source": "연합뉴스TV",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IbDNyLWVBMjBnWk1hWUVscUkwREJiT3hTcXd1UVp1Q3FEWnpodFQzMFZXTjJVQWhKU1F5N3BjLUw4cFZTNU55b0pNRXRrMUNOZklGSEhjQnFfYjNBMURid0dJN3Rjb0E?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-13 1년 만에 판이 달라졌다…삼성전자 무서운 추격에 '술렁' / 12-13 [단독] 삼성전자, 리벨리온에 2억 달러 투자한다 / 12-13 삼성전자, 토종 AI반도체 '리벨리온'에 3천억 베팅…몸값 5조원 책정",
+    "재료": "12-13 1년 만에 판이 달라졌다…삼성전자 무서운 추격에 '술렁' / 12-13 SK하이닉스·삼성전자 HBM 점유율 격차 한자릿수로…HBM4에 시장 판도 변화 / 12-13 삼성전자, 토종 AI반도체 '리벨리온'에 3천억 베팅…몸값 5조원 책정",
     "자금": "외국인 20일 중 7일 순매수, 누적 -14,514.9억, 당일 -8,975.7억 · 기관 당일 -2,025.0억, 누적 +6,056.4억",
     "위치": "20일선 대비 -5.9%, 거래대금 평소 0.9배, 고가 대비 밀린 마감",
     "up": 70,
@@ -26084,9 +26035,21 @@
    "news": [
     {
      "date": "12-13",
-     "title": "삼성전자·SK하이닉스 시총 비중 44.6%… 7개월 만에 최저",
-     "source": "Chosunbiz",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb1B2UnJOWk5tYjRldDBlNVlCaUdQNFBlbVpYdU1IdFVVSGhoU2V0LXVWYVM2VjA0VXVPVFhwR3NpUTRiVkd3RTFTR1ZjNmpFRVFMdTU3T3JJeTYzcHZUU0hGRUNucHhvVkpvQk41dmExdlJDbUlmLVNweUJYZkFiS1FWaFJNTXc20gGcAUFVX3lxTE5vUUxxd3RDN3Z4NlR0blJCcG1QTHNzTE5vOTZRcjVlcHY2eW5YV3V0S2tDZjZJSTN2RERRMFF0dVRmMFJnclBBcHNhTHFXeVBOdWFESHUxOU5uWVRGSWVPR1AxNnYzV0E0Tkt4dmk3VU8zY3Q1ZUNqM3JKNWFZZHduSnF4NnBrdHU5RGRxYVBXRXZaWXFOaS1KcVdrbg?oc=5"
+     "title": "SK하이닉스·삼성전자 HBM 점유율 격차 한자릿수로…HBM4에 시장 판도 변화",
+     "source": "조선일보",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRzlWeElRVEk3Y0VQejNJN0xORmtaR1M2cXByaFlaU05ES0NMUXE2LU4wZFNndHE2endiT1kwOW5VVTJ5RHFSdEhWZENPRTFHMlAtVUxpeGdTWk9mWFNfZ25BNkJJLXhMX1ZTYzJxa2pjcW04NXZkM180M1QwUXM5Vzg5UQ?oc=5"
+    },
+    {
+     "date": "12-13",
+     "title": "SK하이닉스, 생산체계 재편…전공정 증설 맞춰 후공정 확충",
+     "source": "PRESS9",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45OVM1c3BxbFhwZF9NZXJ3OHRFeU9kcHZSSWRqeWFiMy1hR3pab3BLY1Nabm03ZFM4TzEyN1VOMWRmWW1XZGprcWU5anRmTUxkWE9EWU5UZmNHUWhlT0xsbGFIdzU?oc=5"
+    },
+    {
+     "date": "12-13",
+     "title": "[주간수급리포트] 외인·기관, SK하이닉스만 4조 팔았다⋯개미도 ‘팔자’",
+     "source": "이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tSVZyN2dTTk4yYWxhaTh2bkF4MTBIZE1JTTZkWDFlMXZKLTZYbWlLZXMyd0dXV2tOWE8yY2V1SmNrcHBfTjdfX1I4RjFGNWlLYWxqYw?oc=5"
     },
     {
      "date": "12-13",
@@ -26099,22 +26062,10 @@
      "title": "SK하이닉스, GSA '우수 아태 반도체 기업상' 2년 연속 수상",
      "source": "뉴스핌",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5c3pVQ1pSREdhZnJFLWMwRjFUTkNVSy1CTU8wSExadklxeXNvaUZaQzF3VnY5end0OEhHMWFvaWZhNFFFZG1Qek4yc1lPcmMzd0hUYk9yaF9ZSVVz?oc=5"
-    },
-    {
-     "date": "12-13",
-     "title": "삼성전자, HBM 점유율 35%로 상승…SK하이닉스와 격차 9%p로 축소 |",
-     "source": "연합인포맥스",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2MmI4RGZnLUlIakZwaExTNTZwbDFqaUNJRjRVdTdIaXhSR0J5SHlqX0EyTFRKQXJGRFA1TEpfSE52ODhjLWlFZFhYU3lYTmcwUTlSTWJhOHpBM3RDazQzbGhjLWUyWF9mb2pneVJYLXhDTE9K?oc=5"
-    },
-    {
-     "date": "12-13",
-     "title": "SK하이닉스, GSA 어워즈 2년 연속 수상…AI 메모리 선도",
-     "source": "뉴스톱",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02RmZHeXZDdVFxQ1h4dlZxcUpQSEIzX0J1NVQ5b3lxNi1QR3NyTTFtTUZ2bUNueG1nUXkwR2lVM19EcFNCelNFMS1nVUFkWnJ4ZXRFZ3F5UU9TOGJ5cFE?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-13 삼성전자·SK하이닉스 시총 비중 44.6%… 7개월 만에 최저 / 12-13 [단독] 국내외 대관 강화하는 SK하이닉스…文정부 출신 윤재관 부사장 선임 / 12-13 SK하이닉스, GSA '우수 아태 반도체 기업상' 2년 연속 수상",
+    "재료": "12-13 SK하이닉스·삼성전자 HBM 점유율 격차 한자릿수로…HBM4에 시장 판도 변화 / 12-13 SK하이닉스, 생산체계 재편…전공정 증설 맞춰 후공정 확충 / 12-13 [주간수급리포트] 외인·기관, SK하이닉스만 4조 팔았다⋯개미도 ‘팔자’",
     "자금": "외국인 20일 중 5일 순매수, 누적 -29,256.8억, 당일 -9,465.9억 · 기관 당일 -2,381.4억, 누적 -45,673.9억",
     "위치": "20일선 대비 -1.4%, 거래대금 평소 0.8배, 고가 대비 밀린 마감",
     "up": 70,
@@ -26127,6 +26078,1372 @@
     "down_scenario": [
      "재료 효과 소멸 시 차익 매물",
      "20일선 1,181,900원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "상승 점수는 과거 120거래일 검증으로 정한 규칙 점수입니다. 확률이 아닙니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "009150",
+   "type": "관심",
+   "sector": "전기·전자",
+   "market": "KOSPI",
+   "close": 895000.0,
+   "chg": -8.210000038146973,
+   "value": 493965942000.0,
+   "turnover_x": 0.5980551168276046,
+   "disparity": 1.5660463004993241,
+   "clv": 0.16666666666666666,
+   "ma20": 881200.0,
+   "high60": 1699000.0,
+   "avg_value20": 825953876325.4,
+   "scalp_checks": {
+    "Turnover": false,
+    "등락률": false,
+    "고가권 마감": false,
+    "당일+전일 수급": false,
+    "테마 동반": true
+   },
+   "scalp_score": 1,
+   "swing_checks": {
+    "순매수일": false,
+    "누적 양수": true,
+    "정배열": false,
+    "이격": true
+   },
+   "swing_score": 2,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 9,
+    "inst_buy_days": 10,
+    "both_buy_days": 11,
+    "foreign_cum": -101768469000.0,
+    "inst_cum": 245512221000.0,
+    "both_cum": 143743752000.0,
+    "foreign_today": -88506673000.0,
+    "inst_today": -84475730500.0,
+    "both_today": -172982403500.0,
+    "both_prev": 11683245000.0
+   },
+   "passed": "미통과",
+   "scores": {
+    "단타": 70,
+    "스윙": 70
+   },
+   "name": "삼성전기",
+   "chart": [
+    {
+     "o": 1355000.0,
+     "h": 1360000.0,
+     "l": 1318000.0,
+     "c": 1337000.0,
+     "v": 637696789000.0,
+     "t": "2026-09-14"
+    },
+    {
+     "o": 1311000.0,
+     "h": 1354000.0,
+     "l": 1307000.0,
+     "c": 1317000.0,
+     "v": 415731774500.0,
+     "t": "2026-09-15"
+    },
+    {
+     "o": 1310000.0,
+     "h": 1383000.0,
+     "l": 1305000.0,
+     "c": 1381000.0,
+     "v": 584007340000.0,
+     "t": "2026-09-16"
+    },
+    {
+     "o": 1388000.0,
+     "h": 1410000.0,
+     "l": 1330000.0,
+     "c": 1330000.0,
+     "v": 580388064000.0,
+     "t": "2026-09-17"
+    },
+    {
+     "o": 1394000.0,
+     "h": 1409000.0,
+     "l": 1388000.0,
+     "c": 1388000.0,
+     "v": 1225804570500.0,
+     "t": "2026-09-18"
+    },
+    {
+     "o": 1432000.0,
+     "h": 1443000.0,
+     "l": 1396000.0,
+     "c": 1429000.0,
+     "v": 838426007500.0,
+     "t": "2026-09-21"
+    },
+    {
+     "o": 1491000.0,
+     "h": 1548000.0,
+     "l": 1464000.0,
+     "c": 1486000.0,
+     "v": 1367682412000.0,
+     "t": "2026-09-22"
+    },
+    {
+     "o": 1543000.0,
+     "h": 1544000.0,
+     "l": 1472000.0,
+     "c": 1507000.0,
+     "v": 743457672000.0,
+     "t": "2026-09-23"
+    },
+    {
+     "o": 1552000.0,
+     "h": 1587000.0,
+     "l": 1475000.0,
+     "c": 1499000.0,
+     "v": 1005301858000.0,
+     "t": "2026-09-28"
+    },
+    {
+     "o": 1525000.0,
+     "h": 1560000.0,
+     "l": 1493000.0,
+     "c": 1528000.0,
+     "v": 892032345000.0,
+     "t": "2026-09-29"
+    },
+    {
+     "o": 1560000.0,
+     "h": 1579000.0,
+     "l": 1508000.0,
+     "c": 1513000.0,
+     "v": 771608664097.0,
+     "t": "2026-09-30"
+    },
+    {
+     "o": 1495000.0,
+     "h": 1563000.0,
+     "l": 1462000.0,
+     "c": 1561000.0,
+     "v": 973470352500.0,
+     "t": "2026-10-01"
+    },
+    {
+     "o": 1545000.0,
+     "h": 1582000.0,
+     "l": 1532000.0,
+     "c": 1581000.0,
+     "v": 778547710000.0,
+     "t": "2026-10-02"
+    },
+    {
+     "o": 1628000.0,
+     "h": 1685000.0,
+     "l": 1616000.0,
+     "c": 1675000.0,
+     "v": 1304906516569.0,
+     "t": "2026-10-06"
+    },
+    {
+     "o": 1675000.0,
+     "h": 1699000.0,
+     "l": 1601000.0,
+     "c": 1604000.0,
+     "v": 979736014870.0,
+     "t": "2026-10-07"
+    },
+    {
+     "o": 1612000.0,
+     "h": 1620000.0,
+     "l": 1546000.0,
+     "c": 1546000.0,
+     "v": 873806672350.0,
+     "t": "2026-10-08"
+    },
+    {
+     "o": 1551000.0,
+     "h": 1583000.0,
+     "l": 1476000.0,
+     "c": 1487000.0,
+     "v": 958019730613.0,
+     "t": "2026-10-12"
+    },
+    {
+     "o": 1420000.0,
+     "h": 1447000.0,
+     "l": 1333000.0,
+     "c": 1363000.0,
+     "v": 1323542725000.0,
+     "t": "2026-10-13"
+    },
+    {
+     "o": 1372000.0,
+     "h": 1414000.0,
+     "l": 1348000.0,
+     "c": 1374000.0,
+     "v": 775335039867.0,
+     "t": "2026-10-14"
+    },
+    {
+     "o": 1243000.0,
+     "h": 1262000.0,
+     "l": 1131000.0,
+     "c": 1163000.0,
+     "v": 1452736556000.0,
+     "t": "2026-10-15"
+    },
+    {
+     "o": 1218000.0,
+     "h": 1222000.0,
+     "l": 1154000.0,
+     "c": 1188000.0,
+     "v": 858781908350.0,
+     "t": "2026-10-16"
+    },
+    {
+     "o": 1110000.0,
+     "h": 1175000.0,
+     "l": 1100000.0,
+     "c": 1170000.0,
+     "v": 982505267571.0,
+     "t": "2026-10-19"
+    },
+    {
+     "o": 1168000.0,
+     "h": 1206000.0,
+     "l": 1128000.0,
+     "c": 1155000.0,
+     "v": 838611386500.0,
+     "t": "2026-10-20"
+    },
+    {
+     "o": 1182000.0,
+     "h": 1215000.0,
+     "l": 1155000.0,
+     "c": 1168000.0,
+     "v": 723176317000.0,
+     "t": "2026-10-21"
+    },
+    {
+     "o": 1182000.0,
+     "h": 1234000.0,
+     "l": 1135000.0,
+     "c": 1145000.0,
+     "v": 974697432500.0,
+     "t": "2026-10-22"
+    },
+    {
+     "o": 1095000.0,
+     "h": 1122000.0,
+     "l": 1048000.0,
+     "c": 1122000.0,
+     "v": 833175464000.0,
+     "t": "2026-10-23"
+    },
+    {
+     "o": 1097000.0,
+     "h": 1142000.0,
+     "l": 1092000.0,
+     "c": 1118000.0,
+     "v": 536345709500.0,
+     "t": "2026-10-26"
+    },
+    {
+     "o": 1167000.0,
+     "h": 1234000.0,
+     "l": 1167000.0,
+     "c": 1201000.0,
+     "v": 933404754000.0,
+     "t": "2026-10-27"
+    },
+    {
+     "o": 1242000.0,
+     "h": 1338000.0,
+     "l": 1208000.0,
+     "c": 1306000.0,
+     "v": 1199056928000.0,
+     "t": "2026-10-28"
+    },
+    {
+     "o": 1310000.0,
+     "h": 1324000.0,
+     "l": 1210000.0,
+     "c": 1293000.0,
+     "v": 1456726819500.0,
+     "t": "2026-10-29"
+    },
+    {
+     "o": 1221000.0,
+     "h": 1227000.0,
+     "l": 1155000.0,
+     "c": 1196000.0,
+     "v": 1039169982500.0,
+     "t": "2026-10-30"
+    },
+    {
+     "o": 1166000.0,
+     "h": 1214000.0,
+     "l": 1160000.0,
+     "c": 1193000.0,
+     "v": 713073557412.0,
+     "t": "2026-11-02"
+    },
+    {
+     "o": 1155000.0,
+     "h": 1169000.0,
+     "l": 1097000.0,
+     "c": 1105000.0,
+     "v": 701640536000.0,
+     "t": "2026-11-03"
+    },
+    {
+     "o": 1155000.0,
+     "h": 1164000.0,
+     "l": 1055000.0,
+     "c": 1115000.0,
+     "v": 959096468000.0,
+     "t": "2026-11-04"
+    },
+    {
+     "o": 1067000.0,
+     "h": 1073000.0,
+     "l": 934000.0,
+     "c": 944000.0,
+     "v": 1373766762500.0,
+     "t": "2026-11-05"
+    },
+    {
+     "o": 803000.0,
+     "h": 891000.0,
+     "l": 796000.0,
+     "c": 870000.0,
+     "v": 1349906684916.0,
+     "t": "2026-11-06"
+    },
+    {
+     "o": 847000.0,
+     "h": 885000.0,
+     "l": 834000.0,
+     "c": 843000.0,
+     "v": 773809622000.0,
+     "t": "2026-11-09"
+    },
+    {
+     "o": 911000.0,
+     "h": 918000.0,
+     "l": 862000.0,
+     "c": 882000.0,
+     "v": 611511985000.0,
+     "t": "2026-11-10"
+    },
+    {
+     "o": 877000.0,
+     "h": 923000.0,
+     "l": 858000.0,
+     "c": 923000.0,
+     "v": 588420638500.0,
+     "t": "2026-11-11"
+    },
+    {
+     "o": 930000.0,
+     "h": 960000.0,
+     "l": 870000.0,
+     "c": 886000.0,
+     "v": 849367463000.0,
+     "t": "2026-11-12"
+    },
+    {
+     "o": 913000.0,
+     "h": 944000.0,
+     "l": 846000.0,
+     "c": 855000.0,
+     "v": 707565229000.0,
+     "t": "2026-11-13"
+    },
+    {
+     "o": 863000.0,
+     "h": 867000.0,
+     "l": 778000.0,
+     "c": 785000.0,
+     "v": 758704069338.0,
+     "t": "2026-11-16"
+    },
+    {
+     "o": 761000.0,
+     "h": 790000.0,
+     "l": 746000.0,
+     "c": 754000.0,
+     "v": 541319771000.0,
+     "t": "2026-11-17"
+    },
+    {
+     "o": 793000.0,
+     "h": 817000.0,
+     "l": 747000.0,
+     "c": 810000.0,
+     "v": 841857541500.0,
+     "t": "2026-11-18"
+    },
+    {
+     "o": 810000.0,
+     "h": 885000.0,
+     "l": 797000.0,
+     "c": 885000.0,
+     "v": 835821889000.0,
+     "t": "2026-11-19"
+    },
+    {
+     "o": 821000.0,
+     "h": 832000.0,
+     "l": 768000.0,
+     "c": 774000.0,
+     "v": 823030202620.0,
+     "t": "2026-11-20"
+    },
+    {
+     "o": 763000.0,
+     "h": 796000.0,
+     "l": 744000.0,
+     "c": 778000.0,
+     "v": 706743266050.0,
+     "t": "2026-11-23"
+    },
+    {
+     "o": 863000.0,
+     "h": 885000.0,
+     "l": 845000.0,
+     "c": 858000.0,
+     "v": 745088042000.0,
+     "t": "2026-11-24"
+    },
+    {
+     "o": 815000.0,
+     "h": 816000.0,
+     "l": 743000.0,
+     "c": 755000.0,
+     "v": 653269140000.0,
+     "t": "2026-11-25"
+    },
+    {
+     "o": 781000.0,
+     "h": 818000.0,
+     "l": 768000.0,
+     "c": 784000.0,
+     "v": 633170999500.0,
+     "t": "2026-11-26"
+    },
+    {
+     "o": 776000.0,
+     "h": 821000.0,
+     "l": 754000.0,
+     "c": 821000.0,
+     "v": 732135296500.0,
+     "t": "2026-11-27"
+    },
+    {
+     "o": 836000.0,
+     "h": 920000.0,
+     "l": 830000.0,
+     "c": 915000.0,
+     "v": 1141773378500.0,
+     "t": "2026-11-30"
+    },
+    {
+     "o": 929000.0,
+     "h": 975000.0,
+     "l": 903000.0,
+     "c": 941000.0,
+     "v": 1025014888000.0,
+     "t": "2026-12-01"
+    },
+    {
+     "o": 980000.0,
+     "h": 1035500.0,
+     "l": 971000.0,
+     "c": 995000.0,
+     "v": 1038941523000.0,
+     "t": "2026-12-02"
+    },
+    {
+     "o": 989000.0,
+     "h": 1096000.0,
+     "l": 986500.0,
+     "c": 1060000.0,
+     "v": 1195832285500.0,
+     "t": "2026-12-03"
+    },
+    {
+     "o": 1097000.0,
+     "h": 1104000.0,
+     "l": 959000.0,
+     "c": 965000.0,
+     "v": 1604246295500.0,
+     "t": "2026-12-04"
+    },
+    {
+     "o": 1003000.0,
+     "h": 1009000.0,
+     "l": 938000.0,
+     "c": 959000.0,
+     "v": 765911891500.0,
+     "t": "2026-12-07"
+    },
+    {
+     "o": 923000.0,
+     "h": 970000.0,
+     "l": 915000.0,
+     "c": 968000.0,
+     "v": 680573244000.0,
+     "t": "2026-12-08"
+    },
+    {
+     "o": 938000.0,
+     "h": 974000.0,
+     "l": 930000.0,
+     "c": 947000.0,
+     "v": 367925740000.0,
+     "t": "2026-12-09"
+    },
+    {
+     "o": 999000.0,
+     "h": 1010000.0,
+     "l": 950000.0,
+     "c": 975000.0,
+     "v": 720152834000.0,
+     "t": "2026-12-10"
+    },
+    {
+     "o": 910000.0,
+     "h": 915000.0,
+     "l": 891000.0,
+     "c": 895000.0,
+     "v": 493965942000.0,
+     "t": "2026-12-11"
+    }
+   ],
+   "flow_series": [
+    {
+     "t": "2026-11-16",
+     "f": -995.0,
+     "i": -814.5
+    },
+    {
+     "t": "2026-11-17",
+     "f": -51.4,
+     "i": -266.2
+    },
+    {
+     "t": "2026-11-18",
+     "f": -96.2,
+     "i": 662.4
+    },
+    {
+     "t": "2026-11-19",
+     "f": -159.4,
+     "i": 1095.2
+    },
+    {
+     "t": "2026-11-20",
+     "f": -2424.9,
+     "i": -1371.5
+    },
+    {
+     "t": "2026-11-23",
+     "f": 32.8,
+     "i": 381.7
+    },
+    {
+     "t": "2026-11-24",
+     "f": 780.6,
+     "i": 936.9
+    },
+    {
+     "t": "2026-11-25",
+     "f": -1263.6,
+     "i": -819.3
+    },
+    {
+     "t": "2026-11-26",
+     "f": 672.4,
+     "i": 599.1
+    },
+    {
+     "t": "2026-11-27",
+     "f": 428.7,
+     "i": 169.9
+    },
+    {
+     "t": "2026-11-30",
+     "f": 2365.5,
+     "i": 906.9
+    },
+    {
+     "t": "2026-12-01",
+     "f": 1017.6,
+     "i": 898.3
+    },
+    {
+     "t": "2026-12-02",
+     "f": 2096.3,
+     "i": -214.9
+    },
+    {
+     "t": "2026-12-03",
+     "f": 916.3,
+     "i": 1221.2
+    },
+    {
+     "t": "2026-12-04",
+     "f": -1126.0,
+     "i": -503.9
+    },
+    {
+     "t": "2026-12-07",
+     "f": -863.7,
+     "i": -65.7
+    },
+    {
+     "t": "2026-12-08",
+     "f": -675.2,
+     "i": -220.5
+    },
+    {
+     "t": "2026-12-09",
+     "f": 200.8,
+     "i": -400.4
+    },
+    {
+     "t": "2026-12-10",
+     "f": -988.3,
+     "i": 1105.1
+    },
+    {
+     "t": "2026-12-11",
+     "f": -885.1,
+     "i": -844.8
+    }
+   ],
+   "news": [
+    {
+     "date": "12-13",
+     "title": "브로드컴·日 토판 합작사, 반도체 유리기판 파일럿 라인 구축…삼성전기 경쟁 불가피",
+     "source": "전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1QOXFoYWRnQTBIUy0zNVBWajc4Y29CVXhFWlpsMmc5VEdVMjc4VnZRdU5OU3VmUzBBR1VHRzladzlsb0hGLU9jeERVNnZPZw?oc=5"
+    },
+    {
+     "date": "12-13",
+     "title": "241만원 찍었던 삼성전기, 89만원대로 추락…목표주가 135만원 vs 300만원",
+     "source": "데일리25",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RQTRFZkNyV1Fpa3M5NmZQTzVVc0dtY1BwY05MOWwxdjE2dnZiR25WblR4WFl4dkhTaklVeXZlemlydVJHbDdlZ2UyazdieHlCQW83TmQ3dDU5T0ZxaUM1MmZ1ZUFEdHl3c2FRMGtn?oc=5"
+    },
+    {
+     "date": "12-13",
+     "title": "삼성전기, 코스피 급락 속 8.21% 하락…3분기 영업이익은 165.5% 증가",
+     "source": "CBC뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJSGFGaEo1ZFQ3LXhlNnZfZk82TXdwbWZ2azYzcVB0TkRobVBMMVhWTDJtZFRXSjU4QVhDZ01ZaUNOakxfSnRPY3E0dElTZ2lJR3MwLTVJTGk1Zlp1N2ZkNEJDS1MtNGJW?oc=5"
+    },
+    {
+     "date": "12-13",
+     "title": "삼성전기 외국인 수급 반전…주간 3280억 순매도",
+     "source": "비건뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vQVMwOGllTlJTME9NQXV3a1UtVmUxRnFOeXk4aXhsRkxMc2R0aU9uQjJKOW5WTndfVU1ZLTNTMGRodFluU2IzdHBJZEQxYW1vblNLLVk0N1J5UVJZV1lkRXNUR2duZw?oc=5"
+    },
+    {
+     "date": "12-10",
+     "title": "[특징주] 엔스케일 쇼크에 'S7' 급락…삼성전기 5%↓",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nd0dtb0lfUHg2Z3dmdXI2c0lFM3JGMllEbzIzMmJ6MnZRWEg1UTRBZ29oZ0R3YnNjZFJSS2pkUmJwbzRtd2NJWXNpdGJMYk5sRVJfRnFuX3NEbHhU?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-13 브로드컴·日 토판 합작사, 반도체 유리기판 파일럿 라인 구축…삼성전기 경쟁 불가피 / 12-13 241만원 찍었던 삼성전기, 89만원대로 추락…목표주가 135만원 vs 300만원 / 12-13 삼성전기, 코스피 급락 속 8.21% 하락…3분기 영업이익은 165.5% 증가",
+    "자금": "외국인 20일 중 9일 순매수, 누적 -1,017.7억, 당일 -885.1억 · 기관 당일 -844.8억, 누적 +2,455.1억",
+    "위치": "20일선 대비 +1.6%, 거래대금 평소 0.6배, 고가 대비 밀린 마감",
+    "up": 70,
+    "down": 30,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 1,699,000원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 881,200원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "상승 점수는 과거 120거래일 검증으로 정한 규칙 점수입니다. 확률이 아닙니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "402340",
+   "type": "관심",
+   "sector": "기타금융",
+   "market": "KOSPI",
+   "close": 680000.0,
+   "chg": -8.600000381469727,
+   "value": 297097500500.0,
+   "turnover_x": 0.6607778180894788,
+   "disparity": -6.9385520733543204,
+   "clv": 0.06666666666666667,
+   "ma20": 730700.0,
+   "high60": 1201000.0,
+   "avg_value20": 449617847885.7,
+   "scalp_checks": {
+    "Turnover": false,
+    "등락률": false,
+    "고가권 마감": false,
+    "당일+전일 수급": false,
+    "테마 동반": false
+   },
+   "scalp_score": 0,
+   "swing_checks": {
+    "순매수일": false,
+    "누적 양수": true,
+    "정배열": false,
+    "이격": false
+   },
+   "swing_score": 1,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 10,
+    "inst_buy_days": 10,
+    "both_buy_days": 10,
+    "foreign_cum": -20712718000.0,
+    "inst_cum": 154587096000.0,
+    "both_cum": 133874378000.0,
+    "foreign_today": 5130523500.0,
+    "inst_today": -54332429500.0,
+    "both_today": -49201906000.0,
+    "both_prev": -9370843000.0
+   },
+   "passed": "미통과",
+   "scores": {
+    "단타": 70,
+    "스윙": 70
+   },
+   "name": "SK스퀘어",
+   "chart": [
+    {
+     "o": 1034000.0,
+     "h": 1035000.0,
+     "l": 998000.0,
+     "c": 1000000.0,
+     "v": 530072197000.0,
+     "t": "2026-09-14"
+    },
+    {
+     "o": 997000.0,
+     "h": 1022000.0,
+     "l": 994000.0,
+     "c": 1000000.0,
+     "v": 368634270500.0,
+     "t": "2026-09-15"
+    },
+    {
+     "o": 1002000.0,
+     "h": 1020000.0,
+     "l": 988000.0,
+     "c": 1020000.0,
+     "v": 381888042300.0,
+     "t": "2026-09-16"
+    },
+    {
+     "o": 1021000.0,
+     "h": 1043000.0,
+     "l": 1001000.0,
+     "c": 1008000.0,
+     "v": 342356473000.0,
+     "t": "2026-09-17"
+    },
+    {
+     "o": 1054000.0,
+     "h": 1083000.0,
+     "l": 1036000.0,
+     "c": 1079000.0,
+     "v": 565012656000.0,
+     "t": "2026-09-18"
+    },
+    {
+     "o": 1087000.0,
+     "h": 1137000.0,
+     "l": 1080000.0,
+     "c": 1127000.0,
+     "v": 598357452000.0,
+     "t": "2026-09-21"
+    },
+    {
+     "o": 1189000.0,
+     "h": 1189000.0,
+     "l": 1130000.0,
+     "c": 1133000.0,
+     "v": 674630003500.0,
+     "t": "2026-09-22"
+    },
+    {
+     "o": 1179000.0,
+     "h": 1196000.0,
+     "l": 1161000.0,
+     "c": 1190000.0,
+     "v": 1132505220813.0,
+     "t": "2026-09-23"
+    },
+    {
+     "o": 1201000.0,
+     "h": 1201000.0,
+     "l": 1093000.0,
+     "c": 1100000.0,
+     "v": 804706917486.0,
+     "t": "2026-09-28"
+    },
+    {
+     "o": 1096000.0,
+     "h": 1121000.0,
+     "l": 1087000.0,
+     "c": 1118000.0,
+     "v": 481173725000.0,
+     "t": "2026-09-29"
+    },
+    {
+     "o": 1148000.0,
+     "h": 1163000.0,
+     "l": 1119000.0,
+     "c": 1139000.0,
+     "v": 515860581248.0,
+     "t": "2026-09-30"
+    },
+    {
+     "o": 1116000.0,
+     "h": 1160000.0,
+     "l": 1095000.0,
+     "c": 1155000.0,
+     "v": 536007526000.0,
+     "t": "2026-10-01"
+    },
+    {
+     "o": 1151000.0,
+     "h": 1164000.0,
+     "l": 1142000.0,
+     "c": 1160000.0,
+     "v": 401714635500.0,
+     "t": "2026-10-02"
+    },
+    {
+     "o": 1174000.0,
+     "h": 1199000.0,
+     "l": 1140000.0,
+     "c": 1161000.0,
+     "v": 744984831818.0,
+     "t": "2026-10-06"
+    },
+    {
+     "o": 1146000.0,
+     "h": 1195000.0,
+     "l": 1138000.0,
+     "c": 1142000.0,
+     "v": 632786200500.0,
+     "t": "2026-10-07"
+    },
+    {
+     "o": 1142000.0,
+     "h": 1146000.0,
+     "l": 1050000.0,
+     "c": 1050000.0,
+     "v": 1061501149500.0,
+     "t": "2026-10-08"
+    },
+    {
+     "o": 999000.0,
+     "h": 1017000.0,
+     "l": 983000.0,
+     "c": 984000.0,
+     "v": 874155943180.0,
+     "t": "2026-10-12"
+    },
+    {
+     "o": 930000.0,
+     "h": 943000.0,
+     "l": 847000.0,
+     "c": 857000.0,
+     "v": 1022382381000.0,
+     "t": "2026-10-13"
+    },
+    {
+     "o": 863000.0,
+     "h": 892000.0,
+     "l": 835000.0,
+     "c": 852000.0,
+     "v": 520211628500.0,
+     "t": "2026-10-14"
+    },
+    {
+     "o": 772000.0,
+     "h": 795000.0,
+     "l": 750000.0,
+     "c": 765000.0,
+     "v": 863728496402.0,
+     "t": "2026-10-15"
+    },
+    {
+     "o": 788000.0,
+     "h": 806000.0,
+     "l": 760000.0,
+     "c": 784000.0,
+     "v": 421941118212.0,
+     "t": "2026-10-16"
+    },
+    {
+     "o": 759000.0,
+     "h": 780000.0,
+     "l": 736000.0,
+     "c": 780000.0,
+     "v": 384507773070.0,
+     "t": "2026-10-19"
+    },
+    {
+     "o": 778000.0,
+     "h": 778000.0,
+     "l": 722000.0,
+     "c": 741000.0,
+     "v": 356787847860.0,
+     "t": "2026-10-20"
+    },
+    {
+     "o": 761000.0,
+     "h": 799000.0,
+     "l": 758000.0,
+     "c": 779000.0,
+     "v": 521708363500.0,
+     "t": "2026-10-21"
+    },
+    {
+     "o": 766000.0,
+     "h": 794000.0,
+     "l": 738000.0,
+     "c": 751000.0,
+     "v": 359896839000.0,
+     "t": "2026-10-22"
+    },
+    {
+     "o": 740000.0,
+     "h": 777000.0,
+     "l": 719000.0,
+     "c": 775000.0,
+     "v": 467210459000.0,
+     "t": "2026-10-23"
+    },
+    {
+     "o": 752000.0,
+     "h": 787000.0,
+     "l": 745000.0,
+     "c": 769000.0,
+     "v": 302492834000.0,
+     "t": "2026-10-26"
+    },
+    {
+     "o": 821000.0,
+     "h": 874000.0,
+     "l": 821000.0,
+     "c": 828000.0,
+     "v": 701602770956.0,
+     "t": "2026-10-27"
+    },
+    {
+     "o": 850000.0,
+     "h": 927000.0,
+     "l": 837000.0,
+     "c": 921000.0,
+     "v": 1137541418162.0,
+     "t": "2026-10-28"
+    },
+    {
+     "o": 949000.0,
+     "h": 977000.0,
+     "l": 921000.0,
+     "c": 953000.0,
+     "v": 871577273451.0,
+     "t": "2026-10-29"
+    },
+    {
+     "o": 925000.0,
+     "h": 927000.0,
+     "l": 856000.0,
+     "c": 897000.0,
+     "v": 551941034000.0,
+     "t": "2026-10-30"
+    },
+    {
+     "o": 877000.0,
+     "h": 959000.0,
+     "l": 866000.0,
+     "c": 950000.0,
+     "v": 508400584000.0,
+     "t": "2026-11-02"
+    },
+    {
+     "o": 935000.0,
+     "h": 935000.0,
+     "l": 890000.0,
+     "c": 899000.0,
+     "v": 428021374000.0,
+     "t": "2026-11-03"
+    },
+    {
+     "o": 937000.0,
+     "h": 957000.0,
+     "l": 835000.0,
+     "c": 899000.0,
+     "v": 798113980675.0,
+     "t": "2026-11-04"
+    },
+    {
+     "o": 854000.0,
+     "h": 855000.0,
+     "l": 794000.0,
+     "c": 809000.0,
+     "v": 584120715000.0,
+     "t": "2026-11-05"
+    },
+    {
+     "o": 690000.0,
+     "h": 757000.0,
+     "l": 686000.0,
+     "c": 724000.0,
+     "v": 619450809000.0,
+     "t": "2026-11-06"
+    },
+    {
+     "o": 702000.0,
+     "h": 750000.0,
+     "l": 695000.0,
+     "c": 722000.0,
+     "v": 586418319000.0,
+     "t": "2026-11-09"
+    },
+    {
+     "o": 773000.0,
+     "h": 795000.0,
+     "l": 741000.0,
+     "c": 760000.0,
+     "v": 473139969500.0,
+     "t": "2026-11-10"
+    },
+    {
+     "o": 755000.0,
+     "h": 800000.0,
+     "l": 737000.0,
+     "c": 796000.0,
+     "v": 526930137138.0,
+     "t": "2026-11-11"
+    },
+    {
+     "o": 819000.0,
+     "h": 828000.0,
+     "l": 775000.0,
+     "c": 791000.0,
+     "v": 706044766000.0,
+     "t": "2026-11-12"
+    },
+    {
+     "o": 805000.0,
+     "h": 819000.0,
+     "l": 743000.0,
+     "c": 762000.0,
+     "v": 494693122500.0,
+     "t": "2026-11-13"
+    },
+    {
+     "o": 762000.0,
+     "h": 762000.0,
+     "l": 677000.0,
+     "c": 688000.0,
+     "v": 565704229500.0,
+     "t": "2026-11-16"
+    },
+    {
+     "o": 674000.0,
+     "h": 712000.0,
+     "l": 665000.0,
+     "c": 679000.0,
+     "v": 382806674500.0,
+     "t": "2026-11-17"
+    },
+    {
+     "o": 700000.0,
+     "h": 716000.0,
+     "l": 683000.0,
+     "c": 709000.0,
+     "v": 402120873500.0,
+     "t": "2026-11-18"
+    },
+    {
+     "o": 715000.0,
+     "h": 742000.0,
+     "l": 689000.0,
+     "c": 739000.0,
+     "v": 268650582500.0,
+     "t": "2026-11-19"
+    },
+    {
+     "o": 693000.0,
+     "h": 707000.0,
+     "l": 670000.0,
+     "c": 677000.0,
+     "v": 288809453000.0,
+     "t": "2026-11-20"
+    },
+    {
+     "o": 651000.0,
+     "h": 688000.0,
+     "l": 646000.0,
+     "c": 680000.0,
+     "v": 448115336500.0,
+     "t": "2026-11-23"
+    },
+    {
+     "o": 765000.0,
+     "h": 770000.0,
+     "l": 711000.0,
+     "c": 715000.0,
+     "v": 434359219000.0,
+     "t": "2026-11-24"
+    },
+    {
+     "o": 680000.0,
+     "h": 680000.0,
+     "l": 628000.0,
+     "c": 635000.0,
+     "v": 400925870000.0,
+     "t": "2026-11-25"
+    },
+    {
+     "o": 663000.0,
+     "h": 675000.0,
+     "l": 630000.0,
+     "c": 652000.0,
+     "v": 331874800000.0,
+     "t": "2026-11-26"
+    },
+    {
+     "o": 652000.0,
+     "h": 690000.0,
+     "l": 635000.0,
+     "c": 687000.0,
+     "v": 275940962904.0,
+     "t": "2026-11-27"
+    },
+    {
+     "o": 710000.0,
+     "h": 775500.0,
+     "l": 696000.0,
+     "c": 770000.0,
+     "v": 691456939000.0,
+     "t": "2026-11-30"
+    },
+    {
+     "o": 786000.0,
+     "h": 823000.0,
+     "l": 770000.0,
+     "c": 805000.0,
+     "v": 527695147000.0,
+     "t": "2026-12-01"
+    },
+    {
+     "o": 845000.0,
+     "h": 866000.0,
+     "l": 830000.0,
+     "c": 836000.0,
+     "v": 631664114822.0,
+     "t": "2026-12-02"
+    },
+    {
+     "o": 826000.0,
+     "h": 868000.0,
+     "l": 825000.0,
+     "c": 851000.0,
+     "v": 597173163988.0,
+     "t": "2026-12-03"
+    },
+    {
+     "o": 873000.0,
+     "h": 902000.0,
+     "l": 787000.0,
+     "c": 793000.0,
+     "v": 634352971500.0,
+     "t": "2026-12-04"
+    },
+    {
+     "o": 810000.0,
+     "h": 815000.0,
+     "l": 749000.0,
+     "c": 767000.0,
+     "v": 394957886000.0,
+     "t": "2026-12-07"
+    },
+    {
+     "o": 739000.0,
+     "h": 778000.0,
+     "l": 736000.0,
+     "c": 770000.0,
+     "v": 371362040000.0,
+     "t": "2026-12-08"
+    },
+    {
+     "o": 743000.0,
+     "h": 754000.0,
+     "l": 732000.0,
+     "c": 737000.0,
+     "v": 367849919000.0,
+     "t": "2026-12-09"
+    },
+    {
+     "o": 769000.0,
+     "h": 776000.0,
+     "l": 730000.0,
+     "c": 744000.0,
+     "v": 481843652500.0,
+     "t": "2026-12-10"
+    },
+    {
+     "o": 707000.0,
+     "h": 708000.0,
+     "l": 678000.0,
+     "c": 680000.0,
+     "v": 297097500500.0,
+     "t": "2026-12-11"
+    }
+   ],
+   "flow_series": [
+    {
+     "t": "2026-11-16",
+     "f": 280.5,
+     "i": -1260.0
+    },
+    {
+     "t": "2026-11-17",
+     "f": -106.8,
+     "i": 359.5
+    },
+    {
+     "t": "2026-11-18",
+     "f": -26.2,
+     "i": 457.9
+    },
+    {
+     "t": "2026-11-19",
+     "f": -67.8,
+     "i": 539.6
+    },
+    {
+     "t": "2026-11-20",
+     "f": -143.5,
+     "i": -125.6
+    },
+    {
+     "t": "2026-11-23",
+     "f": 220.8,
+     "i": 60.8
+    },
+    {
+     "t": "2026-11-24",
+     "f": -484.9,
+     "i": 352.7
+    },
+    {
+     "t": "2026-11-25",
+     "f": 259.3,
+     "i": -513.0
+    },
+    {
+     "t": "2026-11-26",
+     "f": 126.3,
+     "i": 359.6
+    },
+    {
+     "t": "2026-11-27",
+     "f": 266.1,
+     "i": -13.6
+    },
+    {
+     "t": "2026-11-30",
+     "f": 86.7,
+     "i": 893.8
+    },
+    {
+     "t": "2026-12-01",
+     "f": -289.7,
+     "i": 1009.9
+    },
+    {
+     "t": "2026-12-02",
+     "f": 594.2,
+     "i": -141.4
+    },
+    {
+     "t": "2026-12-03",
+     "f": -658.8,
+     "i": 653.8
+    },
+    {
+     "t": "2026-12-04",
+     "f": -439.6,
+     "i": 733.0
+    },
+    {
+     "t": "2026-12-07",
+     "f": -120.6,
+     "i": -252.9
+    },
+    {
+     "t": "2026-12-08",
+     "f": -235.1,
+     "i": -122.8
+    },
+    {
+     "t": "2026-12-09",
+     "f": 245.6,
+     "i": -573.4
+    },
+    {
+     "t": "2026-12-10",
+     "f": 235.0,
+     "i": -328.7
+    },
+    {
+     "t": "2026-12-11",
+     "f": 51.3,
+     "i": -543.3
+    }
+   ],
+   "news": [
+    {
+     "date": "12-11",
+     "title": "SK스퀘어, 자회사 SK하이닉스 자기주식 3만1,019주 처분 결정… 27억7,461만원 규모",
+     "source": "CEO Economy",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mLVp5Vm8tRlE4VUFFYXJqdTNoOFZuTkU1Y2VEMk13azNJWEZKNVpVLU1rZkFnTi1Nd1hhVGExeUF0bTlEWmstUURkOFc2czZTZGFfbWExMGNxN2ZP?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "[특징주] SK스퀘어, 장중 6%대 약세 나타내며 70만원 하회",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA0MGo1cVZfNW1YNVBSM0hWelhUZEI2QXZDMjlrWjV3Y1ZuaTRrTklBLXdIbFY0ak9zXzEtQlZJU29lNGppOUQtb0t1TQ?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-11 SK스퀘어, 자회사 SK하이닉스 자기주식 3만1,019주 처분 결정… 27억7,461만원 규모 / 12-11 [특징주] SK스퀘어, 장중 6%대 약세 나타내며 70만원 하회",
+    "자금": "외국인 20일 중 10일 순매수, 누적 -207.1억, 당일 +51.3억 · 기관 당일 -543.3억, 누적 +1,545.9억",
+    "위치": "20일선 대비 -6.9%, 거래대금 평소 0.7배, 고가 대비 밀린 마감",
+    "up": 70,
+    "down": 30,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 1,201,000원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 730,700원까지 되돌림 가능성"
     ],
     "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
     "summary": "상승 점수는 과거 120거래일 검증으로 정한 규칙 점수입니다. 확률이 아닙니다.",
