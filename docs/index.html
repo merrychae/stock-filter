@@ -109,7 +109,7 @@ footer{font-size:11px;color:var(--sub);text-align:center;padding:0 24px 30px;lin
 </div>
 <div class="bar0"><div class="crit" id="crit"></div><div class="bbtn"><button class="rall" id="rld">↻ 새로고침</button><button class="rall" id="rall">↻ 전체 뉴스</button></div></div>
 <main id="list"></main>
-<footer>종목 선정·차트·수급은 평일 장 마감 후 자동 갱신되고, 뉴스는 ↻ 버튼으로 바로 새로 불러올 수 있습니다. 상승·하락 점수는 근거의 강약을 나타낸 점수일 뿐 확률이 아니며, 이 페이지는 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.</footer>
+<footer>종목 선정·차트는 평일 장중 15분마다 잠정 갱신(수급은 전일까지), 장 마감 후 확정 갱신되고, 뉴스는 ↻ 버튼으로 바로 새로 불러올 수 있습니다. 상승·하락 점수는 근거의 강약을 나타낸 점수일 뿐 확률이 아니며, 이 페이지는 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.</footer>
 <script>
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -326,7 +326,9 @@ async function loadData(){
     const d = await r.json(); d.stocks = d.stocks.concat(d.watch || []); DATA = d;
     const dt = d.date.replace(/(\d{4})(\d{2})(\d{2})/, "$1.$2.$3");
     const gen = (d.generated_at || "").slice(5).replace("-", ".");
-    $("#meta").textContent = `${dt} 장마감 기준 · ${d.counts.scanned.toLocaleString()}종목 · 단타 ${d.counts["단타"]} · 스윙 ${d.counts["스윙"]}` + (gen ? ` · ${gen} 갱신` : "");
+    $("#meta").innerHTML = (d.live
+      ? `<b style="color:var(--red)">● 장중</b> ${esc(gen.slice(6))} 잠정 · 수급은 전일까지`
+      : `${dt} 장마감 기준`) + ` · ${d.counts.scanned.toLocaleString()}종목 · 단타 ${d.counts["단타"]} · 스윙 ${d.counts["스윙"]}` + (gen && !d.live ? ` · ${esc(gen)} 갱신` : "");
     return true;
   } catch(e) {
     if (!DATA){ $("#meta").textContent = ""; $("#list").innerHTML = '<div class="empty">아직 분석 데이터가 없어요.<br>첫 자동 실행이 끝나면 여기에 종목이 표시됩니다.</div>'; }
@@ -334,6 +336,14 @@ async function loadData(){
   }
 }
 loadData().then(ok => ok && render());
+// 장중에는 페이지를 열어 두면 3분마다 새 결과를 확인 (바뀌었을 때만 다시 그림)
+setInterval(async () => {
+  const now = new Date(), kst = new Date(now.getTime() + (now.getTimezoneOffset() + 540) * 60000);
+  const hm = kst.getHours() * 100 + kst.getMinutes(), wd = kst.getDay();
+  if (busy || document.hidden || wd === 0 || wd === 6 || hm < 900 || hm > 1600) return;
+  const before = DATA?.generated_at;
+  if (await loadData() && DATA.generated_at !== before && TAB !== "검증") render();
+}, 180000);
 
 const ptr = $("#ptr"); let sy = null, pull = 0, busy = false;
 const setPtr = (h, html, anim) => { ptr.classList.toggle("anim", !!anim); ptr.style.height = h + "px"; if (html != null) ptr.innerHTML = html; };
