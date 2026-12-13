@@ -11,7 +11,7 @@
 :root{--bg:#f4f6f8;--card:#fff;--ink:#14171a;--sub:#6b7280;--line:#e5e7eb;--red:#e5484d;--blue:#3b6fe0;--green:#1f9d6b;--chip:#eef7f2;--chipline:#bfe3cf;--muted:#f1f3f5;--ma5:#f59e0b;--ma20:#8b5cf6}
 @media (prefers-color-scheme:dark){:root{--bg:#0e1013;--card:#171a1f;--ink:#eceef1;--sub:#9aa1ab;--line:#262a31;--chip:#13261e;--chipline:#24523d;--muted:#1d2127}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom)}
+body{margin:0;overscroll-behavior-y:contain;background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom)}
 header{padding:28px 20px 12px;text-align:center}
 h1{margin:0;font-size:28px;letter-spacing:-.5px;font-weight:800}
 .tag{font-size:11px;letter-spacing:4px;color:var(--sub);margin-top:6px}
@@ -86,10 +86,15 @@ table.bt tr.tot td{font-weight:700}
 .sig{display:flex;justify-content:space-between;gap:8px;font-size:13px;padding:7px 0;border-bottom:1px solid var(--line)}
 .sig .l{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .sig .r{white-space:nowrap;font-variant-numeric:tabular-nums}
+#ptr{position:fixed;top:0;left:0;right:0;height:0;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:6px;font-size:13px;font-weight:600;color:var(--sub);background:var(--bg);z-index:20;pointer-events:none}
+#ptr.anim{transition:height .2s}
+#ptr i{display:inline-block;width:14px;height:14px;border:2px solid var(--line);border-top-color:var(--ink);border-radius:50%;animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
 footer{font-size:11px;color:var(--sub);text-align:center;padding:0 24px 30px;line-height:1.6}
 </style>
 </head>
 <body>
+<div id="ptr"></div>
 <header>
   <h1>merry</h1>
   <div class="tag">CHART + ORDER FLOW</div>
@@ -311,14 +316,40 @@ function renderBT(){
   document.querySelectorAll(".hz button").forEach(b => b.onclick = () => { HZ = +b.dataset.h; renderBT(); });
 }
 document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => { TAB = b.dataset.t; render(); });
-fetch("data/latest.json?t=" + Date.now()).then(r => { if(!r.ok) throw 0; return r.json(); }).then(d => {
-  DATA = d;
-  const dt = d.date.replace(/(\d{4})(\d{2})(\d{2})/, "$1.$2.$3");
-  $("#meta").textContent = `${dt} 기준 · ${d.counts.scanned.toLocaleString()}종목 스캔 · 단타 ${d.counts["단타"]} · 스윙 ${d.counts["스윙"]}`;
-  render();
-}).catch(() => {
-  $("#meta").textContent = "";
-  $("#list").innerHTML = '<div class="empty">아직 분석 데이터가 없어요.<br>첫 자동 실행이 끝나면 여기에 종목이 표시됩니다.</div>';
+/* ── 데이터 불러오기 + 당겨서 새로고침 ─────────── */
+async function loadData(){
+  try {
+    const r = await fetch("data/latest.json?t=" + Date.now()); if (!r.ok) throw 0;
+    const d = await r.json(); DATA = d;
+    const dt = d.date.replace(/(\d{4})(\d{2})(\d{2})/, "$1.$2.$3");
+    const gen = (d.generated_at || "").slice(5).replace("-", ".");
+    $("#meta").textContent = `${dt} 장마감 기준 · ${d.counts.scanned.toLocaleString()}종목 · 단타 ${d.counts["단타"]} · 스윙 ${d.counts["스윙"]}` + (gen ? ` · ${gen} 갱신` : "");
+    return true;
+  } catch(e) {
+    if (!DATA){ $("#meta").textContent = ""; $("#list").innerHTML = '<div class="empty">아직 분석 데이터가 없어요.<br>첫 자동 실행이 끝나면 여기에 종목이 표시됩니다.</div>'; }
+    return false;
+  }
+}
+loadData().then(ok => ok && render());
+
+const ptr = $("#ptr"); let sy = null, pull = 0, busy = false;
+const setPtr = (h, html, anim) => { ptr.classList.toggle("anim", !!anim); ptr.style.height = h + "px"; if (html != null) ptr.innerHTML = html; };
+addEventListener("touchstart", e => { sy = (!busy && scrollY <= 0) ? e.touches[0].clientY : null; pull = 0; }, {passive: true});
+addEventListener("touchmove", e => {
+  if (sy == null) return;
+  pull = Math.min(Math.max(0, e.touches[0].clientY - sy) * 0.5, 90);
+  if (scrollY > 0) { sy = null; setPtr(0, "", true); return; }
+  setPtr(pull, pull >= 60 ? "↑ 놓으면 새로고침" : "↓ 당겨서 새로고침");
+}, {passive: true});
+addEventListener("touchend", async () => {
+  if (sy == null) return; sy = null;
+  if (pull < 60){ setPtr(0, null, true); return; }
+  busy = true; setPtr(48, "<i></i>새로고침 중…", true);
+  const ok = await loadData();
+  BT = null;
+  if (ok) render();
+  setPtr(48, ok ? "업데이트 완료" : "불러오지 못했어요", true);
+  setTimeout(() => { setPtr(0, null, true); busy = false; }, 800);
 });
 </script>
 </body>
