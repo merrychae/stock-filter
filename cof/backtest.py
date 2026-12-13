@@ -18,15 +18,20 @@ from . import data, engine
 from .data import KST, log
 from .scenario import rule_score
 
-TEST_DAYS = 60
+TEST_DAYS = 120
+VERSION = 2
 HORIZONS = (1, 3, 5)
 OUT = os.path.join(os.path.dirname(__file__), "..", "docs", "data", "backtest.json")
+OUT_SIG = os.path.join(os.path.dirname(__file__), "..", "docs", "data", "backtest_signals.json")
 
 
 def needs_update(max_age_days=7):
     try:
         with open(OUT, encoding="utf-8") as f:
-            made = datetime.strptime(json.load(f)["generated_at"], "%Y-%m-%d %H:%M").replace(tzinfo=KST)
+            js = json.load(f)
+        if js.get("version") != VERSION:
+            return True
+        made = datetime.strptime(js["generated_at"], "%Y-%m-%d %H:%M").replace(tzinfo=KST)
         return (datetime.now(KST) - made).days >= max_age_days
     except Exception:
         return True
@@ -104,7 +109,22 @@ def main():
             bench[h] = float(fut.replace([np.inf, -np.inf], np.nan).dropna().mean() * 100)
         for p in picks:
             t = p["ticker"]
-            row = {"date": d, "ticker": t, "type": p["type"], "up": rule_score(p, use_news=False), "chg": p["chg"]}
+            fs = p["flow"]
+            avgv = float(ind.at[t, "avg_value20"]) if ind.at[t, "avg_value20"] == ind.at[t, "avg_value20"] else 0
+            row = {"date": d, "ticker": t, "type": p["type"], "up": rule_score(p, use_news=False), "chg": p["chg"],
+                   "x": {  # 점수 설계용 세부 지표
+                       "turn": round(p["turnover_x"], 2), "clv": round(p["clv"], 2), "disp": round(p["disparity"], 2),
+                       "hi60": round((p["close"] / p["high60"] - 1) * 100, 2) if p["high60"] else None,
+                       "ratio": round(fs["both_buy_days"] / max(fs["days"], 1), 2),
+                       "fdays": fs["foreign_buy_days"], "idays": fs["inst_buy_days"],
+                       "ft": round(fs["foreign_today"] / 1e8, 1), "it": round(fs["inst_today"] / 1e8, 1),
+                       "bp": round(fs["both_prev"] / 1e8, 1),
+                       "cum": round(fs["both_cum"] / 1e8, 1),
+                       "cumrel": round(fs["both_cum"] / avgv, 3) if avgv else None,
+                       "todayrel": round(fs["both_today"] / p["value"], 3) if p["value"] else None,
+                       "val": round(p["value"] / 1e8), "ss": p["scalp_score"], "ws": p["swing_score"],
+                       "theme": p["scalp_checks"]["테마 동반"], "aligned": p["swing_checks"]["정배열"],
+                   }}
             for h in HORIZONS:
                 c0, c1 = close.iloc[k].get(t), close.iloc[k + h].get(t)
                 row[f"r{h}"] = round(float(c1 / c0 - 1) * 100, 2) if c0 and c1 and c0 == c0 and c1 == c1 else None
@@ -136,17 +156,20 @@ def main():
         day_sig = sorted([s for s in signals if s["date"] == d], key=lambda s: -s["up"])[:3]
         top3 += day_sig
     result = {
+        "version": VERSION,
         "generated_at": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
         "period": [test_days[0], test_days[-1]],
         "test_days": len(test_days),
         "note": "신호일 종가 매수 가정, 수수료·세금 제외. 과거 뉴스는 알 수 없어 점수에서 뉴스 항목 제외(규칙 기반).",
         "groups": groups,
         "top3_daily": summarize(top3),
-        "signals": signals,
+        "recent": [{k: v for k, v in s.items() if k != "x"} for s in signals if s["date"] >= test_days[-5]],
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(result, f, ensure_ascii=False, indent=1)
+    with open(OUT_SIG, "w", encoding="utf-8") as f:
+        json.dump(signals, f, ensure_ascii=False, separators=(",", ":"))
     log("bt", f"신호 {len(signals)}개, done in {time.time() - t0:.1f}s")
 
 
