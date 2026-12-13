@@ -1,0 +1,41 @@
+name: daily-filter
+
+on:
+  schedule:
+    - cron: "40 7 * * 1-5"   # 평일 16:40 (한국시간)
+  workflow_dispatch:          # Actions 탭에서 수동 실행
+  push:
+    branches: [main]
+    paths: ["cof/**", ".github/workflows/daily.yml", "requirements.txt"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-filter
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: 종목필터 실행
+        env:
+          KRX_ID: ${{ secrets.KRX_ID }}
+          KRX_PW: ${{ secrets.KRX_PW }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -m cof.run
+      - name: 결과 저장
+        run: |
+          git config user.name "stock-filter-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs/data
+          git diff --cached --quiet || git commit -m "data: $(date -u +%Y-%m-%d) 분석 결과"
+          git push
