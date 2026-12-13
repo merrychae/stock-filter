@@ -128,12 +128,19 @@ def main():
         except Exception as e:
             log("bt", f"과거 검증 실패: {e}")
 
-    # 분석하는 동안 저장소에 다른 수정이 올라왔으면, 저장 전에 최신 상태를 받아 둔다 (저장 거부 방지)
+    # 분석하는 동안 저장소에 다른 수정이 올라왔으면 최신 상태로 맞춘 뒤, 이번 결과(docs/data)를 그 위에 덮어쓴다.
+    # (같은 데이터 파일을 두 실행이 동시에 고쳐도 충돌 없이 '나중 결과'가 남도록)
     if os.environ.get("GITHUB_ACTIONS"):
+        import shutil
         import subprocess
-        r = subprocess.run(["git", "-c", "user.name=stock-filter-bot", "-c", "user.email=bot@users.noreply.github.com",
-                            "pull", "--rebase", "--autostash", "origin", "main"], capture_output=True, text=True)
-        log("git", (r.stdout or r.stderr).strip()[-200:])
+        import tempfile
+        keep = tempfile.mkdtemp()
+        shutil.copytree(OUT, os.path.join(keep, "data"))
+        for cmd in (["git", "fetch", "origin", "main"], ["git", "reset", "--hard", "origin/main"]):
+            r = subprocess.run(cmd, capture_output=True, text=True)
+            log("git", " ".join(cmd[1:3]) + ": " + (r.stdout or r.stderr).strip()[-150:])
+        shutil.rmtree(OUT, ignore_errors=True)
+        shutil.copytree(os.path.join(keep, "data"), OUT)
 
 
 if __name__ == "__main__":
