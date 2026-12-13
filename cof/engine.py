@@ -130,6 +130,7 @@ def judge(ind, flows, sectors):
             "clv": _f(r["clv"]),
             "ma20": _f(r["ma20"]),
             "high60": _f(r["high60"]),
+            "avg_value20": _f(r["avg_value20"]),
             "scalp_checks": scalp,
             "scalp_score": s_score,
             "swing_checks": swing,

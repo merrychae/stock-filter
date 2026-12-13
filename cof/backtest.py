@@ -19,7 +19,7 @@ from .data import KST, log
 from .scenario import rule_score
 
 TEST_DAYS = 120
-VERSION = 2
+VERSION = 3
 HORIZONS = (1, 3, 5)
 OUT = os.path.join(os.path.dirname(__file__), "..", "docs", "data", "backtest.json")
 OUT_SIG = os.path.join(os.path.dirname(__file__), "..", "docs", "data", "backtest_signals.json")
@@ -111,7 +111,7 @@ def main():
             t = p["ticker"]
             fs = p["flow"]
             avgv = float(ind.at[t, "avg_value20"]) if ind.at[t, "avg_value20"] == ind.at[t, "avg_value20"] else 0
-            row = {"date": d, "ticker": t, "type": p["type"], "up": rule_score(p, use_news=False), "chg": p["chg"],
+            row = {"date": d, "ticker": t, "type": p["type"], "up": rule_score(p), "chg": p["chg"],
                    "x": {  # 점수 설계용 세부 지표
                        "turn": round(p["turnover_x"], 2), "clv": round(p["clv"], 2), "disp": round(p["disparity"], 2),
                        "hi60": round((p["close"] / p["high60"] - 1) * 100, 2) if p["high60"] else None,
@@ -141,14 +141,14 @@ def main():
         s["name"] = nm_cache[s["ticker"]]
 
     def bucket(u):
-        return "70 이상" if u >= 70 else ("55~65" if u >= 55 else "50 이하")
+        return "60점 이상" if u >= 60 else ("50점" if u >= 50 else "40점 이하")
 
     groups = {}
     for typ in ("단타", "스윙", "전체"):
         sel = [s for s in signals if typ == "전체" or typ in s["type"]]
         groups[typ] = {
             "전체": summarize(sel),
-            **{b: summarize([s for s in sel if bucket(s["up"]) == b]) for b in ("70 이상", "55~65", "50 이하")},
+            **{b: summarize([s for s in sel if bucket(s["up"]) == b]) for b in ("60점 이상", "50점", "40점 이하")},
         }
     # 날짜별 상위 3종목만 샀을 때
     top3 = []
@@ -160,7 +160,7 @@ def main():
         "generated_at": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
         "period": [test_days[0], test_days[-1]],
         "test_days": len(test_days),
-        "note": "신호일 종가 매수 가정, 수수료·세금 제외. 과거 뉴스는 알 수 없어 점수에서 뉴스 항목 제외(규칙 기반).",
+        "note": "신호일 종가 매수 가정, 수수료·세금 제외. 점수 규칙은 이 기간 데이터로 정했으므로 실제 성과는 이보다 낮을 수 있음.",
         "groups": groups,
         "top3_daily": summarize(top3),
         "recent": [{k: v for k, v in s.items() if k != "x"} for s in signals if s["date"] >= test_days[-5]],
