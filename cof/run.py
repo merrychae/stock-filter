@@ -71,6 +71,8 @@ def main():
         p["news"] = news.fetch(p["name"], C.NEWS_PER_STOCK)
         log("news", f"{p['name']} {len(p['news'])}건")
     scenario.build(picks, log)
+    for p in picks:  # 단타·스윙 기준 점수를 모두 기록 (탭별 정렬용)
+        p["scores"] = {"단타": scenario.scalp_points(p), "스윙": scenario.swing_points(p)}
 
     # 관심 종목: 필터 통과 여부와 상관없이 단타·스윙 기준 점수를 모두 계산
     watch = []
@@ -92,7 +94,7 @@ def main():
         watch.append(w)
         log("watch", f"{w['name']} 단타 {w['scores']['단타']} · 스윙 {w['scores']['스윙']} ({w['passed']})")
     scenario.build(watch, log)
-    picks.sort(key=lambda p: (-(p.get("scenario") or {}).get("up", 0), -(p["value"] or 0)))  # 상승 점수 높은 순
+    picks.sort(key=lambda p: (-(p.get("scenario") or {}).get("up", 0), -(p["value"] or 0)))  # 상승 점수 높은 순 (화면은 탭별 점수로 다시 정렬)
 
     result = {
         "date": day,
