@@ -104,6 +104,13 @@ def main():
         except Exception as e:
             log("bt", f"과거 검증 실패: {e}")
 
+    # 분석하는 동안 저장소에 다른 수정이 올라왔으면, 저장 전에 최신 상태를 받아 둔다 (저장 거부 방지)
+    if os.environ.get("GITHUB_ACTIONS"):
+        import subprocess
+        r = subprocess.run(["git", "-c", "user.name=stock-filter-bot", "-c", "user.email=bot@users.noreply.github.com",
+                            "pull", "--rebase", "--autostash", "origin", "main"], capture_output=True, text=True)
+        log("git", (r.stdout or r.stderr).strip()[-200:])
+
 
 if __name__ == "__main__":
     main()
