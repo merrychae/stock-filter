@@ -1,10 +1,6 @@
 {
  "date": "20261211",
-<<<<<<< Updated upstream
- "generated_at": "2026-12-14 06:37",
-=======
- "generated_at": "2026-12-14 06:39",
->>>>>>> Stashed changes
+ "generated_at": "2026-12-14 06:47",
  "criteria": {
   "단타": "거래대금 x3 · +5~25% · CLV 0.6 · 당일+전일 수급 · 테마 동반 (4/5 이상)",
   "스윙": "순매수일 60% · 누적 양수 · 정배열 · 이격 0~20%"
@@ -1320,10 +1316,10 @@
    ],
    "news": [
     {
-     "date": "12-11",
-     "title": "그린라이트·현대오토에버, ‘배리어프리 앱 개발 콘테스트’ 개발 지원 7개팀 선발",
-     "source": "에이블뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BemV3NkYwaW96UktTeGdpZFhiM3hZbWoteWVxUG44TXNWelFrMVUzTjNzejh4RFQxRUVvQkdXNzQyV0JVbDhXQmxqQno1QkFIZ1oyc0dKT3E1UXhEXzRrcktIekQtdGVaYzVBbjF30gFyQVVfeXFMUG5IYnFVbmhDelB4amw1cFdNcXFOZ0xJNDRueGg4eHJmWUJPRTctSERibGVKUEo4T05XQlhkMmtQaEp6bEtwWlBDMmwxUDlHU2Z5UDRSTDFaTHhyODNhd0MxME1JcWJtdHZsVlVSVnMzWmR3?oc=5"
+     "date": "12-13",
+     "title": "검찰, ‘지분고가 매입 의혹’ 현대오토에버 등 압수수색",
+     "source": "JTBC",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KdHgtN1JsV2F4U3VCYTFfYWxaNFdKNF9mQkMtOERvR2FVN2hkbFluQ0pNdEszYV82c29odjg2MGtXRUdXMlo1MnBBRjJIeWV4bmlndA?oc=5"
     },
     {
      "date": "12-11",
@@ -1333,11 +1329,7 @@
     }
    ],
    "scenario": {
-<<<<<<< Updated upstream
-    "재료": "12-13 검찰, ‘지분고가 매입 의혹’ 현대오토에버 등 압수수색 / 12-11 그린라이트·현대오토에버, ‘배리어프리 앱 개발 콘테스트’ 개발 지원 7개팀 선발 / 12-11 1653억 GPU 서버 공급 맡은 현대오토에버, AI 운영사업 본격 시동",
-=======
-    "재료": "12-11 1653억 GPU 서버 공급 맡은 현대오토에버, AI 운영사업 본격 시동",
->>>>>>> Stashed changes
+    "재료": "12-13 검찰, ‘지분고가 매입 의혹’ 현대오토에버 등 압수수색 / 12-11 1653억 GPU 서버 공급 맡은 현대오토에버, AI 운영사업 본격 시동",
     "자금": "외국인 20일 중 5일 순매수, 누적 -437.0억, 당일 -131.1억 · 기관 당일 +117.4억, 누적 +1,401.9억",
     "위치": "20일선 대비 +18.0%, 거래대금 평소 1.2배, 고가 대비 밀린 마감",
     "up": 70,
@@ -2001,16 +1993,10 @@
      "title": "[장중수급포착] 프로티나, 외국인/기관 동시 순매수… 주가 +2.23%",
      "source": "뉴스핌",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EOWkxLWR6QU10LXduRm5ITjFJVEMzWG94VjlobWE4LXJaNEx6czdVSERBQ1ZNRmtUd0VOaWJpaHlTay1Ndnp1Z19ZRnBkMDdFVE9ISk5VVEhaNXN4?oc=5"
-    },
-    {
-     "date": "12-10",
-     "title": "[DH times/K-AI 신약개발] “AI 항체 설계에서 임상개발까지”…프로티나·지아이이노베이션, 신약 공동개발 본계약",
-     "source": "https://www.dhtimes.co.kr/",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VYjFfN1RzYVQwSWRQQ01JVWlPNWluMlQzRXZpaC1iVzhkdFpRanV3bkZOMk1TZzM0U1dZR0s0NXBUc2cxcmpTbWgweFoyWUpkR0xrVXdkTGVnWHRoV2s2REU0YkRaTDd5TWc?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-11 [장중수급포착] 프로티나, 외국인/기관 동시 순매수… 주가 +2.23% / 12-10 [DH times/K-AI 신약개발] “AI 항체 설계에서 임상개발까지”…프로티나·지아이이노베이션, 신약 공동개발 본계약",
+    "재료": "12-11 [장중수급포착] 프로티나, 외국인/기관 동시 순매수… 주가 +2.23%",
     "자금": "외국인 20일 중 11일 순매수, 누적 +22.0억, 당일 +2.4억 · 기관 당일 +3.9억, 누적 +248.9억",
     "위치": "20일선 대비 +6.4%, 거래대금 평소 1.1배, 고가 대비 밀린 마감",
     "up": 70,
@@ -3342,15 +3328,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xSEFuVVN1V0o4SjlPdGp4Tm50UzZ1WjVtVWotV3AzS3lSVTAzaFN3SG1jR084RGYzdGQxQlRGZjNTWExWczFmaWNtOHM0MTJZTFlKTktpZDZpRW40?oc=5"
     },
     {
-<<<<<<< Updated upstream
-     "date": "12-10",
-     "title": "HLB이노베이션 CAR-T 치료제, 美 혈액암 전문가 주목 연구 선정",
-     "source": "뉴스1",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15VEJQMTU3TUJNNjc1Vm1nUUZ6RWp0TnM1V2tmSFBIU2wxbHpnam8tYzB2NTZlUkhCUHA4VVJMbXpXbFpYekRVMFF1OUdmc09LcG5ZN0tLcG1neWtCdkhNNw?oc=5"
-    },
-    {
-=======
->>>>>>> Stashed changes
      "date": "12-11",
      "title": "HLB이노베이션, 美 림프종 권위자 선정 ‘ASH 주목 연구 톱10’",
      "source": "메드월드뉴스",
@@ -3361,12 +3338,6 @@
      "title": "HLB이노베이션, CAR-T 치료제 미국혈액암학회 10대 연구 선정",
      "source": "한국경제",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12WVl5bEV4M3BqNzl6T1BIZWtoWTUzRFlnaHY1cUNIUnlNTVltWU5iUGctd0xxQVVpSUpkaDJjMlNScEhuMUdheUlVcDUyWWx4RXlISmRqdEM1Zw?oc=5"
-<<<<<<< Updated upstream
-    }
-   ],
-   "scenario": {
-    "재료": "12-11 HLB이노베이션 CAR-T, ASH 주목 연구 6위 선정 / 12-11 HLB이노베이션, 차세대 CAR-T 치료제 美 ASH 주목 연구 톱10 선정 / 12-10 HLB이노베이션 CAR-T 치료제, 美 혈액암 전문가 주목 연구 선정",
-=======
     },
     {
      "date": "12-10",
@@ -3377,7 +3348,6 @@
    ],
    "scenario": {
     "재료": "12-11 HLB이노베이션 CAR-T, ASH 주목 연구 6위 선정 / 12-11 HLB이노베이션, 차세대 CAR-T 치료제 美 ASH 주목 연구 톱10 선정 / 12-11 HLB이노베이션, 美 림프종 권위자 선정 ‘ASH 주목 연구 톱10’",
->>>>>>> Stashed changes
     "자금": "외국인 20일 중 12일 순매수, 누적 +39.7억, 당일 -4.4억 · 기관 당일 -0.9억, 누적 +44.9억",
     "위치": "20일선 대비 +17.1%, 거래대금 평소 1.1배, 고가 대비 밀린 마감",
     "up": 70,
@@ -12773,15 +12743,15 @@
    "news": [
     {
      "date": "12-13",
-     "title": "[AI상보] '신인 이주영 23점' 한국가스공사, KCC에 21점 차 역전승…시즌 최다 4연승",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4dEcwOW9DWXhEZDNzYVBxbHpORE0tYVhrM0xVMlB0ZDRwcEVRTzhXZGhMbmp0dWpzT2VLWFM4Zm5WS21PSm5sbjMtTnNFUUZjSTlfd2EyazN4VTJO?oc=5"
-    },
-    {
-     "date": "12-13",
      "title": "[프로농구 부산전적] 한국가스공사 100-79 KCC",
      "source": "연합뉴스",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mMUNFRVd5TzYxU09wUFJjdmI0QkNMeHFRb2QzcF9lQUxLbU11cVo3Q29ieml4aGhmdldfY1lWckRQeU05bUlneVkzd2Nxa01fbldWSU9mTEZHanfSAWBBVV95cUxPMVJ6UDM1NG9UUFpabk1UVWRNYnhSU3VyYlQ1Z01xdkVlamZGT3JGaExmUzhtUlBBaFRIb1BfdUZiRWllNVhkNmZMYkxCSzBJUjNYQktqQ1BveVFyQUs0WVQ?oc=5"
+    },
+    {
+     "date": "12-13",
+     "title": "[AI상보] '신인 이주영 23점' 한국가스공사, KCC에 21점 차 역전승…시즌 최다 4연승",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4dEcwOW9DWXhEZDNzYVBxbHpORE0tYVhrM0xVMlB0ZDRwcEVRTzhXZGhMbmp0dWpzT2VLWFM4Zm5WS21PSm5sbjMtTnNFUUZjSTlfd2EyazN4VTJO?oc=5"
     },
     {
      "date": "12-13",
@@ -12803,7 +12773,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-13 [AI상보] '신인 이주영 23점' 한국가스공사, KCC에 21점 차 역전승…시즌 최다 4연승 / 12-13 [프로농구 부산전적] 한국가스공사 100-79 KCC / 12-13 [화보] 한국가스공사, 부산에서 폭발적인 에너지 과시하며 KCC에 100-79로 승리",
+    "재료": "12-13 [프로농구 부산전적] 한국가스공사 100-79 KCC / 12-13 [AI상보] '신인 이주영 23점' 한국가스공사, KCC에 21점 차 역전승…시즌 최다 4연승 / 12-13 [화보] 한국가스공사, 부산에서 폭발적인 에너지 과시하며 KCC에 100-79로 승리",
     "자금": "외국인 20일 중 16일 순매수, 누적 +152.8억, 당일 +13.4억 · 기관 당일 -3.1억, 누적 -49.5억",
     "위치": "20일선 대비 +0.6%, 거래대금 평소 1.8배, 고가 대비 밀린 마감",
     "up": 50,
@@ -15518,10 +15488,10 @@
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tV0Q2ZGNSeFpKZFJ3dzN4X05WdTRJQTZld2Q0NTAweGxIOHNJanZmbUlrV1Rsb3JIdE9ETDZsOWg5MEU0bFhzZ1Z0aDBmQ0RqSnA2SXkyZGdtSWxKakZrQmZ1LV9HWmvSAWtBVV95cUxPaUgyYzhIMWZaNUR3UC1VMXJrWUFmTDg1YnFwRmpFWUlYQ05iaHowTkFnWUQxa2dRbjJRbUpkc09ERXA2MkZkNm1zbXk1OUtVTnBQY0YyN3Z0ZllsOHkwWjh6c3VNT2JHQ2JyRQ?oc=5"
     },
     {
-     "date": "12-10",
-     "title": "IM증권 \"에스피지, 레인보우로보틱스향 감속기 공급 업체, 목표가 17만원 제시\"",
-     "source": "이머니뉴스",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjOF9Ndm9abTVINkdjeW1WekJpdHJXNU9rRm1PWURxWlNCQ1U2ZFdyVWFlMFZlLXdVa04tTFFaTlpWbFBHWWp6S21YTnNHQXBEeFJnaFA2Ukw5RTdGZ3BycEV6UXdEdHVWTGROQ041blk?oc=5"
+     "date": "12-11",
+     "title": "레인보우로보틱스·두산로보틱스 등 로봇주 혼조…하이젠알앤엠 20%대 강세",
+     "source": "CBC뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DLUFDNkJsY2ViSVBhbEIzY05JaEhfRE5TMWxmRHBFcHNwUXlmM1VaRlJfSjBSaDRKZC1PTF82MzNBaUIyVjBLS0pYVXQ2YzN2cllzX1JaTTVfUzU3QlJ0QTNSY3dneFho?oc=5"
     }
    ],
    "scenario": {
@@ -16191,16 +16161,16 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4OUdUTFZ5Z2p3ek81TnFJS05YWVlQMEVqdzRJZHFCTnI5MzNuWlo5Qk9COWh6WHpzeWUzTDFqa09NT1hrS1gxU19jYXcyeHJaODBheFBrSlU0YTJuRHFhQXBrbUN0VFc2?oc=5"
     },
     {
-     "date": "12-10",
-     "title": "[고래사냥] '더핑크퐁컴퍼니·화신정공·한라캐스트'! 내일장 고래 종목은?!",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FdURZNzFmVTNOYzlfUXFQU0lkbG9neHJSbGU2SmNhcWlsLTkwcXpPUGJwRThzMVhwQzI4Qmo5Y1M1aVNNRk1DREhBOWdUaXkyVVFPbFpkZ0dYWmJuRWUyUFFzSUNJUjBy0gFuQVVfeXFMTlVrTnQyTVNZbWlybFRXRkJhM0ZENnhaYlBKVWo1cjNpanVGNWdNVTc1UzVPdjZBc2xmckdpOUFzS1JuMEREc1pQVVBjMHlCSG9OZVNtRnVJM2h0OWZKUHZaSWt3MnNCWExEaW9EbUE?oc=5"
-    },
-    {
      "date": "12-11",
      "title": "화신정공 주가, 급등세... 어떤 회사길래?",
      "source": "금강일보",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIWno2TkkxcGNwYTg1SUR4S2ROUGpEMWxkbUlaY1c2SVF6RzVrUURGeVlrS1A0QUUtekFhWFVrN24zQUJ6Ukw1Q3lPREIwNFpvaDJ5eG41a0dpYV91ZjFaLXNzdGprWTdPN2c?oc=5"
+    },
+    {
+     "date": "12-10",
+     "title": "[고래사냥] '더핑크퐁컴퍼니·화신정공·한라캐스트'! 내일장 고래 종목은?!",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FdURZNzFmVTNOYzlfUXFQU0lkbG9neHJSbGU2SmNhcWlsLTkwcXpPUGJwRThzMVhwQzI4Qmo5Y1M1aVNNRk1DREhBOWdUaXkyVVFPbFpkZ0dYWmJuRWUyUFFzSUNJUjBy0gFuQVVfeXFMTlVrTnQyTVNZbWlybFRXRkJhM0ZENnhaYlBKVWo1cjNpanVGNWdNVTc1UzVPdjZBc2xmckdpOUFzS1JuMEREc1pQVVBjMHlCSG9OZVNtRnVJM2h0OWZKUHZaSWt3MnNCWExEaW9EbUE?oc=5"
     },
     {
      "date": "12-11",
@@ -16210,7 +16180,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-13 화신정공 3,635원 마감…코스닥 급락 속 19.57% 상승 / 12-10 [고래사냥] '더핑크퐁컴퍼니·화신정공·한라캐스트'! 내일장 고래 종목은?! / 12-11 화신정공 주가, 급등세... 어떤 회사길래?",
+    "재료": "12-13 화신정공 3,635원 마감…코스닥 급락 속 19.57% 상승 / 12-11 화신정공 주가, 급등세... 어떤 회사길래? / 12-10 [고래사냥] '더핑크퐁컴퍼니·화신정공·한라캐스트'! 내일장 고래 종목은?!",
     "자금": "외국인 20일 중 13일 순매수, 누적 -36.6억, 당일 -39.1억 · 기관 당일 +0.4억, 누적 +0.3억",
     "위치": "20일선 대비 +39.6%, 거래대금 평소 22.0배, 고가권 마감",
     "up": 40,
@@ -16870,12 +16840,6 @@
    ],
    "news": [
     {
-     "date": "12-11",
-     "title": "통신장비 상장기업 2026년 12월 브랜드평판... RFHIC, 케이엠더블유, 쏠리드 順",
-     "source": "에너지신문",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5scGtSS2swRGZZN25xWXo5eDRjNm1MWDRqMlM1ODZKR0ZVYlJPbThfT00tVkV1RUhLU3Izc0VQRGZOWFJ4V2I3VExzeE1MRVFkMjlxSjU4YWlhSUxOLWRxWDVnWE5HZDZYZG53WFo4d1JpZw?oc=5"
-    },
-    {
      "date": "12-12",
      "title": "광통신주 대한광통신 하락·RFHIC 4%대 상승…통신 인프라주 엇갈린 마감",
      "source": "CBC뉴스",
@@ -16888,20 +16852,26 @@
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TQW1OVU5lSDMzMjdLYUY0SGRSb0dQMHhfMjcxN2xDMl9xNVJPbDA0Z21BN0tBckY4ZTFWVmlEYTgyb1NvUk9XbGpPMnhQeVlLMnc3VjN1aEdJVl90MTVrUmVKVXIxTGd4SVZXTW1QQ1LSAXNBVV95cUxNUzdVWWFWNEFmU0xvQWJsemZtQmhuSi1PWllfdlozM01BVEJiZGNtMzlIMVBManE1QXNoT2V5a1M3ZnZzMzhVci1tbGRmSFVaYlAxZTFqVTZQZjNxSFlXVnY2NDctRlh4MnQwQ3V1N0Yzcngw?oc=5"
     },
     {
+     "date": "12-11",
+     "title": "통신장비 상장기업 2026년 12월 브랜드평판... RFHIC, 케이엠더블유, 쏠리드 順",
+     "source": "에너지신문",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5scGtSS2swRGZZN25xWXo5eDRjNm1MWDRqMlM1ODZKR0ZVYlJPbThfT00tVkV1RUhLU3Izc0VQRGZOWFJ4V2I3VExzeE1MRVFkMjlxSjU4YWlhSUxOLWRxWDVnWE5HZDZYZG53WFo4d1JpZw?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "AI 인프라 온기 네트워크로 확산…중계기 쏠리드·RF부품 RFHIC ‘쌍끌이 질주’",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vcTd4NmFlYmRGZGwyS21mN1RoOXVjUHJ5S0JkTjNoMWRQeEZ2Y1hsM2Z5WE0xU21xYmJ3NzNybEg2MDcxRHZsMEpORDZFVV95bjQ2ZmFVZXQyUjRYbFJvQXl3TnVQaExuOU1NNFpiR1FhY043Z0lZ0gF3QVVfeXFMT29xN3g2YWViZEZkbDJLbWY3VGg5dWNQcnlLQmROM2gxZFB4RnZjWGwzZnlYTTFTbXFiYnc3M3JsSDYwNzFEdmwwSk5ENkVVX3luNDZmYVVldDJSNFhsUm9BeXdOdVBoTG45TU00WmJHUWFjTjdnSVk?oc=5"
+    },
+    {
      "date": "12-10",
      "title": "[브랜드평판] RFHIC, 통신장비 상장기업 12월 1위···케이엠더블유·쏠리드 뒤이어",
      "source": "이넷뉴스",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53NFk3bHBFT3pBcGpJVUFrN1NmQkh3ci1ReTdvZDVkUjFlMWVpV1ZaTzY1X2dIRGdvX0xkZmE2cXpnRTVfbkkyZnJFUzhia2d3UkdtWFdXMGNDMWtRZVM3cklDVGMtMmJlUjVEU9IBcEFVX3lxTE1QMVVoWEhiZTFFU2h0MDhOOXF5Y2ZyUnZnV3E1dGlpZGRzVVgyS0VBaW5DVHd3d0kyRjR2d19INmUtQzgwZ2huNXFzaVhSZHB2dU5qOTVPbGJRWlk1YjhvZlU2enVPMnVyZ3VCX1pUdUc?oc=5"
-    },
-    {
-     "date": "12-11",
-     "title": "통신장비 상장사 브랜드평판 RFHIC 1위…케이엠더블유·쏠리드 뒤이어",
-     "source": "포인트데일리",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OakNGSnNKYWhMTllod1o0Y2J2R29mUnVjazh5Y05mUDlqTFppWGxaWWVJcW1mOURoSElEX2tWTzhNUkFOdHZkV19MWHpjMnV6TElPNDNPNUVHZ3dwX1lWLWJ3RTZramdlRG82ZlRoeEzSAXRBVV95cUxOMjM4MjZGNjN2YTRtTlVyLXZvZDNZY3ZIdEh6RUJxTUZDT2oyQXByU0pLVHoxaTcyWkd2Z3Z0TG4xOVN2X21Ha2dQWHdUUnVWVTRxOEdqSlRna2t4dmNxTTVuWmtRSVpYNnlrcGh3WTRLaEN1UQ?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-11 통신장비 상장기업 2026년 12월 브랜드평판... RFHIC, 케이엠더블유, 쏠리드 順 / 12-12 광통신주 대한광통신 하락·RFHIC 4%대 상승…통신 인프라주 엇갈린 마감 / 12-11 코스닥 '급락'...로보티즈·RFHIC·한국피아이엠은 '활짝'",
+    "재료": "12-12 광통신주 대한광통신 하락·RFHIC 4%대 상승…통신 인프라주 엇갈린 마감 / 12-11 코스닥 '급락'...로보티즈·RFHIC·한국피아이엠은 '활짝' / 12-11 통신장비 상장기업 2026년 12월 브랜드평판... RFHIC, 케이엠더블유, 쏠리드 順",
     "자금": "외국인 20일 중 7일 순매수, 누적 -293.9억, 당일 -47.3억 · 기관 당일 +263.5억, 누적 +654.3억",
     "위치": "20일선 대비 +12.2%, 거래대금 평소 1.7배, 고가권 마감",
     "up": 40,
@@ -17562,9 +17532,9 @@
    "news": [
     {
      "date": "12-11",
-     "title": "[장중수급포착] 하이젠알앤엠, 외국인/기관 동시 순매수… 주가 +21.54%",
+     "title": "[특징주] CES發 로봇주 기대감…하이젠알앤엠 20%↑",
      "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iWDJQUkdaUUQzM242ZTlmZ25nR1AxR3cyRkRiSW1YU1FDSm5yY09jNXNUQUZ5S3hnLS1uUE9QbWxzRldpcDByU1MwNURweUZ4Rkt1R2VGZkw3bnNS?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyb0tkNnVPOXVPcF9JUkI2bzFMN3hlZnR4UGJDWEdVdWpZVlRRcmhSajUwSExIVDVKRXFTWUhWbjRLY2ZsbU9CNUVmZlh5Y3RCZWhUUDIwdkg4ZnBL?oc=5"
     },
     {
      "date": "12-11",
@@ -17586,13 +17556,13 @@
     },
     {
      "date": "12-11",
-     "title": "[장중수급포착] 하이젠알앤엠, 기관 5일 연속 순매수행진... 주가 +15.42%",
+     "title": "[장중수급포착] 하이젠알앤엠, 외국인/기관 동시 순매수… 주가 +21.54%",
      "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FMWlRT2dCNXFwV2l2dXlXclBhUEZQam1HZHVKajdoT0Jmd0FFdHhNVmhWTHppYnhuLVJEOEJDTTBadW91VnJJdnJRSzlqc2ROOXo4UnF5MWJDQ0ty?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iWDJQUkdaUUQzM242ZTlmZ25nR1AxR3cyRkRiSW1YU1FDSm5yY09jNXNUQUZ5S3hnLS1uUE9QbWxzRldpcDByU1MwNURweUZ4Rkt1R2VGZkw3bnNS?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-11 [장중수급포착] 하이젠알앤엠, 외국인/기관 동시 순매수… 주가 +21.54% / 12-11 레인보우로보틱스·두산로보틱스 등 로봇주 혼조…하이젠알앤엠 20%대 강세 / 12-11 [특징주] 하이젠알앤엠, 로봇 테마 매수세 유입에 급등…서보모터·액추에이터 기술 부각",
+    "재료": "12-11 [특징주] CES發 로봇주 기대감…하이젠알앤엠 20%↑ / 12-11 레인보우로보틱스·두산로보틱스 등 로봇주 혼조…하이젠알앤엠 20%대 강세 / 12-11 [특징주] 하이젠알앤엠, 로봇 테마 매수세 유입에 급등…서보모터·액추에이터 기술 부각",
     "자금": "외국인 20일 중 7일 순매수, 누적 -31.9억, 당일 +1.0억 · 기관 당일 +63.9억, 누적 +100.1억",
     "위치": "20일선 대비 +56.4%, 거래대금 평소 8.5배, 고가권 마감",
     "up": 40,
@@ -19641,25 +19611,25 @@
     },
     {
      "date": "12-13",
+     "title": "섬마을로 간 망원경…제주항공우주박물관이 넓힌 과학 교실",
+     "source": "제민일보",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEcFgxOTBWX0ZGR0t2WUJlV0hqTmdlOVJlcTZrT0VFSjhoUS0xckgtdW03RloteHBuTTNvSi1obDMtaFY0WkQ4cmVPbzY4YjVOUUFtSk9NQUtYVzBhMFVpMmx4bFpTc2c?oc=5"
+    },
+    {
+     "date": "12-13",
      "title": "무안공항서 열린 제주항공 여객기 참사 합동 천도재",
      "source": "동아일보",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kcDFnbUtlQTh2cEs1b2pXV1hYSklYbkpoTnhzZVNCU2VQN0NEQ3YyY2t2d0JFSU9tMlVBZC1KQ21DNFozUERidmdZeGM5Y3Y5MDVvaWxJN01paTRZUEN3ZFd1cVI1cVZRdDhfekJkY25HblhF?oc=5"
     },
     {
      "date": "12-13",
-     "title": "섬마을로 간 망원경…제주항공우주박물관이 넓힌 과학 교실",
-     "source": "제민일보",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEcFgxOTBWX0ZGR0t2WUJlV0hqTmdlOVJlcTZrT0VFSjhoUS0xckgtdW03RloteHBuTTNvSi1obDMtaFY0WkQ4cmVPbzY4YjVOUUFtSk9NQUtYVzBhMFVpMmx4bFpTc2c?oc=5"
-    },
-    {
-     "date": "12-12",
-     "title": "제주항공 참사 합동천도재…유족 \"진실 밝혀지길\"",
-     "source": "연합뉴스TV",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TeEtMblJwdWhKcERHbkpYNWUzeEJYbHQ0TFV4d2dPTG5ZOW5EUllHck9PcmxFTlFsZHl1LThhejlSUTF2YTZzZG1CU3NTdWJEVnRReWo1akNjb1Z4bUg0aUp0bVAzbDQ?oc=5"
+     "title": "제주항공 참사, 추가 수습 유해 1420점 감식 완료… 무안공항서 합동천도재",
+     "source": "조선일보",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVHMwMU85R3p1bDlDaXNDbHBhV2VMYzBTSzZhOUJzU1dwa0ZMMF9sWWl6Q2NlMDFvREhFS1AtSktSdTJUX1BlUHhCamZlbkY4UkkzcHAzWTk5dFQtd0xTSVc0ZlJ5V2c0VE5nSVprN1EwMHZ0VlV3QWM1MFBCeWItMTh5YWN5ZWZLc1I4ZlZn?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-13 중국 예산까지 끌어다 제주항공에 6.6억…사이판 '매일 운항' 승인 / 12-13 진우스님 \"제주항공 참사 진상규명, 희생자에 대한 예의\" / 12-13 무안공항서 열린 제주항공 여객기 참사 합동 천도재",
+    "재료": "12-13 중국 예산까지 끌어다 제주항공에 6.6억…사이판 '매일 운항' 승인 / 12-13 진우스님 \"제주항공 참사 진상규명, 희생자에 대한 예의\" / 12-13 섬마을로 간 망원경…제주항공우주박물관이 넓힌 과학 교실",
     "자금": "외국인 20일 중 15일 순매수, 누적 +212.1억, 당일 -23.1억 · 기관 당일 +90.2억, 누적 +165.4억",
     "위치": "20일선 대비 +18.1%, 거래대금 평소 1.4배, 고가권 마감",
     "up": 40,
@@ -23016,15 +22986,15 @@
     },
     {
      "date": "12-11",
-     "title": "카카오게임즈 '패스 오브 엑자일 2', 12일 정식 출시... 무료 플레이 전환",
-     "source": "전자신문",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwMmtTTkdvYjVQczhMNUdaMlVvcS1KcTJrUGFlNzYxYnhYTkVDSEEweFNGRW9JYWJNenB1M2ZXLUNBZ2tCeThjX0dPYk1YUQ?oc=5"
-    },
-    {
-     "date": "12-11",
      "title": "카카오게임즈, '패스 오브 엑자일 2' 12일 정식 출시…무료 플레이 전환",
      "source": "뉴스핌",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ISU1EV0ZaRHJMMXp4UG10ZkE1WmpkNUZoU0lvMm5rYWNqWXR2YkN2T0t2Sm5xZWpXVUpkT2ktaVV4SW9seDJjMUVCUXFCd1ZCeVlyTFhvcXhQMkRB?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "카카오게임즈 '패스 오브 엑자일 2', 12일 정식 출시... 무료 플레이 전환",
+     "source": "전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwMmtTTkdvYjVQczhMNUdaMlVvcS1KcTJrUGFlNzYxYnhYTkVDSEEweFNGRW9JYWJNenB1M2ZXLUNBZ2tCeThjX0dPYk1YUQ?oc=5"
     },
     {
      "date": "12-11",
@@ -23034,7 +23004,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-12 8분기 적자 끊을까…카카오게임즈, 연말·연초 신작 승부수 / 12-11 카카오게임즈, '패스 오브 엑자일 2' 12일 정식 출시 / 12-11 카카오게임즈 '패스 오브 엑자일 2', 12일 정식 출시... 무료 플레이 전환",
+    "재료": "12-12 8분기 적자 끊을까…카카오게임즈, 연말·연초 신작 승부수 / 12-11 카카오게임즈, '패스 오브 엑자일 2' 12일 정식 출시 / 12-11 카카오게임즈, '패스 오브 엑자일 2' 12일 정식 출시…무료 플레이 전환",
     "자금": "외국인 20일 중 14일 순매수, 누적 +136.4억, 당일 +2.7억 · 기관 당일 +10.1억, 누적 -3.8억",
     "위치": "20일선 대비 +3.3%, 거래대금 평소 0.7배, 고가권 마감",
     "up": 40,
@@ -23701,31 +23671,31 @@
     },
     {
      "date": "12-11",
+     "title": "조원태, 진에어 '장거리'에 셀프 비판…소형기 중심 재편 불가피",
+     "source": "블로터",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUeVVlVXpub1Z5bW11Z3pUNDM2dUxtOVpTVVdMN2IzcXpWYk1DZThpNVFJWUZGSFpCUVg0XzNsR3JRTmsyVEVkU2NBRklZSHdVUS1US2NXdER4TjExcTU3S2NJUWVRcGVI0gFsQVVfeXFMTndLZFFUZHZ6VjE2NlpmdXp0b21tWURNVE04WnRSVlVBZnNIdTk5TllJNUNHTHdYVDF5XzFCUm9lMldhQXQtMTdpcDNac05QNV9jUFh6a25NMWl2SnRORGhVdDBtMUdNQXk3Z3lX?oc=5"
+    },
+    {
+     "date": "12-11",
      "title": "[흑과백⑬-흑] 진에어, 3사 통합 '규모의 경제'…인천·부산 듀얼 허브 구축",
      "source": "신아일보",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05ajNxTzByQk12ekhtM3dTYnlwVjNCRXl3QXIxQUMtM0dHeUd1TGRwTnVtNzNsY1Z1RUp0WHdUbHNjMldxLWlBOXpQTEJjWTdJLS14RkplRnNEdlZ6Zi1MTWZ5bWhxTnFldTBzSDc2cnE?oc=5"
     },
     {
      "date": "12-11",
-     "title": "조원태, 진에어 '장거리'에 셀프 비판…소형기 중심 재편 불가피",
-     "source": "Daum",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqdVlsTkU5WGtxYmt1YUo1YzByR3FaWTBhVktoSnJBUXhsdEN5UTBCck12Nl8zbG1SbjV2dl9zRXJycTRQYy05S1BRcw?oc=5"
+     "title": "LCC 승객 역대 최대…내년 ‘통합 진에어·아시아나 공백’ 재편 앞두고 주도권 경쟁 치열 [비즈360]",
+     "source": "헤럴드경제",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MWHkwS29XVzVYTEdmRC1PVGFHeTNqeURqZlBvbnprY3AxUXFGQ0N3YTRWTzdrWTd0YW9FeGdheGdMZTV4Z2lUZWFWNEtGZi1yZkwtNGZB?oc=5"
     },
     {
      "date": "12-12",
      "title": "[롤챔스] 한상용 감독, \"진에어, 스프링 때와는 다르다\"",
      "source": "OSEN",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nREM4UnVRdkFjcFFvSzMtU0pHWDdrX3BVXzZoaXpoa2R0eXhrdE1TekJrRDBVVUZBSXFPb09hMUVHNlhKY182eTZsc0M2WS0tSDZVLQ?oc=5"
-    },
-    {
-     "date": "12-11",
-     "title": "통합앞둔 에어부산·진에어, 김해공항 합산 점유율 42%",
-     "source": "뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rQ1FrZkZpUkhkQUhpQ21RbEdrbE1OeGRIWnFhOXN6OV9wa09rRG9TU21KdHZXU3IzdDhLNjU4WlFZdkVtMVc3QUFwcWZLVFNpSVlyUF9LWTB6ellXby1rRtIBeEFVX3lxTE1tcDdJMFRfLXNYWUFiRV85Z1daTmJMMVZQM2hhenk2VGZyamJQeExXLWM4WU1FN1ptRGlObENTeDgtSFhnVjZCMGVmRXJ4Z2VtS1FmSlh4bWhPVkVTVzdDdEZOV3lMdU1CWmx2cjN5WUhJaEp2NmY4ZQ?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-11 착륙 앞두고 하늘에서 '몸싸움'…진에어 조종실에서 위험천만 [지금이뉴스] / 12-11 [흑과백⑬-흑] 진에어, 3사 통합 '규모의 경제'…인천·부산 듀얼 허브 구축 / 12-11 조원태, 진에어 '장거리'에 셀프 비판…소형기 중심 재편 불가피",
+    "재료": "12-11 착륙 앞두고 하늘에서 '몸싸움'…진에어 조종실에서 위험천만 [지금이뉴스] / 12-11 조원태, 진에어 '장거리'에 셀프 비판…소형기 중심 재편 불가피 / 12-11 [흑과백⑬-흑] 진에어, 3사 통합 '규모의 경제'…인천·부산 듀얼 허브 구축",
     "자금": "외국인 20일 중 15일 순매수, 누적 +64.1억, 당일 +7.0억 · 기관 당일 +8.8억, 누적 +30.9억",
     "위치": "20일선 대비 +9.1%, 거래대금 평소 0.9배, 고가권 마감",
     "up": 40,
@@ -24866,12 +24836,6 @@
     },
     {
      "date": "12-11",
-     "title": "우노머티리얼즈, TS트릴리온 305억에 인수 추진",
-     "source": "딜사이트",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9haWdpYWI5NlJSVmN1REdNYm54MUpscy1oRHNNLU9lNE8xX1JybmplOXp6Y2RlNVhMRDI0bG5jZkdjZU43S0hNMnk1NENzTVk?oc=5"
-    },
-    {
-     "date": "12-11",
      "title": "우노머티리얼즈, TS트릴리온 경영권 인수 계약…305억 규모",
      "source": "뉴시스",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KRHJWcnFYaTRfQ0RUQUF1Rl9jLXBuSDRDb2U0TmFacERnbDkwellTS0VMUVdYSjNUUWxmcEczVHBvZGkyRFVlR1luR0ltb3BjaWRiY3YzNVpDb21zMFU1adIBeEFVX3lxTE9INzdKcTRSV2F6UWVMZXRFWjAyb3IxU0UtM3dGTWpwdEVqTGtOa2dIaEhoNVhPd2VENkVIOXNwWk4wZWlFQ3hUeFVzdXYwdkV4allnMnhrTm1SZDl3bVpoVmhkQUtBT3dOak1FNkNkRlVSTGlUUVNaRw?oc=5"
@@ -24890,11 +24854,7 @@
     }
    ],
    "scenario": {
-<<<<<<< Updated upstream
     "재료": "12-11 TS트릴리온, 150억원 유상증자…우노머티리얼즈에 제3자배정 / 12-12 [특징주] TS트릴리온 급등…우노머티리얼즈와 인수 계약 / 12-11 우노머티리얼즈, TS트릴리온 경영권 인수 계약…305억 규모",
-=======
-    "재료": "12-11 TS트릴리온, 150억원 유상증자…우노머티리얼즈에 제3자배정 / 12-12 [특징주] TS트릴리온 급등…우노머티리얼즈와 인수 계약 / 12-11 우노머티리얼즈, TS트릴리온 305억에 인수 추진",
->>>>>>> Stashed changes
     "자금": "외국인 5일 중 1일 순매수, 누적 -2.6억, 당일 -1.6억 · 기관 당일 +0.0억, 누적 -0.0억",
     "위치": "20일선 대비 +180.1%, 거래대금 평소 126.0배, 고가권 마감",
     "up": 30,
@@ -26254,9 +26214,9 @@
    "news": [
     {
      "date": "12-13",
-     "title": "[주간수급리포트] 외인·기관, SK하이닉스만 4조 팔았다⋯개미도 ‘팔자’",
-     "source": "이투데이",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tSVZyN2dTTk4yYWxhaTh2bkF4MTBIZE1JTTZkWDFlMXZKLTZYbWlLZXMyd0dXV2tOWE8yY2V1SmNrcHBfTjdfX1I4RjFGNWlLYWxqYw?oc=5"
+     "title": "SK하이닉스·삼성전자 HBM 점유율 격차 한자릿수로…HBM4에 시장 판도 변화",
+     "source": "조선일보",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRzlWeElRVEk3Y0VQejNJN0xORmtaR1M2cXByaFlaU05ES0NMUXE2LU4wZFNndHE2endiT1kwOW5VVTJ5RHFSdEhWZENPRTFHMlAtVUxpeGdTWk9mWFNfZ25BNkJJLXhMX1ZTYzJxa2pjcW04NXZkM180M1QwUXM5Vzg5UQ?oc=5"
     },
     {
      "date": "12-13",
@@ -26266,41 +26226,25 @@
     },
     {
      "date": "12-13",
-<<<<<<< Updated upstream
-     "title": "SK하이닉스·삼성전자 HBM 점유율 격차 한자릿수로…HBM4에 시장 판도 변화",
-     "source": "조선일보",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRzlWeElRVEk3Y0VQejNJN0xORmtaR1M2cXByaFlaU05ES0NMUXE2LU4wZFNndHE2endiT1kwOW5VVTJ5RHFSdEhWZENPRTFHMlAtVUxpeGdTWk9mWFNfZ25BNkJJLXhMX1ZTYzJxa2pjcW04NXZkM180M1QwUXM5Vzg5UQ?oc=5"
-=======
+     "title": "[주간수급리포트] 외인·기관, SK하이닉스만 4조 팔았다⋯개미도 ‘팔자’",
+     "source": "이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tSVZyN2dTTk4yYWxhaTh2bkF4MTBIZE1JTTZkWDFlMXZKLTZYbWlLZXMyd0dXV2tOWE8yY2V1SmNrcHBfTjdfX1I4RjFGNWlLYWxqYw?oc=5"
+    },
+    {
+     "date": "12-13",
      "title": "[단독] 국내외 대관 강화하는 SK하이닉스…文정부 출신 윤재관 부사장 선임",
      "source": "중앙일보",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TTjdiYVBBUDZibkppblA4RVR5MEtFczdvb0IweE1CUEh3aDhyaU8yd3o1bEVHallMaTFsblZBVUwtZTIydnl4dlIwc2FvM3dSNFJ1UFNn?oc=5"
->>>>>>> Stashed changes
     },
     {
      "date": "12-13",
      "title": "SK하이닉스, GSA '우수 아태 반도체 기업상' 2년 연속 수상",
      "source": "뉴스핌",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5c3pVQ1pSREdhZnJFLWMwRjFUTkNVSy1CTU8wSExadklxeXNvaUZaQzF3VnY5end0OEhHMWFvaWZhNFFFZG1Qek4yc1lPcmMzd0hUYk9yaF9ZSVVz?oc=5"
-    },
-    {
-     "date": "12-13",
-<<<<<<< Updated upstream
-     "title": "하루 8000억 매수세 사라진다…SK하이닉스 자사주 매입 종료 초읽기",
-     "source": "파이낸셜뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51RWp2eXpNM1BYa19iN0JEVW9zdldvN3hHQ1MzNkxaSzdkUXdSSjhwWGhDV21MN25wNmctbVJnWVV6bDNINWZodUZLUkVBbmxxeWpEazhMWDg2UQ?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-13 [주간수급리포트] 외인·기관, SK하이닉스만 4조 팔았다⋯개미도 ‘팔자’ / 12-13 SK하이닉스, 생산체계 재편…전공정 증설 맞춰 후공정 확충 / 12-13 SK하이닉스·삼성전자 HBM 점유율 격차 한자릿수로…HBM4에 시장 판도 변화",
-=======
-     "title": "SK하이닉스, ‘GSA 어워즈’ 우수 아시아 태평양 반도체 기업상…2년 연속",
-     "source": "라이센스뉴스",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TZjA3b1pPMTV2R2VNY3U3WlJrU05VTE12eVJEMThjNmNoNHhmbUNzaTdBTXZUS2pEQ1NZVmU4ZWxyM1NIVEhpOWJyQVhURTBQT2JWbmRMVXJFRXQ1eTVYbExGTlVOTUtPelBz?oc=5"
-    }
-   ],
-   "scenario": {
-    "재료": "12-13 SK하이닉스·삼성전자 HBM 점유율 격차 한자릿수로…HBM4에 시장 판도 변화 / 12-13 SK하이닉스, 생산체계 재편…전공정 증설 맞춰 후공정 확충 / 12-13 [단독] 국내외 대관 강화하는 SK하이닉스…文정부 출신 윤재관 부사장 선임",
->>>>>>> Stashed changes
+    "재료": "12-13 SK하이닉스·삼성전자 HBM 점유율 격차 한자릿수로…HBM4에 시장 판도 변화 / 12-13 SK하이닉스, 생산체계 재편…전공정 증설 맞춰 후공정 확충 / 12-13 [주간수급리포트] 외인·기관, SK하이닉스만 4조 팔았다⋯개미도 ‘팔자’",
     "자금": "외국인 20일 중 5일 순매수, 누적 -29,256.8억, 당일 -9,465.9억 · 기관 당일 -2,381.4억, 누적 -45,673.9억",
     "위치": "20일선 대비 -1.4%, 거래대금 평소 0.8배, 고가 대비 밀린 마감",
     "up": 70,
