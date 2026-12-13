@@ -241,7 +241,7 @@ function card(s, rank){
   return `<div class="card" id="c${i}">
     <div class="top"><div>
       <div class="name"><span class="rk">${rank}</span>${esc(s.name)}</div>
-      ${s.scores ? `<div class="ups">단타 기준 <b>${s.scores["단타"]}</b> · 스윙 기준 <b>${s.scores["스윙"]}</b> / 70</div><div class="code">오늘 필터: ${s.passed === "미통과" ? "통과 못 함" : esc(s.passed) + " 통과"}</div>`
+      ${s.scores ? `<div class="ups">단타 기준 <b>${s.scores["단타"]}</b> · 스윙 기준 <b>${s.scores["스윙"]}</b> / 70</div>${s.passed ? `<div class="code">오늘 필터: ${s.passed === "미통과" ? "통과 못 함" : esc(s.passed) + " 통과"}</div>` : ""}`
         : up != null ? `<div class="ups">상승 점수 <b>${up}</b> / 70</div>` : ""}
       <div class="code">${esc(s.ticker)} ${esc(s.market)} · ${esc(s.sector||"업종 미분류")}</div>
       ${s.type==="단타+스윙"?'<span class="badge">단타+스윙</span>':""}
@@ -265,7 +265,7 @@ function render(){
   if (TAB === "검증") return renderBT();
   if(!DATA) return;
   $("#crit").textContent = TAB === "관심" ? "필터 통과와 상관없이 매일 점수를 계산하는 종목이에요." : (DATA.criteria?.[TAB] || "");
-  const up = s => s.scenario?.up ?? 0;
+  const up = s => s.scores?.[TAB] ?? s.scenario?.up ?? 0;  // 단타 탭은 단타 기준, 스윙 탭은 스윙 기준
   const list = DATA.stocks.filter(s => s.type.includes(TAB)).sort((a,b) => up(b) - up(a) || (b.value||0) - (a.value||0));
   $("#list").innerHTML = list.length ? list.map((s,k) => card(s, k+1)).join("") : `<div class="empty">${TAB === "관심" ? "관심 종목 데이터가 아직 없어요. 다음 분석부터 표시돼요." : `오늘은 ${TAB} 조건을 통과한 종목이 없어요.`}</div>`;
   document.querySelectorAll(".chart").forEach(el => io.observe(el));
