@@ -71,6 +71,27 @@ def main():
         p["news"] = news.fetch(p["name"], C.NEWS_PER_STOCK)
         log("news", f"{p['name']} {len(p['news'])}건")
     scenario.build(picks, log)
+
+    # 관심 종목: 필터 통과 여부와 상관없이 단타·스윙 기준 점수를 모두 계산
+    watch = []
+    for t in getattr(C, "WATCHLIST", []):
+        if t not in ind.index:
+            continue
+        fl = raw.get(t) if t in raw else data.investor_flow(t, start, day)
+        got = engine.judge(ind, {t: engine.flow_stats(fl)}, secs, force=True)
+        if not got:
+            continue
+        w = got[0]
+        w["passed"] = w["type"]
+        w["scores"] = {"단타": scenario.scalp_points(w), "스윙": scenario.swing_points(w)}
+        w["type"] = "관심"
+        w["name"] = data.names([t]).get(t, t)
+        w["chart"] = chart_series(panel, t)
+        w["flow_series"] = flow_series(fl)
+        w["news"] = news.fetch(w["name"], C.NEWS_PER_STOCK)
+        watch.append(w)
+        log("watch", f"{w['name']} 단타 {w['scores']['단타']} · 스윙 {w['scores']['스윙']} ({w['passed']})")
+    scenario.build(watch, log)
     picks.sort(key=lambda p: (-(p.get("scenario") or {}).get("up", 0), -(p["value"] or 0)))  # 상승 점수 높은 순
 
     result = {
@@ -89,6 +110,7 @@ def main():
             "스윙": sum(1 for p in picks if "스윙" in p["type"]),
         },
         "stocks": picks,
+        "watch": watch,
     }
     os.makedirs(OUT, exist_ok=True)
     for name in ("latest.json", f"{day}.json"):

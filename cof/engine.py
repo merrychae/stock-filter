@@ -81,7 +81,7 @@ def flow_stats(flow):
     }
 
 
-def judge(ind, flows, sectors):
+def judge(ind, flows, sectors, force=False):
     """후보별로 단타·스윙 조건을 채점한다."""
     # 테마 동반: 같은 업종에서 +5% 이상 오른 종목이 2개 이상
     hot = {}
@@ -115,11 +115,11 @@ def judge(ind, flows, sectors):
         s_score, w_score = sum(scalp.values()), sum(swing.values())
         is_scalp = scalp["Turnover"] and scalp["등락률"] and s_score >= C.SCALP_MIN_SCORE
         is_swing = all(swing.values())
-        if not (is_scalp or is_swing):
+        if not (is_scalp or is_swing or force):
             continue
         results.append({
             "ticker": t,
-            "type": "단타+스윙" if is_scalp and is_swing else ("단타" if is_scalp else "스윙"),
+            "type": "단타+스윙" if is_scalp and is_swing else ("단타" if is_scalp else ("스윙" if is_swing else "미통과")),
             "sector": sec,
             "market": sectors.get(t, {}).get("market", ""),
             "close": _f(r["close"]),

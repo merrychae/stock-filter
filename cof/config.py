@@ -23,3 +23,6 @@ SWING_MIN_DISPARITY = 0.0   # 20일선 위에 있어야 함
 SCENARIO_MAX = 12           # AI 분석할 최대 종목 수 (비용 조절)
 SCENARIO_MODEL = "claude-haiku-5-5"
 NEWS_PER_STOCK = 5
+
+# ── 관심 종목 (필터 통과와 상관없이 매일 점수 계산) ──
+WATCHLIST = ["005930", "000660"]  # 삼성전자, SK하이닉스
