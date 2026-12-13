@@ -1,6 +1,6 @@
 {
  "date": "20261211",
- "generated_at": "2026-12-13 20:48",
+ "generated_at": "2026-12-13 20:59",
  "criteria": {
   "단타": "거래대금 x3 · +5~25% · CLV 0.6 · 당일+전일 수급 · 테마 동반 (4/5 이상)",
   "스윙": "순매수일 60% · 누적 양수 · 정배열 · 이격 0~20%"
@@ -1352,16 +1352,16 @@
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TQW1OVU5lSDMzMjdLYUY0SGRSb0dQMHhfMjcxN2xDMl9xNVJPbDA0Z21BN0tBckY4ZTFWVmlEYTgyb1NvUk9XbGpPMnhQeVlLMnc3VjN1aEdJVl90MTVrUmVKVXIxTGd4SVZXTW1QQ1LSAXNBVV95cUxNUzdVWWFWNEFmU0xvQWJsemZtQmhuSi1PWllfdlozM01BVEJiZGNtMzlIMVBManE1QXNoT2V5a1M3ZnZzMzhVci1tbGRmSFVaYlAxZTFqVTZQZjNxSFlXVnY2NDctRlh4MnQwQ3V1N0Yzcngw?oc=5"
     },
     {
-     "date": "12-11",
-     "title": "통신장비 상장사 브랜드평판 RFHIC 1위…케이엠더블유·쏠리드 뒤이어",
-     "source": "포인트데일리",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OakNGSnNKYWhMTllod1o0Y2J2R29mUnVjazh5Y05mUDlqTFppWGxaWWVJcW1mOURoSElEX2tWTzhNUkFOdHZkV19MWHpjMnV6TElPNDNPNUVHZ3dwX1lWLWJ3RTZramdlRG82ZlRoeEzSAXRBVV95cUxOMjM4MjZGNjN2YTRtTlVyLXZvZDNZY3ZIdEh6RUJxTUZDT2oyQXByU0pLVHoxaTcyWkd2Z3Z0TG4xOVN2X21Ha2dQWHdUUnVWVTRxOEdqSlRna2t4dmNxTTVuWmtRSVpYNnlrcGh3WTRLaEN1UQ?oc=5"
-    },
-    {
      "date": "12-10",
      "title": "[브랜드평판] RFHIC, 통신장비 상장기업 12월 1위···케이엠더블유·쏠리드 뒤이어",
      "source": "이넷뉴스",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53NFk3bHBFT3pBcGpJVUFrN1NmQkh3ci1ReTdvZDVkUjFlMWVpV1ZaTzY1X2dIRGdvX0xkZmE2cXpnRTVfbkkyZnJFUzhia2d3UkdtWFdXMGNDMWtRZVM3cklDVGMtMmJlUjVEU9IBcEFVX3lxTE1QMVVoWEhiZTFFU2h0MDhOOXF5Y2ZyUnZnV3E1dGlpZGRzVVgyS0VBaW5DVHd3d0kyRjR2d19INmUtQzgwZ2huNXFzaVhSZHB2dU5qOTVPbGJRWlk1YjhvZlU2enVPMnVyZ3VCX1pUdUc?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "통신장비 상장사 브랜드평판 RFHIC 1위…케이엠더블유·쏠리드 뒤이어",
+     "source": "포인트데일리",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OakNGSnNKYWhMTllod1o0Y2J2R29mUnVjazh5Y05mUDlqTFppWGxaWWVJcW1mOURoSElEX2tWTzhNUkFOdHZkV19MWHpjMnV6TElPNDNPNUVHZ3dwX1lWLWJ3RTZramdlRG82ZlRoeEzSAXRBVV95cUxOMjM4MjZGNjN2YTRtTlVyLXZvZDNZY3ZIdEh6RUJxTUZDT2oyQXByU0pLVHoxaTcyWkd2Z3Z0TG4xOVN2X21Ha2dQWHdUUnVWVTRxOEdqSlRna2t4dmNxTTVuWmtRSVpYNnlrcGh3WTRLaEN1UQ?oc=5"
     }
    ],
    "scenario": {
@@ -3404,10 +3404,10 @@
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QNkIyZzVERlp0VlprMDhSX1NYQ19sNy1GMFVaUF9telc5UTlCZlIwQ3dmNGNtVEczVF9QYzBDSVdiV2Q0amk2ZzN6M3d2TEJZVEtJQkU2QnhQVTlKLUJIcHREblE2TW43WURz?oc=5"
     },
     {
-     "date": "12-10",
-     "title": "세계 코코아 가격 하락에 수요 반등 중...롯데웰푸드·오리온 등 좋겠네",
-     "source": "CNews",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pU3JndHJfdHdwakp2T0FsSUpUREdEOG5GRWVCbVpFbFdDNXFPYnJCczNuQkZpNk1HMEkxUjUwN3Y3UUJOUzJxaUMtb1RJTWR1cTc0bTVsbkxWVlVpSTBLNEFHZmY4MHpZSXMwdVdmaXJqVGRKMTVv?oc=5"
+     "date": "12-11",
+     "title": "롯데웰푸드, 칸쵸 초코호빵 주문 10배 폭증에 생산 확대",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xWXJoR2x3aGw4aW1PS2xqOUc4cFJZVHFtaXdJUDRqTW5Fc2F5Z3oyVTRUQndjeDNHN1IzSHhncEJKelladTdITmk4UQ?oc=5"
     }
    ],
    "scenario": {
@@ -5453,7 +5453,7 @@
      "date": "12-11",
      "title": "통합앞둔 에어부산·진에어, 김해공항 합산 점유율 42%",
      "source": "뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tcDdJMFRfLXNYWUFiRV85Z1daTmJMMVZQM2hhenk2VGZyamJQeExXLWM4WU1FN1ptRGlObENTeDgtSFhnVjZCMGVmRXJ4Z2VtS1FmSlh4bWhPVkVTVzdDdEZOV3lMdU1CWmx2cjN5WUhJaEp2NmY4ZdIBeEFVX3lxTE1tcDdJMFRfLXNYWUFiRV85Z1daTmJMMVZQM2hhenk2VGZyamJQeExXLWM4WU1FN1ptRGlObENTeDgtSFhnVjZCMGVmRXJ4Z2VtS1FmSlh4bWhPVkVTVzdDdEZOV3lMdU1CWmx2cjN5WUhJaEp2NmY4ZQ?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rQ1FrZkZpUkhkQUhpQ21RbEdrbE1OeGRIWnFhOXN6OV9wa09rRG9TU21KdHZXU3IzdDhLNjU4WlFZdkVtMVc3QUFwcWZLVFNpSVlyUF9LWTB6ellXby1rRtIBeEFVX3lxTE1tcDdJMFRfLXNYWUFiRV85Z1daTmJMMVZQM2hhenk2VGZyamJQeExXLWM4WU1FN1ptRGlObENTeDgtSFhnVjZCMGVmRXJ4Z2VtS1FmSlh4bWhPVkVTVzdDdEZOV3lMdU1CWmx2cjN5WUhJaEp2NmY4ZQ?oc=5"
     }
    ],
    "scenario": {
@@ -10202,16 +10202,10 @@
      "title": "[장중수급포착] 프로티나, 외국인/기관 동시 순매수… 주가 +2.23%",
      "source": "뉴스핌",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EOWkxLWR6QU10LXduRm5ITjFJVEMzWG94VjlobWE4LXJaNEx6czdVSERBQ1ZNRmtUd0VOaWJpaHlTay1Ndnp1Z19ZRnBkMDdFVE9ISk5VVEhaNXN4?oc=5"
-    },
-    {
-     "date": "12-10",
-     "title": "[DH times/K-AI 신약개발] “AI 항체 설계에서 임상개발까지”…프로티나·지아이이노베이션, 신약 공동개발 본계약",
-     "source": "https://www.dhtimes.co.kr/",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VYjFfN1RzYVQwSWRQQ01JVWlPNWluMlQzRXZpaC1iVzhkdFpRanV3bkZOMk1TZzM0U1dZR0s0NXBUc2cxcmpTbWgweFoyWUpkR0xrVXdkTGVnWHRoV2s2REU0YkRaTDd5TWc?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-10 '신약개발 공장화' 내건 프로티나, 잇단 계약에 수익화 탄력 / 12-11 [장중수급포착] 프로티나, 외국인/기관 동시 순매수… 주가 +2.23% / 12-10 [DH times/K-AI 신약개발] “AI 항체 설계에서 임상개발까지”…프로티나·지아이이노베이션, 신약 공동개발 본계약",
+    "재료": "12-10 '신약개발 공장화' 내건 프로티나, 잇단 계약에 수익화 탄력 / 12-11 [장중수급포착] 프로티나, 외국인/기관 동시 순매수… 주가 +2.23%",
     "자금": "외국인 20일 중 11일 순매수, 누적 +22.0억, 당일 +2.4억 · 기관 당일 +3.9억, 누적 +248.9억",
     "위치": "20일선 대비 +6.4%, 거래대금 평소 1.1배, 고가 대비 밀린 마감",
     "up": 65,
@@ -11547,9 +11541,9 @@
     },
     {
      "date": "12-13",
-     "title": "[프로농구] 한국가스공사, KCC 상대 대승...'슈퍼 루키' 이주영 데뷔 첫 20득점 돌파",
-     "source": "www.hidomin.com",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52QjgzUmNKOHYwUmNQNGotU0dNMEhpRUZidXdiTl9jSUR0aEJaUXJ3OHVRWWtfRjc4NkVZQ2tCMUtEMUJkdmp6dUJ4aFp4YWk4M196Q3hDUnM1d2dacTYtaHlqZV9VY25TcVE?oc=5"
+     "title": "프로농구 한국가스공사 라건아, 서장훈 넘어 새 역사",
+     "source": "한국일보",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44bjlrOUpGc3R0RFYwMm9jangzM2otU2s2eldzcV9PVlZyRW9ZNm1wcDF6YWRuaHRMODJlckhZVWtDTGxhZWpEWDQtZ1Nnay04aGpJU2FBTkpqWHViRThYOTZnOWFqbDNLS2FTUVln0gFzQVVfeXFMT0lRWkkwczhleEV6bVBncEFKNURWMFF4eEJfenFHSzN2U1Z3UnhRYXNXMGplZHlvUll4YU94dW9qWkQzVWdjOS1mVmtOVHg3M18wSEVYRUxYdXVoZUs2OHAwZjk5Yllja3lldUxqNWdDRVBoYw?oc=5"
     },
     {
      "date": "12-13",
@@ -11565,7 +11559,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-13 [AI상보] '신인 이주영 23점' 한국가스공사, KCC에 21점 차 역전승…시즌 최다 4연승 / 12-13 [프로농구 부산전적] 한국가스공사 100-79 KCC / 12-13 [프로농구] 한국가스공사, KCC 상대 대승...'슈퍼 루키' 이주영 데뷔 첫 20득점 돌파",
+    "재료": "12-13 [AI상보] '신인 이주영 23점' 한국가스공사, KCC에 21점 차 역전승…시즌 최다 4연승 / 12-13 [프로농구 부산전적] 한국가스공사 100-79 KCC / 12-13 프로농구 한국가스공사 라건아, 서장훈 넘어 새 역사",
     "자금": "외국인 20일 중 16일 순매수, 누적 +152.8억, 당일 +13.4억 · 기관 당일 -3.1억, 누적 -49.5억",
     "위치": "20일선 대비 +0.6%, 거래대금 평소 1.8배, 고가 대비 밀린 마감",
     "up": 65,
@@ -17490,16 +17484,16 @@
    ],
    "news": [
     {
-     "date": "12-10",
-     "title": "[적중! 대박 예감] '제닉스로보틱스 빅웨이브로보틱스 티엘비' 내일장 예감 좋은 대박 종목?",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Pb0p1bmNNOWZCdFd6UjZaNDFacUh1X1FmVDBJWFBxa3R0ODZOYXE4SEJjM20ydHVvNUg4bnQ2dGZYR3dvd2JlVkF0aFlPZmsyMnEydWljaTRYSlRDenk4RW1uZGE4V3pq0gFuQVVfeXFMTzVSN1FNSklrNS1oeU1faElsVU94ZTFGbWo3QUVwcnFackZJVGFDS1dTOUtKZ21WV0pWM1RLaWpIMWpaNXl6WXU2NUxvT0J4YWhfNGdvLWg2SkJGV2NNNnJUQXY4bkdiZDdZbzJ5UEE?oc=5"
-    },
-    {
      "date": "12-11",
      "title": "빅웨이브로보틱스 주가, 급등세... 무슨 회사길래?",
      "source": "금강일보",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGY0ZBTk9BMC12TGNhQmtHbFo4THZQMWFVd3dwdTFlRXZ5Mmt2M00xMGN4VXBYalNxejFxd1ZJUjVLM3VER1N4NDlHQjBPREdObkxrYmtiWGxFcE1sYU1xakxyZUV4T0MyWXc?oc=5"
+    },
+    {
+     "date": "12-10",
+     "title": "[적중! 대박 예감] '제닉스로보틱스 빅웨이브로보틱스 티엘비' 내일장 예감 좋은 대박 종목?",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Pb0p1bmNNOWZCdFd6UjZaNDFacUh1X1FmVDBJWFBxa3R0ODZOYXE4SEJjM20ydHVvNUg4bnQ2dGZYR3dvd2JlVkF0aFlPZmsyMnEydWljaTRYSlRDenk4RW1uZGE4V3pq0gFuQVVfeXFMTzVSN1FNSklrNS1oeU1faElsVU94ZTFGbWo3QUVwcnFackZJVGFDS1dTOUtKZ21WV0pWM1RLaWpIMWpaNXl6WXU2NUxvT0J4YWhfNGdvLWg2SkJGV2NNNnJUQXY4bkdiZDdZbzJ5UEE?oc=5"
     },
     {
      "date": "12-11",
@@ -17515,7 +17509,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-10 [적중! 대박 예감] '제닉스로보틱스 빅웨이브로보틱스 티엘비' 내일장 예감 좋은 대박 종목? / 12-11 빅웨이브로보틱스 주가, 급등세... 무슨 회사길래? / 12-11 [마감영상] 12/14(월) 관심종목 10선 — 빅웨이브로보틱스 3만원 돌파 시 3만3천원",
+    "재료": "12-11 빅웨이브로보틱스 주가, 급등세... 무슨 회사길래? / 12-10 [적중! 대박 예감] '제닉스로보틱스 빅웨이브로보틱스 티엘비' 내일장 예감 좋은 대박 종목? / 12-11 [마감영상] 12/14(월) 관심종목 10선 — 빅웨이브로보틱스 3만원 돌파 시 3만3천원",
     "자금": "외국인 20일 중 7일 순매수, 누적 -38.7억, 당일 -10.2억 · 기관 당일 +20.6억, 누적 +15.0억",
     "위치": "20일선 대비 +37.2%, 거래대금 평소 3.7배, 고가권 마감",
     "up": 45,
@@ -19511,7 +19505,7 @@
    ],
    "news": [
     {
-     "date": "12-11",
+     "date": "12-13",
      "title": "엔젤로보틱스, 웨어러블 넘어 피지컬 AI 플랫폼 기업으로",
      "source": "전자신문",
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mTGkxZ1NFRnpLX1NnTmZYc042YlBuMlB4NF9QRVVXdzBYWmZTMmFPZmw5cHgxRU02ZlNVZkVDTUlMRy1XOVQyaE9YRDBsdw?oc=5"
@@ -19530,7 +19524,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-11 엔젤로보틱스, 웨어러블 넘어 피지컬 AI 플랫폼 기업으로 / 12-11 고령자 건강·안전을 위한 ‘차세대 에이지테크’ 특허… 위로보틱스·엔젤로보틱스 등 국내 로봇 기업이 주도 / 12-11 엔젤로보틱스 주가 5.39% 상승…테마 강세",
+    "재료": "12-13 엔젤로보틱스, 웨어러블 넘어 피지컬 AI 플랫폼 기업으로 / 12-11 고령자 건강·안전을 위한 ‘차세대 에이지테크’ 특허… 위로보틱스·엔젤로보틱스 등 국내 로봇 기업이 주도 / 12-11 엔젤로보틱스 주가 5.39% 상승…테마 강세",
     "자금": "외국인 20일 중 13일 순매수, 누적 +12.9억, 당일 -2.4억 · 기관 당일 -1.8억, 누적 +12.0억",
     "위치": "20일선 대비 +13.7%, 거래대금 평소 5.6배, 고가 대비 밀린 마감",
     "up": 45,
@@ -21514,12 +21508,6 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1seU9QanJ3a3V3d0pnNEUtajFJdzd3d01oRWptNVV0TzFGcS1mN09Dc2NhTXBzX0VZb3lNTUhBRXdWVFV6eUVnUzYzN1VHZi1RckhwWUYzbnhxdFlDYUxNNWRNWHpLY2lu0gFuQVVfeXFMTURwaDlBdFlUSVBFZVh2UHlWX2tkZEZsdFQ4YzYtemI5akhpam5jNkFMTkVYUDQxTFNjZzRBVFdPV3c4cnpJV2pZb29aVV9FNTBkdFdZRURqRHV0U0ZQcXMtd21wQUxUZUdlVG1FQ3c?oc=5"
     },
     {
-     "date": "12-10",
-     "title": "[리포트 브리핑]와이제이링크, '북미 데이터센터 공급 본격화로 턴어라운드' Not Rated - KB증권",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TNWdMbjJvb09FY2pFVFVBWnF2TzZRZ3F1MWJ3NElpWldveGJRdzdPemxYZFhqcXMtTHo5LWxfalhRNzVkRUFKS3FsVHhKbXJ2MkVVWndhX1pvNkNR?oc=5"
-    },
-    {
      "date": "12-11",
      "title": "와이제이링크, 테슬라·스페이스X 이어 구글·AMD까지…데이터센터 장비 수주 12배 급증·글로벌 생산능력 확대",
      "source": "파이낸셜포스트",
@@ -21530,10 +21518,16 @@
      "title": "전자장비주 숨 고르기 속 와이제이링크 역주행…급등 이끈 요인은?",
      "source": "핀포인트뉴스",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kTzhlZS1RNnpOU3d3THp2b0Nobk9hXzJtcFZmenpueW8ycGVxN2ZBeWc3eXhIR1hIek9XMWpSWnc2UHNDb2dnbjZnaHZLTzlmZk9ZSWtaSnNuSTdWckJ2WEFZVkZxLXJ4T0M3dUM0NHFwd0nSAXdBVV95cUxNNHJyWWhlN2ZrenB3Nm5KNG1iTXRFUTA0OVAtaTVoZWhGZU43bGtqQThxWFBfel84Q1Y2RlpOUVcweUFlYnB1NWVlX2RvSkE5VTRZVXFNeldMNUlOUjRBelRNQ0xseVVkTWFDTEVSdzF4c3F5Wk93bw?oc=5"
+    },
+    {
+     "date": "12-10",
+     "title": "[리포트 브리핑]와이제이링크, '북미 데이터센터 공급 본격화로 턴어라운드' Not Rated - KB증권",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TNWdMbjJvb09FY2pFVFVBWnF2TzZRZ3F1MWJ3NElpWldveGJRdzdPemxYZFhqcXMtTHo5LWxfalhRNzVkRUFKS3FsVHhKbXJ2MkVVWndhX1pvNkNR?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-10 와이제이링크, 북미 데이터센터 수주 '10배 이상 폭증'…\"북중미 공급망 재편 직수혜\" / 12-12 [여의도 투자본부 2부] 쏠리드 vs 우림피티에스 vs 와이제이링크 vs 티엑스알로보틱스, 공략법은? / 12-10 [리포트 브리핑]와이제이링크, '북미 데이터센터 공급 본격화로 턴어라운드' Not Rated - KB증권",
+    "재료": "12-10 와이제이링크, 북미 데이터센터 수주 '10배 이상 폭증'…\"북중미 공급망 재편 직수혜\" / 12-12 [여의도 투자본부 2부] 쏠리드 vs 우림피티에스 vs 와이제이링크 vs 티엑스알로보틱스, 공략법은? / 12-11 와이제이링크, 테슬라·스페이스X 이어 구글·AMD까지…데이터센터 장비 수주 12배 급증·글로벌 생산능력 확대",
     "자금": "외국인 20일 중 12일 순매수, 누적 -1.5억, 당일 -11.0억 · 기관 당일 +0.0억, 누적 -0.0억",
     "위치": "20일선 대비 +12.8%, 거래대금 평소 3.7배, 고가권 마감",
     "up": 35,
@@ -24678,16 +24672,16 @@
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SU1ZYY3N5SmdmaEc1dHFpWm0tT3FuZURZekV5d2ZmUTFTYy1qX2NtdGt4eWNkcm41M0lhWDEwTndWVEpmV2hYQ09lekpGdzN6b1ZGMjZRb0gtOG_SAWBBVV95cUxNQVMySUxpOGltY3llNk9aV09GRW1CRjdsSVZxcFVneTRSVldib3FleHZkZGI2RE8weFJEb2hldHJxR2xkSXdaMmx6YWR0UXJsYmktQnBWZUMtbTRhQmRGSjY?oc=5"
     },
     {
-     "date": "12-11",
-     "title": "우노머티리얼즈, TS트릴리온 305억에 인수 추진",
-     "source": "딜사이트",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9haWdpYWI5NlJSVmN1REdNYm54MUpscy1oRHNNLU9lNE8xX1JybmplOXp6Y2RlNVhMRDI0bG5jZkdjZU43S0hNMnk1NENzTVk?oc=5"
-    },
-    {
      "date": "12-12",
      "title": "[특징주] TS트릴리온 급등…우노머티리얼즈와 인수 계약",
      "source": "자본시장뉴스",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvWDJiLXhPWlF5UVYyRFFwYUM2M2lHVE9JRm5UWTFQTE1VWk03RTFVcW5YVmhfaVQtc1VlZ2VuUC1vajEzc0ljU1NKMHZhc1dvcGtIRjVjTl8tSGNsNklPeGRhVndJdzA?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "우노머티리얼즈, TS트릴리온 305억에 인수 추진",
+     "source": "딜사이트",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9haWdpYWI5NlJSVmN1REdNYm54MUpscy1oRHNNLU9lNE8xX1JybmplOXp6Y2RlNVhMRDI0bG5jZkdjZU43S0hNMnk1NENzTVk?oc=5"
     },
     {
      "date": "12-11",
@@ -24703,7 +24697,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-11 TS트릴리온, 150억원 유상증자…우노머티리얼즈에 제3자배정 / 12-11 우노머티리얼즈, TS트릴리온 305억에 인수 추진 / 12-12 [특징주] TS트릴리온 급등…우노머티리얼즈와 인수 계약",
+    "재료": "12-11 TS트릴리온, 150억원 유상증자…우노머티리얼즈에 제3자배정 / 12-12 [특징주] TS트릴리온 급등…우노머티리얼즈와 인수 계약 / 12-11 우노머티리얼즈, TS트릴리온 305억에 인수 추진",
     "자금": "외국인 5일 중 1일 순매수, 누적 -2.6억, 당일 -1.6억 · 기관 당일 +0.0억, 누적 -0.0억",
     "위치": "20일선 대비 +180.1%, 거래대금 평소 126.0배, 고가권 마감",
     "up": 25,
