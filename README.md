@@ -1,16 +1,29 @@
-## Hi there 👋
+# COF 종목필터 (Chart + Order Flow)
 
-<!--
-**merrychae/merrychae** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+장 마감 후 매일 전 종목을 훑어 **단타·스윙 후보**를 고르고, 뉴스·수급·차트 위치를 묶어 **예상 시나리오**를 보여주는 모바일 웹페이지입니다.
 
-Here are some ideas to get you started:
+- 페이지: https://merrychae.github.io/stock-filter/
+- 자동 실행: 평일 16:40 (GitHub Actions) → `docs/data/latest.json` 갱신
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 구조
+
+| 파일 | 역할 |
+| --- | --- |
+| `cof/data.py` | 한국거래소 시세·외국인/기관 수급 (pykrx) |
+| `cof/news.py` | 종목별 최근 뉴스 제목 (구글 뉴스 RSS, 본문 저장 안 함) |
+| `cof/engine.py` | 지표 계산, 단타·스윙 판정 |
+| `cof/scenario.py` | AI 예상 시나리오 (키가 없으면 규칙 기반) |
+| `cof/config.py` | 필터 기준 숫자 (여기만 고치면 기준 변경) |
+| `docs/index.html` | 모바일 화면 |
+
+## 판정 기준 (기본값)
+
+- **단타** (5개 중 4개 이상, 거래대금·등락률은 필수): 거래대금 20일 평균 3배↑ · 등락률 +5~25% · 고가권 마감(CLV 0.6↑) · 당일+전일 외국인·기관 순매수 · 같은 업종 동반 상승
+- **스윙** (4개 모두): 20일 중 외국인+기관 순매수일 60%↑ · 누적 순매수 양수 · 정배열(종가>5일>20일>60일선) · 20일선 대비 0~20%
+
+## 필요한 비밀값 (Settings → Secrets and variables → Actions)
+
+- `KRX_ID`, `KRX_PW`: 한국거래소 정보데이터시스템(data.krx.co.kr) 로그인 정보 — 필수
+- `ANTHROPIC_API_KEY`: AI 시나리오용 — 선택 (없으면 규칙 기반 요약)
+
+> 이 페이지는 투자 권유가 아닙니다. 점수는 확률이 아니며 투자 판단과 책임은 본인에게 있습니다.
