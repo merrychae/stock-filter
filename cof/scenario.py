@@ -21,17 +21,41 @@ def facts(s):
     }
 
 
-def rule_score(s, use_news=True):
-    """상승 점수 (규칙 기반). 백테스트에서는 과거 뉴스를 알 수 없어 use_news=False."""
+def _x(v, default):
+    return default if v is None or v != v else v
+
+
+def scalp_points(s):
+    """단타 점수 (120거래일 검증으로 정한 규칙): 덜 오르고, 덜 이격되고, 기관이 꾸준히 산 종목이 나았다."""
     f = s["flow"]
-    up = 50
-    up += 10 if f["both_today"] > 0 else -10
-    up += 10 if f["both_cum"] > 0 else -10
-    up += 5 if s["clv"] >= C.SCALP_CLV_MIN else -5
-    up -= 10 if (s["disparity"] or 0) > 15 else 0
-    if use_news:
-        up -= 10 if not s.get("news") else 0
-    return max(10, min(90, up))
+    hi60 = (s["close"] / s["high60"] - 1) * 100 if s.get("high60") else 0
+    return (30
+            + 10 * (_x(s["chg"], 99) <= 12)          # 당일 +12% 이하 (과열 아님)
+            + 10 * (_x(s["disparity"], 99) <= 12)    # 20일선 대비 +12% 이하
+            + 10 * (f["inst_buy_days"] >= 10)        # 기관 20일 중 10일 이상 순매수
+            + 10 * (hi60 <= -20))                    # 60일 고점보다 20% 이상 아래
+
+
+def swing_points(s):
+    """스윙 점수: 수급이 쌓인 종목이 '쉬는 날'(눌림) 들어간 경우가 나았다."""
+    f = s["flow"]
+    today_rel = f["both_today"] / s["value"] if s.get("value") else 1
+    cum_rel = f["both_cum"] / s["avg_value20"] if s.get("avg_value20") else 9
+    return (30
+            + 10 * (_x(s["chg"], 99) <= 0)           # 당일 보합·하락 (눌림)
+            + 10 * (_x(s["clv"], 1) < 0.6)           # 고가권 마감 아님
+            + 10 * (today_rel < 0.09)                # 당일 외국인+기관 추격 매수 적음
+            + 10 * (cum_rel < 2.8))                  # 누적 순매수가 과하지 않음
+
+
+def rule_score(s, use_news=False):
+    """상승 점수 30~70. 뉴스는 과거 검증이 안 돼 점수에 넣지 않는다 (use_news는 호환용)."""
+    t = s.get("type", "")
+    if t == "단타":
+        return scalp_points(s)
+    if t == "스윙":
+        return swing_points(s)
+    return max(scalp_points(s), swing_points(s))
 
 
 def rule_based(s):
@@ -44,7 +68,7 @@ def rule_based(s):
         "up_invalid": "외국인·기관 매도 전환 시 무효",
         "down_scenario": ["재료 효과 소멸 시 차익 매물", f"20일선 {s['ma20']:,.0f}원까지 되돌림 가능성"],
         "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
-        "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+        "summary": "상승 점수는 과거 120거래일 검증으로 정한 규칙 점수입니다. 확률이 아닙니다.",
         "ai": False,
     }
 
@@ -77,7 +101,7 @@ def ai(s, client):
     )
     text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text")
     data = json.loads(re.search(r"\{.*\}", text, re.S).group(0))
-    data["up"] = int(max(0, min(100, int(data.get("up", 50)))))
+    data["up"] = rule_score(s)  # 점수는 검증된 규칙으로 고정, AI는 문장만 작성
     data["down"] = 100 - data["up"]
     data["ai"] = True
     return data
