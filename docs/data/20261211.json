@@ -1,0 +1,3117 @@
+{
+ "date": "20261211",
+ "generated_at": "2026-12-13 20:21",
+ "criteria": {
+  "단타": "거래대금 x3 · +5~25% · CLV 0.6 · 당일+전일 수급 · 테마 동반 (4/5 이상)",
+  "스윙": "순매수일 60% · 누적 양수 · 정배열 · 이격 0~20%"
+ },
+ "counts": {
+  "scanned": 2907,
+  "candidates": 62,
+  "단타": 14,
+  "스윙": 23
+ },
+ "stocks": [
+  {
+   "ticker": "0035S0",
+   "type": "단타",
+   "sector": "IT 서비스",
+   "market": "KOSDAQ",
+   "close": 28850.0,
+   "chg": 8.050000190734863,
+   "value": 231867065025.0,
+   "turnover_x": 3.6687654945665105,
+   "disparity": 37.175189596557544,
+   "clv": 0.6428571428571429,
+   "ma20": 21031.5,
+   "high60": 60000.0,
+   "scalp_checks": {
+    "Turnover": true,
+    "등락률": true,
+    "고가권 마감": true,
+    "당일+전일 수급": false,
+    "테마 동반": true
+   },
+   "scalp_score": 4,
+   "swing_checks": {
+    "순매수일": false,
+    "누적 양수": false,
+    "정배열": false,
+    "이격": false
+   },
+   "swing_score": 0,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 7,
+    "inst_buy_days": 6,
+    "both_buy_days": 8,
+    "foreign_cum": -3868125680.0,
+    "inst_cum": 1501380120.0,
+    "both_cum": -2366745560.0,
+    "foreign_today": -1019977700.0,
+    "inst_today": 2064920425.0,
+    "both_today": 1044942725.0,
+    "both_prev": -4311951325.0
+   },
+   "name": "빅웨이브로보틱스",
+   "news": [
+    {
+     "date": "12-10",
+     "title": "[적중! 대박 예감] '제닉스로보틱스 빅웨이브로보틱스 티엘비' 내일장 예감 좋은 대박 종목?",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Pb0p1bmNNOWZCdFd6UjZaNDFacUh1X1FmVDBJWFBxa3R0ODZOYXE4SEJjM20ydHVvNUg4bnQ2dGZYR3dvd2JlVkF0aFlPZmsyMnEydWljaTRYSlRDenk4RW1uZGE4V3pq0gFuQVVfeXFMTzVSN1FNSklrNS1oeU1faElsVU94ZTFGbWo3QUVwcnFackZJVGFDS1dTOUtKZ21WV0pWM1RLaWpIMWpaNXl6WXU2NUxvT0J4YWhfNGdvLWg2SkJGV2NNNnJUQXY4bkdiZDdZbzJ5UEE?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "빅웨이브로보틱스 주가, 급등세... 무슨 회사길래?",
+     "source": "금강일보",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGY0ZBTk9BMC12TGNhQmtHbFo4THZQMWFVd3dwdTFlRXZ5Mmt2M00xMGN4VXBYalNxejFxd1ZJUjVLM3VER1N4NDlHQjBPREdObkxrYmtiWGxFcE1sYU1xakxyZUV4T0MyWXc?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "[마감영상] 12/14(월) 관심종목 10선 — 빅웨이브로보틱스 3만원 돌파 시 3만3천원",
+     "source": "네이버 프리미엄콘텐츠",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOclVMUzFvQkJjZUNZTzRQTGR3VF90alNSVFBRYV9nRnhzelY3QmlzQkJEcVRBMFE1THViYzFGN09iY0hGcGhMZzZucUY4LXJjd2NEOGtodTNkcksyZG9JZlZqM2lMUndDRUZ3cFdSc2xlSmRLSzhzQ1lZUmRfV2ZsbkU4eDBOUTN2SFNFSTZ1b1E?oc=5"
+    },
+    {
+     "date": "12-10",
+     "title": "[적중! 대박 예감] '제닉스로보틱스 빅웨이브로보틱스 티엘비' 내일장 예감 좋은 대박 종목?",
+     "source": "MTN 머니투데이방송",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JVFZKSWFGUm9ySmZfMVBWMHlDTFltWlVWckMxbk85dkZIZ1E3a0IzUHhMY3JOTUg2MXJJRWN4U2FJQ0p3dGJyMjFIWnVxRWpqSEhuUHo3V3l2Y29p?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "엔비디아 AI 학습 기술 제조공장으로…빅웨이브로보틱스, 휴머노이드 현장 적용 확대",
+     "source": "데이터투자",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fRGZsT1hWUk5pbm9YLWpoX0VrWnpGdDRYay1iU2lhVXJoRkE5WUppZzduQWNvcTMxRWFaOGVSdGZlbkg5YXd3RzhWdXNkdzJocGxPWmRPZkZYeGxzVkVaWnI4dXFnaE84SXNtcURLTnBzRTg?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-10 [적중! 대박 예감] '제닉스로보틱스 빅웨이브로보틱스 티엘비' 내일장 예감 좋은 대박 종목? / 12-11 빅웨이브로보틱스 주가, 급등세... 무슨 회사길래? / 12-11 [마감영상] 12/14(월) 관심종목 10선 — 빅웨이브로보틱스 3만원 돌파 시 3만3천원",
+    "자금": "외국인 20일 중 7일 순매수, 누적 -38.7억, 당일 -10.2억 · 기관 당일 +20.6억, 누적 +15.0억",
+    "위치": "20일선 대비 +37.2%, 거래대금 평소 3.7배, 고가권 마감",
+    "up": 45,
+    "down": 55,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 60,000원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 21,032원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "064400",
+   "type": "스윙",
+   "sector": "IT 서비스",
+   "market": "KOSPI",
+   "close": 91100.0,
+   "chg": -4.510000228881836,
+   "value": 152140867600.0,
+   "turnover_x": 0.9588832685368979,
+   "disparity": 16.287975491447536,
+   "clv": 0.49019607843137253,
+   "ma20": 78340.0,
+   "high60": 98700.0,
+   "scalp_checks": {
+    "Turnover": false,
+    "등락률": false,
+    "고가권 마감": false,
+    "당일+전일 수급": true,
+    "테마 동반": true
+   },
+   "scalp_score": 2,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 4,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 11,
+    "inst_buy_days": 12,
+    "both_buy_days": 14,
+    "foreign_cum": 24381506100.0,
+    "inst_cum": 166307127650.0,
+    "both_cum": 190688633750.0,
+    "foreign_today": 11205687850.0,
+    "inst_today": -842414450.0,
+    "both_today": 10363273400.0,
+    "both_prev": 39905619500.0
+   },
+   "name": "LG씨엔에스",
+   "news": [
+    {
+     "date": "12-11",
+     "title": "LG씨엔에스, AI 해킹 확산에 보안 인프라 투자 확대 수혜 기대 - 와우넷 오늘장전략",
+     "source": "한국경제TV",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16YlhaMzlMUUFqY1p5S2YxVWlJdmxWU0VWQVVEWWc3QnFSZTU1cVRoZ0xDTXZ1ZXJGN3BlcndOaVpUaERaSHQzNVlPOEhEaVZvbG1JTFR0RzRsQ19qbGVHaDZoNkYxeEE5eG10bUpGcHo2blhGWnVv?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-11 LG씨엔에스, AI 해킹 확산에 보안 인프라 투자 확대 수혜 기대 - 와우넷 오늘장전략",
+    "자금": "외국인 20일 중 11일 순매수, 누적 +243.8억, 당일 +112.1억 · 기관 당일 -8.4억, 누적 +1,663.1억",
+    "위치": "20일선 대비 +16.3%, 거래대금 평소 1.0배, 고가 대비 밀린 마감",
+    "up": 55,
+    "down": 45,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 98,700원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 78,340원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "448900",
+   "type": "단타",
+   "sector": "운송장비·부품",
+   "market": "KOSDAQ",
+   "close": 84400.0,
+   "chg": 19.209999084472656,
+   "value": 136027811650.0,
+   "turnover_x": 11.429837017608055,
+   "disparity": 54.32437374291461,
+   "clv": 0.689795918367347,
+   "ma20": 54690.0,
+   "high60": 92000.0,
+   "scalp_checks": {
+    "Turnover": true,
+    "등락률": true,
+    "고가권 마감": true,
+    "당일+전일 수급": false,
+    "테마 동반": true
+   },
+   "scalp_score": 4,
+   "swing_checks": {
+    "순매수일": false,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": false
+   },
+   "swing_score": 2,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 10,
+    "inst_buy_days": 10,
+    "both_buy_days": 9,
+    "foreign_cum": 476670425.0,
+    "inst_cum": -187832675.0,
+    "both_cum": 288837750.0,
+    "foreign_today": 629195550.0,
+    "inst_today": -1521289650.0,
+    "both_today": -892094100.0,
+    "both_prev": -4041410850.0
+   },
+   "name": "한국피아이엠",
+   "news": [
+    {
+     "date": "12-11",
+     "title": "한국피아이엠, 美 휴머노이드 로봇 양산 공급업체 선정",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FT3JzNjV4MndVb3lZNHhsaHM4Z2szaHl1WnV4eWhHVVFoU1FRcTRkR05VaXNocWthV2NXajNyZzZ3bFVtdnNmWVU1YjVJcGJ4cVRKWkRQYnJhS0hn?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "한국피아이엠, 美 휴머노이드 선도기업 양산 공급업체 등록",
+     "source": "파이낸스스코프",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kT19lNUh6UUpIdzFkV1h3X0dmbmtiYVAtY1RlaVdQUUVJMWhnUWlZRktDeFdjUkFLRXhuRzQwYzRGb2x6VmxBR1dUVFItc29vM3R1TEdtWGNEYXVwbjhBVlNxSjBla0NHdHc?oc=5"
+    },
+    {
+     "date": "12-10",
+     "title": "[서치 e종목] 한국피아이엠, 휴머노이드 초소형 감속기·신사업으로 주가 탄력?",
+     "source": "데일리인베스트",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVWVR5ak14NnBJOGhMYnprSnducmNUVE1wTUxWdUZhbVlUMjZCX213N3NsdzhvR3AxRnI2cDNsSDk2Q0hWanJBYlNVa2NJUHRVdm8xc0VPWFZBakVrUXNDa3BBa2Y1TmkyZjEzNHNqb9IBb0FVX3lxTFBVWVR5ak14NnBJOGhMYnprSnducmNUVE1wTUxWdUZhbVlUMjZCX213N3NsdzhvR3AxRnI2cDNsSDk2Q0hWanJBYlNVa2NJUHRVdm8xc0VPWFZBakVrUXNDa3BBa2Y1TmkyZjEzNHNqbw?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "한국피아이엠, 美 휴머노이드 기업 양산 공급업체 선정",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iZk5Gamo1TURTZGxyT0hFSlVmenFKQzFUc0J1SVJ6UV9fUXprTzR3SXdiM2FGSURLcHFKdFlmMVN1S1cwa2E4ejVWWW1Wbi1UcGFPb0hQb1hYSEtvb0had9IBeEFVX3lxTE0zcmctZnVobEpTUDM2c0psSlJmdEJuX1A0OVlHZy1WdFZ5VGZheXI1SllRTVZDeUx4bDV6SGZZaWtKVThkYXMwRDBUd25ERG96dXJKdTMyQ0djODVQcHUzX1hjQldkRlEydkFWcjRrSEUxUmhVc1Zzdg?oc=5"
+    },
+    {
+     "date": "12-12",
+     "title": "삼현 8만원선 지켰다…한국피아이엠 19.21% 상승, 시장 관심사는?",
+     "source": "CBC뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxQlQ2ak4xS0MxcldpSEhTemRsWUhRU0prWXlfTGozMl9ZMEVFeEVVaFI2QzJrdXJEdlc2RmJsemVhUmhnRGFYMkFKMkFFcGFxUzBMTUFINlZSb2pjaEY4cVRwXy1qeng3?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-11 한국피아이엠, 美 휴머노이드 로봇 양산 공급업체 선정 / 12-11 한국피아이엠, 美 휴머노이드 선도기업 양산 공급업체 등록 / 12-10 [서치 e종목] 한국피아이엠, 휴머노이드 초소형 감속기·신사업으로 주가 탄력?",
+    "자금": "외국인 20일 중 10일 순매수, 누적 +4.8억, 당일 +6.3억 · 기관 당일 -15.2억, 누적 -1.9억",
+    "위치": "20일선 대비 +54.3%, 거래대금 평소 11.4배, 고가권 마감",
+    "up": 45,
+    "down": 55,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 92,000원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 54,690원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "277810",
+   "type": "스윙",
+   "sector": "기계·장비",
+   "market": "KOSDAQ",
+   "close": 551000.0,
+   "chg": 0.18000000715255737,
+   "value": 119097398500.0,
+   "turnover_x": 0.9726272280808629,
+   "disparity": 12.776953384843681,
+   "clv": 0.75,
+   "ma20": 488575.0,
+   "high60": 600000.0,
+   "scalp_checks": {
+    "Turnover": false,
+    "등락률": false,
+    "고가권 마감": true,
+    "당일+전일 수급": true,
+    "테마 동반": true
+   },
+   "scalp_score": 3,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 4,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 11,
+    "inst_buy_days": 16,
+    "both_buy_days": 13,
+    "foreign_cum": -30761794500.0,
+    "inst_cum": 171257081750.0,
+    "both_cum": 140495287250.0,
+    "foreign_today": 142880500.0,
+    "inst_today": 13445898500.0,
+    "both_today": 13588779000.0,
+    "both_prev": 16043866500.0
+   },
+   "name": "레인보우로보틱스",
+   "news": [
+    {
+     "date": "12-12",
+     "title": "레인보우로보틱스·로보티즈 상승, 에코프로 하락…ISA 손익통산·200만원 비과세 주목",
+     "source": "CBC뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85QTV4bENrSjZoa1pRS092bVljOUVQaF8tS0VJNGRITHpGdXZiZUo4c2FCaHNSc0s1S3Y2WjV3Ri02QVY2NTN2Vzh0UDdXTlA4d0tyUUpPVFpfeV9WXzEtaFhlbjJXY0xi?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "주도주가 사라진 국내 증시, 레인보우로보틱스 등 로봇주 강세에 눈길",
+     "source": "베이비타임즈",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BUTRhNU5Jb3NVQmREMExEeThaOUo3T3BLNXBXTHAxTXBnZUMzVHg4S2twcjdXMFdiMmFtOTFNNG04MXJqT3RVU2lOd05MNklwaDRWaDcxeXZOZFo5Z2JBa21oS0lleHF4?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "코스피 4% 급락에도 로봇주는 올랐다…레인보우로보틱스·두산로보틱스 폭풍질주",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nOG4tYjJvS081SldYbEVheTQxUEJhZlB4SjNGeDdwTEZLd21NWWpjX3ZtMGEwbjlvNnFUSEloMzhpV0hWdWNQbGNPS0FHLVI4MGFkQTRsSV9fYVNrYXhzNmQwMkNSM0o5Ry0yaWdZVlFsWmxkZzlJ0gF3QVVfeXFMT2c4bi1iMm9LTzVKV1hsRWF5NDFQQmFmUHhKM0Z4N3BMRkt3bU1ZamNfdm0wYTBuOW82cVRISWgzOGlXSFZ1Y1BsY09LQUctUjgwYWRBNGxJX19hU2theHM2ZDAyQ1IzSjlHLTJpZ1lWUWxabGRnOUk?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "[종목뷰]레인보우로보틱스, 삼성전자 협력 강화에 성장 기대···목표가 상향",
+     "source": "현대경제신문",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tV0Q2ZGNSeFpKZFJ3dzN4X05WdTRJQTZld2Q0NTAweGxIOHNJanZmbUlrV1Rsb3JIdE9ETDZsOWg5MEU0bFhzZ1Z0aDBmQ0RqSnA2SXkyZGdtSWxKakZrQmZ1LV9HWmvSAWtBVV95cUxPaUgyYzhIMWZaNUR3UC1VMXJrWUFmTDg1YnFwRmpFWUlYQ05iaHowTkFnWUQxa2dRbjJRbUpkc09ERXA2MkZkNm1zbXk1OUtVTnBQY0YyN3Z0ZllsOHkwWjh6c3VNT2JHQ2JyRQ?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "레인보우로보틱스·두산로보틱스 등 로봇주 혼조…하이젠알앤엠 20%대 강세",
+     "source": "CBC뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DLUFDNkJsY2ViSVBhbEIzY05JaEhfRE5TMWxmRHBFcHNwUXlmM1VaRlJfSjBSaDRKZC1PTF82MzNBaUIyVjBLS0pYVXQ2YzN2cllzX1JaTTVfUzU3QlJ0QTNSY3dneFho?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-12 레인보우로보틱스·로보티즈 상승, 에코프로 하락…ISA 손익통산·200만원 비과세 주목 / 12-11 주도주가 사라진 국내 증시, 레인보우로보틱스 등 로봇주 강세에 눈길 / 12-11 코스피 4% 급락에도 로봇주는 올랐다…레인보우로보틱스·두산로보틱스 폭풍질주",
+    "자금": "외국인 20일 중 11일 순매수, 누적 -307.6억, 당일 +1.4억 · 기관 당일 +134.5억, 누적 +1,712.6억",
+    "위치": "20일선 대비 +12.8%, 거래대금 평소 1.0배, 고가권 마감",
+    "up": 75,
+    "down": 25,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 600,000원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 488,575원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "126640",
+   "type": "단타",
+   "sector": "운송장비·부품",
+   "market": "KOSDAQ",
+   "close": 3635.0,
+   "chg": 19.56999969482422,
+   "value": 82384534117.0,
+   "turnover_x": 21.98427209176752,
+   "disparity": 39.56613553465156,
+   "clv": 0.6637168141592921,
+   "ma20": 2604.5,
+   "high60": 4330.0,
+   "scalp_checks": {
+    "Turnover": true,
+    "등락률": true,
+    "고가권 마감": true,
+    "당일+전일 수급": false,
+    "테마 동반": true
+   },
+   "scalp_score": 4,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": false,
+    "정배열": false,
+    "이격": false
+   },
+   "swing_score": 1,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 13,
+    "inst_buy_days": 10,
+    "both_buy_days": 13,
+    "foreign_cum": -3656183771.0,
+    "inst_cum": 27981270.0,
+    "both_cum": -3628202501.0,
+    "foreign_today": -3909642356.0,
+    "inst_today": 36699265.0,
+    "both_today": -3872943091.0,
+    "both_prev": -361284827.0
+   },
+   "name": "화신정공",
+   "news": [
+    {
+     "date": "12-10",
+     "title": "[고래사냥] '더핑크퐁컴퍼니·화신정공·한라캐스트'! 내일장 고래 종목은?!",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FdURZNzFmVTNOYzlfUXFQU0lkbG9neHJSbGU2SmNhcWlsLTkwcXpPUGJwRThzMVhwQzI4Qmo5Y1M1aVNNRk1DREhBOWdUaXkyVVFPbFpkZ0dYWmJuRWUyUFFzSUNJUjBy0gFuQVVfeXFMTlVrTnQyTVNZbWlybFRXRkJhM0ZENnhaYlBKVWo1cjNpanVGNWdNVTc1UzVPdjZBc2xmckdpOUFzS1JuMEREc1pQVVBjMHlCSG9OZVNtRnVJM2h0OWZKUHZaSWt3MnNCWExEaW9EbUE?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "화신정공 주가, 급등세... 어떤 회사길래?",
+     "source": "금강일보",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIWno2TkkxcGNwYTg1SUR4S2ROUGpEMWxkbUlaY1c2SVF6RzVrUURGeVlrS1A0QUUtekFhWFVrN24zQUJ6Ukw1Q3lPREIwNFpvaDJ5eG41a0dpYV91ZjFaLXNzdGprWTdPN2c?oc=5"
+    },
+    {
+     "date": "12-10",
+     "title": "[고래사냥] '더핑크퐁컴퍼니·화신정공·한라캐스트'! 내일장 고래 종목은?!",
+     "source": "MTN 머니투데이방송",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MLXJ5NjJfU0o5MG5NaUdzdDFnNUJ0NVk0cUVPZlZJc3U5SzJOaFJ2aW83eW5GZXFtRkItV0xSci1TeVBEemNFTnBBbzdTdGhUWl9NWklZY3NBMDRQ?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "화신정공, 19.57% 급등하며 3,635원 마감",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Kc3lYTUdwZ0tac0tUTVBRRUZaVEIwUklmXzRNMWp3b3JWM2lhMFc0OXpXWllaQWZWNVlzd051Q3c5RG5RLWZjdEVTcw?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-10 [고래사냥] '더핑크퐁컴퍼니·화신정공·한라캐스트'! 내일장 고래 종목은?! / 12-11 화신정공 주가, 급등세... 어떤 회사길래? / 12-10 [고래사냥] '더핑크퐁컴퍼니·화신정공·한라캐스트'! 내일장 고래 종목은?!",
+    "자금": "외국인 20일 중 13일 순매수, 누적 -36.6억, 당일 -39.1억 · 기관 당일 +0.4억, 누적 +0.3억",
+    "위치": "20일선 대비 +39.6%, 거래대금 평소 22.0배, 고가권 마감",
+    "up": 25,
+    "down": 75,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 4,330원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 2,604원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "218410",
+   "type": "스윙",
+   "sector": "전기·전자",
+   "market": "KOSDAQ",
+   "close": 70700.0,
+   "chg": 4.590000152587891,
+   "value": 72956663800.0,
+   "turnover_x": 1.6528677777939753,
+   "disparity": 12.248948162260852,
+   "clv": 0.8444444444444444,
+   "ma20": 62985.0,
+   "high60": 76400.0,
+   "scalp_checks": {
+    "Turnover": false,
+    "등락률": false,
+    "고가권 마감": true,
+    "당일+전일 수급": true,
+    "테마 동반": true
+   },
+   "scalp_score": 3,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 4,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 7,
+    "inst_buy_days": 12,
+    "both_buy_days": 13,
+    "foreign_cum": -29385538200.0,
+    "inst_cum": 65427406100.0,
+    "both_cum": 36041867900.0,
+    "foreign_today": -4734228450.0,
+    "inst_today": 26348320600.0,
+    "both_today": 21614092150.0,
+    "both_prev": -5980349650.0
+   },
+   "name": "RFHIC",
+   "news": [
+    {
+     "date": "12-12",
+     "title": "광통신주 대한광통신 하락·RFHIC 4%대 상승…통신 인프라주 엇갈린 마감",
+     "source": "CBC뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAycVUxaXVEZjh3Wmo2NUhxTUEtRE5XSzUzVlpNSDlScERPZ0NxQ2NYSXhlNzV3ZEVDMkJaQmc2aDNENV8xbXdBdHpocEJpMk40TzlIY3FJdHg0am1uNUlTN1VJdTJwV1lV?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "통신장비 상장기업 2026년 12월 브랜드평판... RFHIC, 케이엠더블유, 쏠리드 順",
+     "source": "에너지신문",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5scGtSS2swRGZZN25xWXo5eDRjNm1MWDRqMlM1ODZKR0ZVYlJPbThfT00tVkV1RUhLU3Izc0VQRGZOWFJ4V2I3VExzeE1MRVFkMjlxSjU4YWlhSUxOLWRxWDVnWE5HZDZYZG53WFo4d1JpZw?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "코스닥 '급락'...로보티즈·RFHIC·한국피아이엠은 '활짝'",
+     "source": "초이스경제",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TQW1OVU5lSDMzMjdLYUY0SGRSb0dQMHhfMjcxN2xDMl9xNVJPbDA0Z21BN0tBckY4ZTFWVmlEYTgyb1NvUk9XbGpPMnhQeVlLMnc3VjN1aEdJVl90MTVrUmVKVXIxTGd4SVZXTW1QQ1LSAXNBVV95cUxNUzdVWWFWNEFmU0xvQWJsemZtQmhuSi1PWllfdlozM01BVEJiZGNtMzlIMVBManE1QXNoT2V5a1M3ZnZzMzhVci1tbGRmSFVaYlAxZTFqVTZQZjNxSFlXVnY2NDctRlh4MnQwQ3V1N0Yzcngw?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "통신장비 상장사 브랜드평판 RFHIC 1위…케이엠더블유·쏠리드 뒤이어",
+     "source": "포인트데일리",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OakNGSnNKYWhMTllod1o0Y2J2R29mUnVjazh5Y05mUDlqTFppWGxaWWVJcW1mOURoSElEX2tWTzhNUkFOdHZkV19MWHpjMnV6TElPNDNPNUVHZ3dwX1lWLWJ3RTZramdlRG82ZlRoeEzSAXRBVV95cUxOMjM4MjZGNjN2YTRtTlVyLXZvZDNZY3ZIdEh6RUJxTUZDT2oyQXByU0pLVHoxaTcyWkd2Z3Z0TG4xOVN2X21Ha2dQWHdUUnVWVTRxOEdqSlRna2t4dmNxTTVuWmtRSVpYNnlrcGh3WTRLaEN1UQ?oc=5"
+    },
+    {
+     "date": "12-10",
+     "title": "[브랜드평판] RFHIC, 통신장비 상장기업 12월 1위···케이엠더블유·쏠리드 뒤이어",
+     "source": "이넷뉴스",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53NFk3bHBFT3pBcGpJVUFrN1NmQkh3ci1ReTdvZDVkUjFlMWVpV1ZaTzY1X2dIRGdvX0xkZmE2cXpnRTVfbkkyZnJFUzhia2d3UkdtWFdXMGNDMWtRZVM3cklDVGMtMmJlUjVEU9IBcEFVX3lxTE1QMVVoWEhiZTFFU2h0MDhOOXF5Y2ZyUnZnV3E1dGlpZGRzVVgyS0VBaW5DVHd3d0kyRjR2d19INmUtQzgwZ2huNXFzaVhSZHB2dU5qOTVPbGJRWlk1YjhvZlU2enVPMnVyZ3VCX1pUdUc?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-12 광통신주 대한광통신 하락·RFHIC 4%대 상승…통신 인프라주 엇갈린 마감 / 12-11 통신장비 상장기업 2026년 12월 브랜드평판... RFHIC, 케이엠더블유, 쏠리드 順 / 12-11 코스닥 '급락'...로보티즈·RFHIC·한국피아이엠은 '활짝'",
+    "자금": "외국인 20일 중 7일 순매수, 누적 -293.9억, 당일 -47.3억 · 기관 당일 +263.5억, 누적 +654.3억",
+    "위치": "20일선 대비 +12.2%, 거래대금 평소 1.7배, 고가권 마감",
+    "up": 75,
+    "down": 25,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 76,400원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 62,985원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "060250",
+   "type": "단타",
+   "sector": "금융",
+   "market": "KOSDAQ",
+   "close": 15200.0,
+   "chg": 11.270000457763672,
+   "value": 72491383355.0,
+   "turnover_x": 22.017317514383624,
+   "disparity": 27.57028955098615,
+   "clv": 0.660377358490566,
+   "ma20": 11915.0,
+   "high60": 16100.0,
+   "scalp_checks": {
+    "Turnover": true,
+    "등락률": true,
+    "고가권 마감": true,
+    "당일+전일 수급": true,
+    "테마 동반": false
+   },
+   "scalp_score": 4,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": false,
+    "이격": false
+   },
+   "swing_score": 2,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 11,
+    "inst_buy_days": 13,
+    "both_buy_days": 13,
+    "foreign_cum": -2646364690.0,
+    "inst_cum": 6069544985.0,
+    "both_cum": 3423180295.0,
+    "foreign_today": -3355818080.0,
+    "inst_today": 3457408135.0,
+    "both_today": 101590055.0,
+    "both_prev": 992336095.0
+   },
+   "name": "NHN KCP",
+   "news": [
+    {
+     "date": "12-13",
+     "title": "[공시] 한미반도체·제테마·NHN KCP 등 18개 종목, 14일 공매도 금지",
+     "source": "뉴스티앤티",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HTmZHbVdqOUVmNDNJTGJ3NERSOWZpcjFCa0tWQzZBUWVCeGJFSDk3ZGZtSkpzelpScGRwSTU2TkMzVEdDOVFkZ0w4akpkRHA0X3pXaEc5ejlZRnl3enRyTUoxN1pPT0pSdGc?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "NHN KCP 주가 9%대 도약…키움증권 중소형주 최선호주 신규 제시",
+     "source": "CBC뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wZU1SOU80N3VmeUtZX1JVLWNfZ2NSdFljUnNCeG56eEhQWTVVVTdaTlBqWHlCcG1PX3FQdlJqRlJmU0l6T200ZUFxY3BHZkdBNXdFazB4T0wwdWFLUjhUbkpQeV9UeWFI?oc=5"
+    },
+    {
+     "date": "12-10",
+     "title": "NHN KCP 자회사 링크 해킹, 매장 PIN·결제 내역 유출",
+     "source": "내외경제TV",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DVUp0X0t2dDJSOGhWM1ZHc0VzajNiSG5CUFowMUNuX3A3LTFRZjF5QnN0NlB4cjNQWkxrRHE2d01KUkVWeXBqU0JWRThyaVc0QlRyWDlyQjdfSzRhU0FFZEdGZ3didDFCLWh3?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-13 [공시] 한미반도체·제테마·NHN KCP 등 18개 종목, 14일 공매도 금지 / 12-11 NHN KCP 주가 9%대 도약…키움증권 중소형주 최선호주 신규 제시 / 12-10 NHN KCP 자회사 링크 해킹, 매장 PIN·결제 내역 유출",
+    "자금": "외국인 20일 중 11일 순매수, 누적 -26.5억, 당일 -33.6억 · 기관 당일 +34.6억, 누적 +60.7억",
+    "위치": "20일선 대비 +27.6%, 거래대금 평소 22.0배, 고가권 마감",
+    "up": 65,
+    "down": 35,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 16,100원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 11,915원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "304100",
+   "type": "단타",
+   "sector": "IT 서비스",
+   "market": "KOSDAQ",
+   "close": 18600.0,
+   "chg": 14.739999771118164,
+   "value": 59200888940.0,
+   "turnover_x": 17.59357785006421,
+   "disparity": 48.44373503591382,
+   "clv": 0.9922178988326849,
+   "ma20": 12530.0,
+   "high60": 18620.0,
+   "scalp_checks": {
+    "Turnover": true,
+    "등락률": true,
+    "고가권 마감": true,
+    "당일+전일 수급": true,
+    "테마 동반": true
+   },
+   "scalp_score": 5,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": false,
+    "이격": false
+   },
+   "swing_score": 2,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 16,
+    "inst_buy_days": 8,
+    "both_buy_days": 16,
+    "foreign_cum": -2592812435.0,
+    "inst_cum": 2914302390.0,
+    "both_cum": 321489955.0,
+    "foreign_today": -1649949235.0,
+    "inst_today": 2962380120.0,
+    "both_today": 1312430885.0,
+    "both_prev": 303869340.0
+   },
+   "name": "솔트룩스",
+   "news": [
+    {
+     "date": "12-11",
+     "title": "솔트룩스, 정규장 종가 웃돈 1만8630원…미국 증시 약세와 다른 흐름",
+     "source": "CBC뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJUlhKTHVjdVdWejBNaHBnZmUwSUJadWVxNEJvVW9XQ2pjYmFGLUxQa2ZiWmRxYVQwMklBSzVjbnN0WExrRlJkNUtGQ1hDTmdPTVR3SDlYTWp2YjJYVkYxdFp4YkZhMkRU?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "[특징주] 솔트룩스, CES 2027 대기업 휴머노이드 기대감 확산에 1만8000원 돌파",
+     "source": "와이드경제",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GU1dkRGRrZGhCYVpBdGlEUUdqZlJrRi00emNXNUtJQVNiUjFyTkVGb0drcERKV2Nrcm9qdjkxMHpsZXAtVExhZ1JHdlRPRkFaTmEzWFlWby1CZUFGTW1CaGh1UUktM3VyTEFxSg?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "솔트룩스, 13% 넘는 큰 폭의 주가 상승세 보여",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zbENGOWs1S0x6YmgzVW1kM0V0OUJDemlwa0plSk5Hd2RHZnBaTktzSGxkbXREMndkN2xLZENjeFh5bWZhSDU4ZzY1cw?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "[마감분석] 솔트룩스, 14.74% 상승하며 1만 8,600원에 마감",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEZjZvU04waFdOMUtyVmc2Z2gzeDZxbFFDQ2dJZ0RTcGk2YTBTRTB0Wnl3VzVaZkZuRk9INUVOcTZIYVFORkp3NTI2WQ?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-11 솔트룩스, 정규장 종가 웃돈 1만8630원…미국 증시 약세와 다른 흐름 / 12-11 [특징주] 솔트룩스, CES 2027 대기업 휴머노이드 기대감 확산에 1만8000원 돌파 / 12-11 솔트룩스, 13% 넘는 큰 폭의 주가 상승세 보여",
+    "자금": "외국인 20일 중 16일 순매수, 누적 -25.9억, 당일 -16.5억 · 기관 당일 +29.6억, 누적 +29.1억",
+    "위치": "20일선 대비 +48.4%, 거래대금 평소 17.6배, 고가권 마감",
+    "up": 65,
+    "down": 35,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 18,620원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 12,530원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "307950",
+   "type": "스윙",
+   "sector": "IT 서비스",
+   "market": "KOSPI",
+   "close": 425500.0,
+   "chg": -0.9300000071525574,
+   "value": 53798746250.0,
+   "turnover_x": 1.2255347061059594,
+   "disparity": 18.030513176144236,
+   "clv": 0.5370370370370371,
+   "ma20": 360500.0,
+   "high60": 445000.0,
+   "scalp_checks": {
+    "Turnover": false,
+    "등락률": false,
+    "고가권 마감": false,
+    "당일+전일 수급": false,
+    "테마 동반": true
+   },
+   "scalp_score": 1,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 4,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 5,
+    "inst_buy_days": 18,
+    "both_buy_days": 14,
+    "foreign_cum": -43702478000.0,
+    "inst_cum": 140193006000.0,
+    "both_cum": 96490528000.0,
+    "foreign_today": -13110879000.0,
+    "inst_today": 11742517500.0,
+    "both_today": -1368361500.0,
+    "both_prev": 9813650750.0
+   },
+   "name": "현대오토에버",
+   "news": [
+    {
+     "date": "12-11",
+     "title": "1653억 GPU 서버 공급 맡은 현대오토에버, AI 운영사업 본격 시동",
+     "source": "한스경제",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1NXotM0pDU3pRWFhlenJjb2hSLUwyZmRSamFfU3pJQ2RYaVc5ZmE1M2R1bklYRGNXeUtNMDFwYlRDbF9PWDhXX0tsNUhaWGxVdnZ6ZGpUWF8yVHJ2VDJqbXJ5UW1kSk5zWl8wWdIBb0FVX3lxTFB6c3R1Z25CVUNJb3Q4ZEJxRDRPLTVNU2FWRUlVTEcyZUtHSFpqQS12TmFIck0xbkR1ejJKUW9vdVZoMXZfdTZjUTQ1WW5GY3NuZVZtY1ZualludDVYbVlWOUVTcUlQb2E5b0ZGUW9oZw?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-11 1653억 GPU 서버 공급 맡은 현대오토에버, AI 운영사업 본격 시동",
+    "자금": "외국인 20일 중 5일 순매수, 누적 -437.0억, 당일 -131.1억 · 기관 당일 +117.4억, 누적 +1,401.9억",
+    "위치": "20일선 대비 +18.0%, 거래대금 평소 1.2배, 고가 대비 밀린 마감",
+    "up": 35,
+    "down": 65,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 445,000원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 360,500원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "160190",
+   "type": "단타",
+   "sector": "전기·전자",
+   "market": "KOSDAQ",
+   "close": 30300.0,
+   "chg": 19.760000228881836,
+   "value": 53716464225.0,
+   "turnover_x": 8.516747881120803,
+   "disparity": 56.43957972997393,
+   "clv": 0.8601398601398601,
+   "ma20": 19368.5,
+   "high60": 35800.0,
+   "scalp_checks": {
+    "Turnover": true,
+    "등락률": true,
+    "고가권 마감": true,
+    "당일+전일 수급": true,
+    "테마 동반": true
+   },
+   "scalp_score": 5,
+   "swing_checks": {
+    "순매수일": false,
+    "누적 양수": true,
+    "정배열": false,
+    "이격": false
+   },
+   "swing_score": 1,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 7,
+    "inst_buy_days": 18,
+    "both_buy_days": 9,
+    "foreign_cum": -3186261305.0,
+    "inst_cum": 10007605985.0,
+    "both_cum": 6821344680.0,
+    "foreign_today": 96924725.0,
+    "inst_today": 6392476100.0,
+    "both_today": 6489400825.0,
+    "both_prev": -562953275.0
+   },
+   "name": "하이젠알앤엠",
+   "news": [
+    {
+     "date": "12-11",
+     "title": "[특징주] CES發 로봇주 기대감…하이젠알앤엠 20%↑",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyb0tkNnVPOXVPcF9JUkI2bzFMN3hlZnR4UGJDWEdVdWpZVlRRcmhSajUwSExIVDVKRXFTWUhWbjRLY2ZsbU9CNUVmZlh5Y3RCZWhUUDIwdkg4ZnBL?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "[특징주]하이젠알앤엠, 로봇 구동부품주 부각에 19.76% 급등",
+     "source": "https://www.moneystorm.kr/",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvWEhaVFkwa1hXWXBhNjk0WGNFaVg2SGltV3JWeFBxZlI4RmlfVHFqTVFGQy1NaWJDYkRfYzEyakV2Mm04SEZMOFEtVU1xcncyUWZZNUxlU094a2hOVzhoTENrNTd2TTlLU3c?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "레인보우로보틱스·두산로보틱스 등 로봇주 혼조…하이젠알앤엠 20%대 강세",
+     "source": "CBC뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DLUFDNkJsY2ViSVBhbEIzY05JaEhfRE5TMWxmRHBFcHNwUXlmM1VaRlJfSjBSaDRKZC1PTF82MzNBaUIyVjBLS0pYVXQ2YzN2cllzX1JaTTVfUzU3QlJ0QTNSY3dneFho?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "[특징주] 하이젠알앤엠, 로봇 테마 매수세 유입에 급등…서보모터·액추에이터 기술 부각",
+     "source": "와이드경제",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uOVhxdnVvMG9WS3RhbEp0d0FsVjFEU2VsenFENmpSMkYzQ19aNWhmbjVVZnhfX0tIZTZWcEhIb3RPcGR1ZW1JdEFBMzUxVGJWUzhCNHpXTGR5WEhmcGgtMy1EMnVuTk9XTjM3VA?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "하이젠알앤엠 주가, 급등세... 어떤 회사길래?",
+     "source": "금강일보",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNMjJtS0NDbE1rVFhVWWE4c0p5cWFiVmxTcWphMU9ISlZ5aXA4ZEhvR1Njb1k2UlB6LTVXWVdOMHBnTEhNRldRZEg0elJ1eUFYVTNjZkRQcE96YTVWVjA5VWk3UDJDbU8xQnc?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-11 [특징주] CES發 로봇주 기대감…하이젠알앤엠 20%↑ / 12-11 [특징주]하이젠알앤엠, 로봇 구동부품주 부각에 19.76% 급등 / 12-11 레인보우로보틱스·두산로보틱스 등 로봇주 혼조…하이젠알앤엠 20%대 강세",
+    "자금": "외국인 20일 중 7일 순매수, 누적 -31.9억, 당일 +1.0억 · 기관 당일 +63.9억, 누적 +100.1억",
+    "위치": "20일선 대비 +56.4%, 거래대금 평소 8.5배, 고가권 마감",
+    "up": 65,
+    "down": 35,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 35,800원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 19,368원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "347700",
+   "type": "스윙",
+   "sector": "IT 서비스",
+   "market": "KOSDAQ",
+   "close": 24750.0,
+   "chg": 2.059999942779541,
+   "value": 44231317975.0,
+   "turnover_x": 1.1188731431048093,
+   "disparity": 16.382958713439287,
+   "clv": 0.4639175257731959,
+   "ma20": 21266.0,
+   "high60": 28300.0,
+   "scalp_checks": {
+    "Turnover": false,
+    "등락률": false,
+    "고가권 마감": false,
+    "당일+전일 수급": true,
+    "테마 동반": true
+   },
+   "scalp_score": 2,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 4,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 12,
+    "inst_buy_days": 17,
+    "both_buy_days": 17,
+    "foreign_cum": 9241397775.0,
+    "inst_cum": 68405331915.0,
+    "both_cum": 77646729690.0,
+    "foreign_today": 2965254925.0,
+    "inst_today": -1461978800.0,
+    "both_today": 1503276125.0,
+    "both_prev": 27354271150.0
+   },
+   "name": "스피어",
+   "news": [
+    {
+     "date": "12-11",
+     "title": "[가요소식] 유스피어, 기안84 기획 신곡 '사랑타령' 발표",
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hVWNWYjg2aWVaTXhGV0Q3R0p6SkhocjFsM3lLTUpMWFk5RmxTbWZrSnY3ZGVRS2VWVC1IU3NUUUFwQkdFczh1aXV5MUtEUUdmbXRnZUQ4eW0weU3SAWBBVV95cUxQWFhTSE53ak9KNF9LSTdDQzJfNXE4enlLams5aEJ4LW9uVEhQRWtkVndjWVJ3Qm5RZmdUVGl5Q3pDZU00U1ZxX1dES3V2VVd0Zk9RVDd2U3V0M0kwNXVaWnM?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "유스피어, 신곡 ‘사랑타령’ 25일 발매…‘기안가요제’서 무대 첫 공개",
+     "source": "JTBC",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nRkdFZmg5ZlpZSEJWY3BiQkNkZDFQdllLelBaRDBKWUFTMFQzQ3ItT0VCUTlMX0dFLVhhZ3dkZVpPa2tBeEZCanhGQ2sycVVLbmlKeA?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "기안84가 기획한 유스피어 신곡, 크리스마스에 베일 벗는다…‘사랑타령’ 25일 발매",
+     "source": "알파경제",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pMkY4SVc3M1VGZmlpLUZSUi1uaVdtdkNfWmJibzhVUEtoMXJWOFNYaW5raWt1OUhWS01BSWlTalNaeVBxeC1zMUtySVl2aGp6eDV3UkZwTHdJZFN5ZlBpMDZNaDRLemYtb181blFB?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "유스피어, 기안84 기획·소연 곡 '사랑타령' 25일 발매…'기안가요제'서 첫선",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZajVObUdqVS1XUHhMYXlxbmNqcWtzVmplWFp5SVdsWThPdERiX3FBenA4NFlMa0xmMjV0RGZjenR0eHhNWFlJTEhuZ1RVcjhPTGtQN3o4UEJneUxtdXZTc3l3NVNKWE0yczVyMlZmYUJaOWFnN0ViR9IBeEFVX3lxTE1ZajVObUdqVS1XUHhMYXlxbmNqcWtzVmplWFp5SVdsWThPdERiX3FBenA4NFlMa0xmMjV0RGZjenR0eHhNWFlJTEhuZ1RVcjhPTGtQN3o4UEJneUxtdXZTc3l3NVNKWE0yczVyMlZmYUJaOWFnN0ViRw?oc=5"
+    },
+    {
+     "date": "12-12",
+     "title": "유스피어 (USPEER), 25일 신곡 ‘사랑타령’ 발매",
+     "source": "내외뉴스통신",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2TVFLcHRKemFZNk1lVnAtY2QxLVBaRFpnMjlfQmJRQ01jS19vVG5SVU5uSnlVbTEtOXU2eVp4dXZJZTJxNXpwcjdjaW1SR2owTVgxNGtTVFprM19mZi0xZUlrdXVJX0tmd3NoSNIBcEFVX3lxTE9CTnZNcVlzazBRM0VyWUU0T2FTR0o4bThHVGtCRUNhUTROVURqdUQ2eTBMeTBjd3lMYmxvMXNNaDZvVGRjTFNmN2l6dnlRckxzX1JQQU0zU3FzcXhGT0NOUE54eHZkMERpbGJraWYtQV8?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-11 [가요소식] 유스피어, 기안84 기획 신곡 '사랑타령' 발표 / 12-11 유스피어, 신곡 ‘사랑타령’ 25일 발매…‘기안가요제’서 무대 첫 공개 / 12-11 기안84가 기획한 유스피어 신곡, 크리스마스에 베일 벗는다…‘사랑타령’ 25일 발매",
+    "자금": "외국인 20일 중 12일 순매수, 누적 +92.4억, 당일 +29.7억 · 기관 당일 -14.6억, 누적 +684.1억",
+    "위치": "20일선 대비 +16.4%, 거래대금 평소 1.1배, 고가 대비 밀린 마감",
+    "up": 55,
+    "down": 45,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 28,300원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 21,266원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "212560",
+   "type": "단타",
+   "sector": "운송장비·부품",
+   "market": "KOSDAQ",
+   "close": 14500.0,
+   "chg": 5.690000057220459,
+   "value": 33094824750.0,
+   "turnover_x": 8.209516679522677,
+   "disparity": 38.63658093507985,
+   "clv": 0.5794871794871795,
+   "ma20": 10459.0,
+   "high60": 15320.0,
+   "scalp_checks": {
+    "Turnover": true,
+    "등락률": true,
+    "고가권 마감": false,
+    "당일+전일 수급": true,
+    "테마 동반": true
+   },
+   "scalp_score": 4,
+   "swing_checks": {
+    "순매수일": false,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": false
+   },
+   "swing_score": 2,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 8,
+    "inst_buy_days": 9,
+    "both_buy_days": 10,
+    "foreign_cum": 1862723505.0,
+    "inst_cum": 3598113830.0,
+    "both_cum": 5460837335.0,
+    "foreign_today": -892734815.0,
+    "inst_today": 2789338510.0,
+    "both_today": 1896603695.0,
+    "both_prev": 1522749980.0
+   },
+   "name": "네오오토",
+   "news": [
+    {
+     "date": "12-10",
+     "title": "[서치 e종목] 네오오토, 내년 오토인더스트리 편입으로 실적↑…주가 상승곡선?",
+     "source": "데일리인베스트",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55SS1jaElndEZuWEF6VlB3OTItTnJURlNLZHZPR1ZSSnJxRnVTUktDUTFKMl9YUWhGTTRpZ3Q0NnFGbDNvcjJBSDVxbmlJRUcxdmYwN1I5VnpHLXE3S1h5VmRZaXJweXdIMjZyRmlvc9IBb0FVX3lxTE55SS1jaElndEZuWEF6VlB3OTItTnJURlNLZHZPR1ZSSnJxRnVTUktDUTFKMl9YUWhGTTRpZ3Q0NnFGbDNvcjJBSDVxbmlJRUcxdmYwN1I5VnpHLXE3S1h5VmRZaXJweXdIMjZyRmlvcw?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "[장중수급포착] 네오오토, 외국인/기관 동시 순매수… 주가 +3.64%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWbE9BUVBnS1JDZlB5U2FuX3RqeW05TEhpRGx4RjNfZ20zWmtnX0NnYkQxM09MRmE1V2RXbl9rbU93SzZqM3pDeEFTYmF2NUx6eEs3NWt1aU1nUGRv?oc=5"
+    },
+    {
+     "date": "12-10",
+     "title": "로봇 사업 키우는 네오오토… 지배구조 개편 기대 속 오버행 부담",
+     "source": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ3pHTl9IMlZJaTY1SGh1dVFyQ09JZzg2eWVmOEN6Q0cwbFZHOElIVk43VHdaeXhrb0lXRDloYTVGRmdDci16TDNMY0I1N0xQR1M0THFhbVNYYno3ZEU4cU5NNFVKSGtUZE1FTGF3QjRvanZjUl83Ylpfa0dsT2syRFBQbnZSX0tD0gGcAUFVX3lxTE9IV0QzVWFxZ3FybDZfcjZ4bVdFMV9GLWJob3VVdUhlRUJpNU95dzMtV1pjNU9QMU5zbEpJUFY2YXZnZjRqZVE4UDRrcWNSOWR5Szd2Qi1fanl0RlJuMXlpTzVGSl9SUFhHel9tX293c0Uwc0ctaW5acWVXSXZiSUZGazhVYWlhRGQ3Ujl6WUlJRk55UHJWN0lPUUR3dA?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-10 [서치 e종목] 네오오토, 내년 오토인더스트리 편입으로 실적↑…주가 상승곡선? / 12-11 [장중수급포착] 네오오토, 외국인/기관 동시 순매수… 주가 +3.64% / 12-10 로봇 사업 키우는 네오오토… 지배구조 개편 기대 속 오버행 부담",
+    "자금": "외국인 20일 중 8일 순매수, 누적 +18.6억, 당일 -8.9억 · 기관 당일 +27.9억, 누적 +36.0억",
+    "위치": "20일선 대비 +38.6%, 거래대금 평소 8.2배, 고가 대비 밀린 마감",
+    "up": 55,
+    "down": 45,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 15,320원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 10,459원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "209640",
+   "type": "단타",
+   "sector": "기계·장비",
+   "market": "KOSDAQ",
+   "close": 4135.0,
+   "chg": 5.21999979019165,
+   "value": 22574964746.0,
+   "turnover_x": 3.681960379263722,
+   "disparity": 12.754789010839174,
+   "clv": 0.6129032258064516,
+   "ma20": 3667.25,
+   "high60": 4505.0,
+   "scalp_checks": {
+    "Turnover": true,
+    "등락률": true,
+    "고가권 마감": true,
+    "당일+전일 수급": false,
+    "테마 동반": true
+   },
+   "scalp_score": 4,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": false,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 3,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 12,
+    "inst_buy_days": 2,
+    "both_buy_days": 12,
+    "foreign_cum": -147887039.0,
+    "inst_cum": -149860.0,
+    "both_cum": -148036899.0,
+    "foreign_today": -1099547539.0,
+    "inst_today": 72500.0,
+    "both_today": -1099475039.0,
+    "both_prev": -134134713.0
+   },
+   "name": "와이제이링크",
+   "news": [
+    {
+     "date": "12-10",
+     "title": "와이제이링크, 북미 데이터센터 수주 '10배 이상 폭증'…\"북중미 공급망 재편 직수혜\"",
+     "source": "프라임경제",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzVmpFU3FLc2hmWS0zU2thNVMtWGl0NUs2Q2RoYTFHVWIxS0hsT3d4b21yX25jR2pQQXpqdWxrU3ZxSk9Kb0gwX19SbkdMVjNjbWtYVXd4Q1pnX3huQXJUUW5iTlZJX09pNEpzYmo1VGJkQQ?oc=5"
+    },
+    {
+     "date": "12-12",
+     "title": "[여의도 투자본부 2부] 쏠리드 vs 우림피티에스 vs 와이제이링크 vs 티엑스알로보틱스, 공략법은?",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1seU9QanJ3a3V3d0pnNEUtajFJdzd3d01oRWptNVV0TzFGcS1mN09Dc2NhTXBzX0VZb3lNTUhBRXdWVFV6eUVnUzYzN1VHZi1RckhwWUYzbnhxdFlDYUxNNWRNWHpLY2lu0gFuQVVfeXFMTURwaDlBdFlUSVBFZVh2UHlWX2tkZEZsdFQ4YzYtemI5akhpam5jNkFMTkVYUDQxTFNjZzRBVFdPV3c4cnpJV2pZb29aVV9FNTBkdFdZRURqRHV0U0ZQcXMtd21wQUxUZUdlVG1FQ3c?oc=5"
+    },
+    {
+     "date": "12-10",
+     "title": "[리포트 브리핑]와이제이링크, '북미 데이터센터 공급 본격화로 턴어라운드' Not Rated - KB증권",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TNWdMbjJvb09FY2pFVFVBWnF2TzZRZ3F1MWJ3NElpWldveGJRdzdPemxYZFhqcXMtTHo5LWxfalhRNzVkRUFKS3FsVHhKbXJ2MkVVWndhX1pvNkNR?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "와이제이링크, 테슬라·스페이스X 이어 구글·AMD까지…데이터센터 장비 수주 12배 급증·글로벌 생산능력 확대",
+     "source": "파이낸셜포스트",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsbU13NWh4Ni1keFEwWDB0eDZEU2d0cS1ILXBXanZiQTJKZEYwUDN5UEFhQW5jbjI5UGhVVWFueDFDUHZVQkctZVd5X2p0YS0yVEJjcl9Ndi0zUXJfUXpsd2hlWUFJOWJqbjJxbEZjN29nVm4t?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "전자장비주 숨 고르기 속 와이제이링크 역주행…급등 이끈 요인은?",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kTzhlZS1RNnpOU3d3THp2b0Nobk9hXzJtcFZmenpueW8ycGVxN2ZBeWc3eXhIR1hIek9XMWpSWnc2UHNDb2dnbjZnaHZLTzlmZk9ZSWtaSnNuSTdWckJ2WEFZVkZxLXJ4T0M3dUM0NHFwd0nSAXdBVV95cUxNNHJyWWhlN2ZrenB3Nm5KNG1iTXRFUTA0OVAtaTVoZWhGZU43bGtqQThxWFBfel84Q1Y2RlpOUVcweUFlYnB1NWVlX2RvSkE5VTRZVXFNeldMNUlOUjRBelRNQ0xseVVkTWFDTEVSdzF4c3F5Wk93bw?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-10 와이제이링크, 북미 데이터센터 수주 '10배 이상 폭증'…\"북중미 공급망 재편 직수혜\" / 12-12 [여의도 투자본부 2부] 쏠리드 vs 우림피티에스 vs 와이제이링크 vs 티엑스알로보틱스, 공략법은? / 12-10 [리포트 브리핑]와이제이링크, '북미 데이터센터 공급 본격화로 턴어라운드' Not Rated - KB증권",
+    "자금": "외국인 20일 중 12일 순매수, 누적 -1.5억, 당일 -11.0억 · 기관 당일 +0.0억, 누적 -0.0억",
+    "위치": "20일선 대비 +12.8%, 거래대금 평소 3.7배, 고가권 마감",
+    "up": 35,
+    "down": 65,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 4,505원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 3,667원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "389260",
+   "type": "단타",
+   "sector": "건설",
+   "market": "KOSDAQ",
+   "close": 13230.0,
+   "chg": 7.820000171661377,
+   "value": 21666573790.0,
+   "turnover_x": 5.022143691675472,
+   "disparity": 8.59839934332034,
+   "clv": 0.7254901960784313,
+   "ma20": 12182.5,
+   "high60": 15920.0,
+   "scalp_checks": {
+    "Turnover": true,
+    "등락률": true,
+    "고가권 마감": true,
+    "당일+전일 수급": true,
+    "테마 동반": false
+   },
+   "scalp_score": 4,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": false,
+    "이격": true
+   },
+   "swing_score": 3,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 13,
+    "inst_buy_days": 7,
+    "both_buy_days": 13,
+    "foreign_cum": 2177381225.0,
+    "inst_cum": 2224378165.0,
+    "both_cum": 4401759390.0,
+    "foreign_today": -269123710.0,
+    "inst_today": 2600082070.0,
+    "both_today": 2330958360.0,
+    "both_prev": 18622925.0
+   },
+   "name": "대명에너지",
+   "news": [
+    {
+     "date": "12-11",
+     "title": "대명에너지 주가, 급등세... 무슨 회사길래?",
+     "source": "금강일보",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtbklkTkhLYV9ONXZDM0NtdGlQZWxnbTZBTl9wNEJQUS1pbXdBa2ltVFp2TV84WmRfQmtOeF9EQWV2N2t4NG5uM2NiWWlrQmtTTTVMQjBFNkFYaFo1aUo5STQ3VlNnNkNpUHc?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "신재생에너지주 희비 엇갈려…대명에너지 7%대 올라, 주성엔지니어링은 9%대 내려",
+     "source": "CBC뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JdjNTNGxKazIxWkVOLTh5WngtdGdFMDNNeW50MV83a1dtTTFWbEYtMmVack1uT0ZTQ2M1RGhESE1sM2Y1NjZobl91NDViM3pjY3c4VVB3R3d0NjNsbHdRNnZXaC1rWkNj?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "베스타스, 대명에너지 50MW 또 뚫었다…韓·日 180MW 수주",
+     "source": "한국신용신문",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NX0xDcEZ6eVptWmI3NWFscmJxNDduaERlSGdITFl6OGYxZWdIck12WWtJVDVWNURkOGxzdm5NX21vTVB6N0ZxbXM1UXR4RkJWRG01aGk0NWtGdFdxYWQ4SW9qZVdjTG5kRk9n?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-11 대명에너지 주가, 급등세... 무슨 회사길래? / 12-11 신재생에너지주 희비 엇갈려…대명에너지 7%대 올라, 주성엔지니어링은 9%대 내려 / 12-11 베스타스, 대명에너지 50MW 또 뚫었다…韓·日 180MW 수주",
+    "자금": "외국인 20일 중 13일 순매수, 누적 +21.8억, 당일 -2.7억 · 기관 당일 +26.0억, 누적 +22.2억",
+    "위치": "20일선 대비 +8.6%, 거래대금 평소 5.0배, 고가권 마감",
+    "up": 75,
+    "down": 25,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 15,920원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 12,182원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "310200",
+   "type": "단타",
+   "sector": "오락·문화",
+   "market": "KOSDAQ",
+   "close": 2770.0,
+   "chg": 11.920000076293945,
+   "value": 20628335930.0,
+   "turnover_x": 7.04880405588763,
+   "disparity": 25.336530847718365,
+   "clv": 0.64,
+   "ma20": 2210.05,
+   "high60": 3100.0,
+   "scalp_checks": {
+    "Turnover": true,
+    "등락률": true,
+    "고가권 마감": true,
+    "당일+전일 수급": true,
+    "테마 동반": true
+   },
+   "scalp_score": 5,
+   "swing_checks": {
+    "순매수일": false,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": false
+   },
+   "swing_score": 2,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 9,
+    "inst_buy_days": 13,
+    "both_buy_days": 10,
+    "foreign_cum": 1998607727.0,
+    "inst_cum": 1164933894.0,
+    "both_cum": 3163541621.0,
+    "foreign_today": 372998766.0,
+    "inst_today": 1250817207.0,
+    "both_today": 1623815973.0,
+    "both_prev": 312549572.0
+   },
+   "name": "애니플러스",
+   "news": [
+    {
+     "date": "12-11",
+     "title": "[장중수급포착] 애니플러스, 외국인/기관 동시 순매수… 주가 +17.37%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6VHJGM0N6REJ1MUZTamFPZ2NubFNaR0pSNXNYdXFHRWFUUEhtTTF0Q0Q1V2ZZUGYya3I2QzNlc0VKNm1wd1RvckhIMUJIYkhobHVocVMwNVdLZzB2?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "애니플러스, 16%대 강세 보이며 거래 중",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oRWRpWXQ0RVZyaWZhMGZqUUVIOVVlTFpiaDZKWVBGMW9tRE5KQjdTelpFUHNaNmVkNV9ORmtwZjRVMk9mSHA2NHhwOA?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-11 [장중수급포착] 애니플러스, 외국인/기관 동시 순매수… 주가 +17.37% / 12-11 애니플러스, 16%대 강세 보이며 거래 중",
+    "자금": "외국인 20일 중 9일 순매수, 누적 +20.0억, 당일 +3.7억 · 기관 당일 +12.5억, 누적 +11.6억",
+    "위치": "20일선 대비 +25.3%, 거래대금 평소 7.0배, 고가권 마감",
+    "up": 65,
+    "down": 35,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 3,100원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 2,210원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "089590",
+   "type": "스윙",
+   "sector": "운송·창고",
+   "market": "KOSPI",
+   "close": 9790.0,
+   "chg": 11.5,
+   "value": 20484932655.0,
+   "turnover_x": 1.4499294047056221,
+   "disparity": 18.086967010433618,
+   "clv": 0.8484848484848485,
+   "ma20": 8290.5,
+   "high60": 9990.0,
+   "scalp_checks": {
+    "Turnover": false,
+    "등락률": true,
+    "고가권 마감": true,
+    "당일+전일 수급": true,
+    "테마 동반": false
+   },
+   "scalp_score": 3,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 4,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 15,
+    "inst_buy_days": 12,
+    "both_buy_days": 15,
+    "foreign_cum": 21209147045.0,
+    "inst_cum": 16538825325.0,
+    "both_cum": 37747972370.0,
+    "foreign_today": -2310608985.0,
+    "inst_today": 9021168160.0,
+    "both_today": 6710559175.0,
+    "both_prev": 215892460.0
+   },
+   "name": "제주항공",
+   "news": [
+    {
+     "date": "12-13",
+     "title": "진우스님 \"제주항공 참사 진상규명, 희생자에 대한 예의\"",
+     "source": "광주타임즈",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hTDNJLXNMRFoyTUNEUGNEbUd2SFlJdWYzYzB4NXJyd0VPamNWb2llUDQ2akE3SnFxNFV3SDJGSk1NaG5zYkwydjlMTS1OcDF2c3lrREpvc3U0WVg3U2szbU1sVGZGQjQwWEE?oc=5"
+    },
+    {
+     "date": "12-13",
+     "title": "섬마을로 간 망원경…제주항공우주박물관이 넓힌 과학 교실",
+     "source": "제민일보",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEcFgxOTBWX0ZGR0t2WUJlV0hqTmdlOVJlcTZrT0VFSjhoUS0xckgtdW03RloteHBuTTNvSi1obDMtaFY0WkQ4cmVPbzY4YjVOUUFtSk9NQUtYVzBhMFVpMmx4bFpTc2c?oc=5"
+    },
+    {
+     "date": "12-13",
+     "title": "제주항공 참사, 추가 수습 유해 1420점 감식 완료… 무안공항서 합동천도재",
+     "source": "조선일보",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVHMwMU85R3p1bDlDaXNDbHBhV2VMYzBTSzZhOUJzU1dwa0ZMMF9sWWl6Q2NlMDFvREhFS1AtSktSdTJUX1BlUHhCamZlbkY4UkkzcHAzWTk5dFQtd0xTSVc0ZlJ5V2c0VE5nSVprN1EwMHZ0VlV3QWM1MFBCeWItMTh5YWN5ZWZLc1I4ZlZn?oc=5"
+    },
+    {
+     "date": "12-13",
+     "title": "조계종, 12·29 제주항공 참사 희생자 합동천도재 봉행",
+     "source": "아시아투데이",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuSnZYVlpDWjVya1VFaHdHc2dSUUp6WkZxQmZZR0N6LVNqQzRlVlowTXZNdm1LUzhOQ3VrQXItNVBnbEJpa0cyMjVzZGRkQmQycVpkZGJfRHBSdEJkNVZlQk12QkdYd0ozYjkycDlB?oc=5"
+    },
+    {
+     "date": "12-13",
+     "title": "제주항공 참사 유가족 \"가족은 찾았지만 진실은 못 찾아\"…책임 규명 촉구",
+     "source": "더파워",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yNlZ4T0NlTVhaZjhaQ3MxUEVydXRFWEpYNGJnV1BLelQ2TjI5c2hYR3dfQ2FubjI3alJzLTVYOExsVHdXZnVOYUdvdG00ZkVDejJ0TUszbEROVzh3SURGakxHRlhSeENfN3pmUzRtZE9wTHljeWVxekk4RHowZw?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-13 진우스님 \"제주항공 참사 진상규명, 희생자에 대한 예의\" / 12-13 섬마을로 간 망원경…제주항공우주박물관이 넓힌 과학 교실 / 12-13 제주항공 참사, 추가 수습 유해 1420점 감식 완료… 무안공항서 합동천도재",
+    "자금": "외국인 20일 중 15일 순매수, 누적 +212.1억, 당일 -23.1억 · 기관 당일 +90.2억, 누적 +165.4억",
+    "위치": "20일선 대비 +18.1%, 거래대금 평소 1.4배, 고가권 마감",
+    "up": 65,
+    "down": 35,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 9,990원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 8,290원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "486990",
+   "type": "단타",
+   "sector": "IT 서비스",
+   "market": "KOSDAQ",
+   "close": 16670.0,
+   "chg": 10.399999618530273,
+   "value": 20007670090.0,
+   "turnover_x": 5.981909814312406,
+   "disparity": 24.166697702133998,
+   "clv": 0.9190140845070423,
+   "ma20": 13425.5,
+   "high60": 25500.0,
+   "scalp_checks": {
+    "Turnover": true,
+    "등락률": true,
+    "고가권 마감": true,
+    "당일+전일 수급": true,
+    "테마 동반": true
+   },
+   "scalp_score": 5,
+   "swing_checks": {
+    "순매수일": false,
+    "누적 양수": true,
+    "정배열": false,
+    "이격": false
+   },
+   "swing_score": 1,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 9,
+    "inst_buy_days": 13,
+    "both_buy_days": 11,
+    "foreign_cum": -977964190.0,
+    "inst_cum": 4863666570.0,
+    "both_cum": 3885702380.0,
+    "foreign_today": -3173195505.0,
+    "inst_today": 4528146720.0,
+    "both_today": 1354951215.0,
+    "both_prev": 1064563865.0
+   },
+   "name": "노타",
+   "news": [
+    {
+     "date": "12-12",
+     "title": "[통신리뷰] SKT, 노타와 'A.X K2' 경량화…AI 응답 속도·처리 효율 높인다(12월2주차)",
+     "source": "더구루",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wd01PaXRZcC1UdTVjTFJIQWs3VU8xV0xBUkNtN2tpMnZqLUhBV09WRl8zeXoyR2FJb0FuUERCbi1hXzJvcTg4bnVUV3J0MUp6Yl9SMndDZ0hUY29mQ3N1empfaw?oc=5"
+    },
+    {
+     "date": "12-10",
+     "title": "'모두의 AI' 출격 앞둔 SKT, 노타와 손잡은 이유는",
+     "source": "Daum",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16RDdORS1iblNSZkplYUVsOU9xM1kybGV5a2M2U19NNWxhSF9MNHFpVWhmaDcxMl9veFpLT1BBMVB6RDlhb250ak8yWQ?oc=5"
+    },
+    {
+     "date": "12-10",
+     "title": "노타, SKT 독자 AI 모델 더 가볍게…첫 응답 대기시간 17.2% 단축",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54UWxtaENMYUFFZEZvdVBUQzJTTXktRE9hT2JiRDNSS3FQUDAyRmlSY0JMSkxKMFJ3T2U3TjJ5anlEdUNOc1VrLTVnU2N3dC1PU2c4bjBmS1EyYTRjSjdjeUFjMWxlc0U2akHSAW9BVV95cUxPSTRMYTkxcXZfUUZWd0gwZzBxNGFTSjZZRzA3Um1DYkd5bUFqNDgzd3hrRzRnN1pXWmZkUWdhR2V1LWVoV2hMRkJWLVVwWldEMFhjMFRkMHRmU1dJeWZWZFdCMS12aW1NS0drNE9jZ0E?oc=5"
+    },
+    {
+     "date": "12-12",
+     "title": "SK텔레콤, 노타와 협업해 독자 AI 모델 ‘A.X K2’ 추론 효율 고도화",
+     "source": "더퍼블릭",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNNDVodFJhOW1sZkk4dkpURUFiUkRFOHpoLXdBWlU1VWxWWTBDZE5pQXJhTDQ0UjlUc0M4VFZ2YjJ3SjNMV2JsU2kxTHdaT2lkMkZQN1NiakhxYkFwdVBENzJIYm92Q1VRZG9oQy10UdIBb0FVX3lxTFBNNDVodFJhOW1sZkk4dkpURUFiUkRFOHpoLXdBWlU1VWxWWTBDZE5pQXJhTDQ0UjlUc0M4VFZ2YjJ3SjNMV2JsU2kxTHdaT2lkMkZQN1NiakhxYkFwdVBENzJIYm92Q1VRZG9oQy10UQ?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "[특징주] 노타, SKT '모두의 AI' 출격 앞둔 추론 최적화 협력에 1만6000원대 안착",
+     "source": "와이드경제",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fSGZqNF9Mb0w1WXVNYzNiUkNHdjQ4RmFyRm5XRDRjd1I4Zk51RW5seUpkTksyZ3BLWU1qQXRKVzZRaXVqMmRKUVNYVW9qak90SGtOdmNEb2FKTjlUZkhUTjJiSmQtU3FPdjhWTA?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-12 [통신리뷰] SKT, 노타와 'A.X K2' 경량화…AI 응답 속도·처리 효율 높인다(12월2주차) / 12-10 '모두의 AI' 출격 앞둔 SKT, 노타와 손잡은 이유는 / 12-10 노타, SKT 독자 AI 모델 더 가볍게…첫 응답 대기시간 17.2% 단축",
+    "자금": "외국인 20일 중 9일 순매수, 누적 -9.8억, 당일 -31.7억 · 기관 당일 +45.3억, 누적 +48.6억",
+    "위치": "20일선 대비 +24.2%, 거래대금 평소 6.0배, 고가권 마감",
+    "up": 65,
+    "down": 35,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 25,500원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 13,426원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "468530",
+   "type": "스윙",
+   "sector": "일반서비스",
+   "market": "KOSDAQ",
+   "close": 67500.0,
+   "chg": -5.860000133514404,
+   "value": 18317323750.0,
+   "turnover_x": 1.109116455223816,
+   "disparity": 6.4249113125739,
+   "clv": 0.06756756756756757,
+   "ma20": 63425.0,
+   "high60": 75700.0,
+   "scalp_checks": {
+    "Turnover": false,
+    "등락률": false,
+    "고가권 마감": false,
+    "당일+전일 수급": true,
+    "테마 동반": false
+   },
+   "scalp_score": 1,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 4,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 11,
+    "inst_buy_days": 15,
+    "both_buy_days": 16,
+    "foreign_cum": 2197532375.0,
+    "inst_cum": 24892372025.0,
+    "both_cum": 27089904400.0,
+    "foreign_today": 244352250.0,
+    "inst_today": 388775300.0,
+    "both_today": 633127550.0,
+    "both_prev": 3047315100.0
+   },
+   "name": "프로티나",
+   "news": [
+    {
+     "date": "12-10",
+     "title": "'신약개발 공장화' 내건 프로티나, 잇단 계약에 수익화 탄력",
+     "source": "히트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xU2M1a21xM1dPbmdoUW5zdEhINnBiTVFnN09RVkpjeVh4ZEgtVUx1RnhZQ1k2NmdmSk90Wlp3M281b2hlZ21hVS13NTlFelR6aHktVDROQW1UckN5WTljczByQlJGcjdzSnA4?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "[장중수급포착] 프로티나, 외국인/기관 동시 순매수… 주가 +2.23%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EOWkxLWR6QU10LXduRm5ITjFJVEMzWG94VjlobWE4LXJaNEx6czdVSERBQ1ZNRmtUd0VOaWJpaHlTay1Ndnp1Z19ZRnBkMDdFVE9ISk5VVEhaNXN4?oc=5"
+    },
+    {
+     "date": "12-10",
+     "title": "[DH times/K-AI 신약개발] “AI 항체 설계에서 임상개발까지”…프로티나·지아이이노베이션, 신약 공동개발 본계약",
+     "source": "https://www.dhtimes.co.kr/",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VYjFfN1RzYVQwSWRQQ01JVWlPNWluMlQzRXZpaC1iVzhkdFpRanV3bkZOMk1TZzM0U1dZR0s0NXBUc2cxcmpTbWgweFoyWUpkR0xrVXdkTGVnWHRoV2s2REU0YkRaTDd5TWc?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-10 '신약개발 공장화' 내건 프로티나, 잇단 계약에 수익화 탄력 / 12-11 [장중수급포착] 프로티나, 외국인/기관 동시 순매수… 주가 +2.23% / 12-10 [DH times/K-AI 신약개발] “AI 항체 설계에서 임상개발까지”…프로티나·지아이이노베이션, 신약 공동개발 본계약",
+    "자금": "외국인 20일 중 11일 순매수, 누적 +22.0억, 당일 +2.4억 · 기관 당일 +3.9억, 누적 +248.9억",
+    "위치": "20일선 대비 +6.4%, 거래대금 평소 1.1배, 고가 대비 밀린 마감",
+    "up": 65,
+    "down": 35,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 75,700원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 63,425원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "199430",
+   "type": "단타",
+   "sector": "의료·정밀기기",
+   "market": "KOSDAQ",
+   "close": 20500.0,
+   "chg": 17.8799991607666,
+   "value": 18281522885.0,
+   "turnover_x": 13.323258287315408,
+   "disparity": 24.18221468378967,
+   "clv": 1.0,
+   "ma20": 16508.0,
+   "high60": 20500.0,
+   "scalp_checks": {
+    "Turnover": true,
+    "등락률": true,
+    "고가권 마감": true,
+    "당일+전일 수급": true,
+    "테마 동반": true
+   },
+   "scalp_score": 5,
+   "swing_checks": {
+    "순매수일": false,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": false
+   },
+   "swing_score": 2,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 11,
+    "inst_buy_days": 16,
+    "both_buy_days": 11,
+    "foreign_cum": 1317211505.0,
+    "inst_cum": 208640.0,
+    "both_cum": 1317420145.0,
+    "foreign_today": 526731660.0,
+    "inst_today": -370.0,
+    "both_today": 526731290.0,
+    "both_prev": 61187900.0
+   },
+   "name": "케이엔알시스템",
+   "news": [
+    {
+     "date": "12-12",
+     "title": "[고래사냥] '제이앤티씨·케이엔알시스템·GS건설'! 내일장 고래 종목은?!",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HSTM0TG5JYWE1WXZhczUtWXRucUs2eXkxZXNiVjg4TUsyQlRpMXlKVE8yTUdjQklVYkhYY1ZqZ2szNXE0SWhPOVFqYzA1SDd1TG5CN2xLeTFrbUxLRFZNNGdtRkRDX0hY0gFuQVVfeXFMTmtLVnRkeUpWcUJaMU96Zkp1dUdvUmlwSDRlNkMydlVBWDl0NGhYSmtVVW1FTmZjNnZwbDNkX2JETVFVVVQwNGtDVjBmUXNhN1ZxNjZ4dGV1NndPNUlmZl92MHQyRTlHUmZ1aHBmdmc?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "[고래사냥] '제이앤티씨·케이엔알시스템·GS건설'! 내일장 고래 종목은?!",
+     "source": "서플 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yQUVFSjJSLWRHcXozbVlIaFVuWE1xYjZsTW5tVG5QeFJBTEpKcGJHdUgzMF9uYWJzWEJuNExrbHVlbS1SS3U4WkJKdmdmMWJlSWpLcXdGRlgzRTdm?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "[고래사냥] '제이앤티씨·케이엔알시스템·GS건설'! 내일장 고래 종목은?!",
+     "source": "MTN 머니투데이방송",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EbG9KUDAwU29PdHVQbWRjTU44Tkh5cjhtS3N3R0JqbVFwRGVsd1FTWjF1eGo0NnBsMXJCWkQwLXAzY2RKRzM4Mm5hRkhrNHNGV0w0R1JkTkR1R19j?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "케이엔알시스템, 2만원 넘어 장중 최고가로 마감",
+     "source": "잡포스트",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE05R1I3T2NIaVk2ZEp5dmFPeWQ1dVJEVzNGZ1Y0eVJqUU93blh5U2lnR21zbkNycFk4MVRxYVJtRWtybFZTejVOZTVyejBhT2ZtdThIREx4RGRwNU1ORTdTT3dCdG9kYXNoVXphUFZmcVR6QdIBckFVX3lxTE05R1I3T2NIaVk2ZEp5dmFPeWQ1dVJEVzNGZ1Y0eVJqUU93blh5U2lnR21zbkNycFk4MVRxYVJtRWtybFZTejVOZTVyejBhT2ZtdThIREx4RGRwNU1ORTdTT3dCdG9kYXNoVXphUFZmcVR6QQ?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-12 [고래사냥] '제이앤티씨·케이엔알시스템·GS건설'! 내일장 고래 종목은?! / 12-11 [고래사냥] '제이앤티씨·케이엔알시스템·GS건설'! 내일장 고래 종목은?! / 12-11 [고래사냥] '제이앤티씨·케이엔알시스템·GS건설'! 내일장 고래 종목은?!",
+    "자금": "외국인 20일 중 11일 순매수, 누적 +13.2억, 당일 +5.3억 · 기관 당일 -0.0억, 누적 +0.0억",
+    "위치": "20일선 대비 +24.2%, 거래대금 평소 13.3배, 고가권 마감",
+    "up": 65,
+    "down": 35,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 20,500원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 16,508원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "020560",
+   "type": "스윙",
+   "sector": "운송·창고",
+   "market": "KOSPI",
+   "close": 8550.0,
+   "chg": -1.0399999618530273,
+   "value": 12747103480.0,
+   "turnover_x": 12.992753891832809,
+   "disparity": 1.6465553111811193,
+   "clv": 0.6363636363636364,
+   "ma20": 8411.5,
+   "high60": 8990.0,
+   "scalp_checks": {
+    "Turnover": true,
+    "등락률": false,
+    "고가권 마감": true,
+    "당일+전일 수급": true,
+    "테마 동반": false
+   },
+   "scalp_score": 3,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 4,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 9,
+    "inst_buy_days": 19,
+    "both_buy_days": 18,
+    "foreign_cum": -3532582765.0,
+    "inst_cum": 10052659845.0,
+    "both_cum": 6520077080.0,
+    "foreign_today": -3409221240.0,
+    "inst_today": 4165196980.0,
+    "both_today": 755975740.0,
+    "both_prev": 505667910.0
+   },
+   "name": "아시아나항공",
+   "news": [
+    {
+     "date": "12-13",
+     "title": "38년 역사 마침표… 아시아나항공 마지막 편명 기념 고별 행사 개최",
+     "source": "금강일보",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNb28zcXBxUUdvTE1pODBlQ3JuOHUxM3cyM2ZfY3ZGV2RmYjNoNHp4VXRVZ2IzYnJweUR6bXU5eWJ5LVRkd2FjREVNWHdTY2k4UURzNGZHLWxrRVdwb21aZHFoU1dBRVdndXc?oc=5"
+    },
+    {
+     "date": "12-13",
+     "title": "한가인·이보영도 ‘여기’서 떴는데…38년 만에 날개 접는 아시아나항공",
+     "source": "매일경제",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWVUpoVFN4c1pIRndiVmViZ0dQak51SEtMTElWZEItYTVuVk9uX0FFNGJFVGtob05fMjRaZEJNU1lJWElEOG5jZG14QUh0Y21ScVNoVEV3?oc=5"
+    },
+    {
+     "date": "12-12",
+     "title": "대한항공·아시아나항공 통합, 17일 새벽 홈페이지 점검…체크인은 가능",
+     "source": "제민일보",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKLW9ndXFMTTk5Q2VTYm9zNk5KRmlEOTltRW9SY3BmWWNqaTd4OFZrTHNmN01VQVM4Q19YeDR5MVR3RWdNZmFyT1hVUXJlc0psUEdZOURwdWtOVVJ6YTgxajA1eWkwWjg?oc=5"
+    },
+    {
+     "date": "12-12",
+     "title": "아시아나항공, 대한항공에 인수되며 38년 역사 마무리",
+     "source": "데일리바이트(DAILY BYTE)",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbTk0eDNsLVRTNzdrVEFwdUI2SWY2YUJzem01OTFoVEVfQXhDUjBpZ0JmQkt1VzVBNXV5WndEUEZCWmhZT1JpR0kzOU5WN1ZBWGI2aE1HeEp1R1VwVDZLUk9PSE1MdWJXTGQ0ckZCMkxSYkMzMG4xMkp0eFhYb1VlOXVhR0FXb2ZmblA3ZGVEV1haV3JyMEE?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "“굿바이 아시아나항공”…38년 만에 찍는 마침표, 통합 이후에는",
+     "source": "매일경제",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCS2xmSkVyRDl3bU42VUxkZjV1dDR0NEJxYzZVVy01MndiMHpyeG1laDJaM1BsSHJlbjBDUG5iR3NNaVRDc3VzTWFTZ1ZNcDdMTFFHQzBR?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-13 38년 역사 마침표… 아시아나항공 마지막 편명 기념 고별 행사 개최 / 12-13 한가인·이보영도 ‘여기’서 떴는데…38년 만에 날개 접는 아시아나항공 / 12-12 대한항공·아시아나항공 통합, 17일 새벽 홈페이지 점검…체크인은 가능",
+    "자금": "외국인 20일 중 9일 순매수, 누적 -35.3억, 당일 -34.1억 · 기관 당일 +41.7억, 누적 +100.5억",
+    "위치": "20일선 대비 +1.6%, 거래대금 평소 13.0배, 고가권 마감",
+    "up": 75,
+    "down": 25,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 8,990원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 8,412원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "073490",
+   "type": "스윙",
+   "sector": "전기·전자",
+   "market": "KOSDAQ",
+   "close": 43750.0,
+   "chg": 1.7400000095367432,
+   "value": 11106053850.0,
+   "turnover_x": 1.2075688919258785,
+   "disparity": 9.573602153903948,
+   "clv": 0.8369565217391305,
+   "ma20": 39927.5,
+   "high60": 50000.0,
+   "scalp_checks": {
+    "Turnover": false,
+    "등락률": false,
+    "고가권 마감": true,
+    "당일+전일 수급": false,
+    "테마 동반": true
+   },
+   "scalp_score": 2,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 4,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 12,
+    "inst_buy_days": 10,
+    "both_buy_days": 14,
+    "foreign_cum": 9889863750.0,
+    "inst_cum": 9569158650.0,
+    "both_cum": 19459022400.0,
+    "foreign_today": 434952325.0,
+    "inst_today": -644664200.0,
+    "both_today": -209711875.0,
+    "both_prev": 1346535875.0
+   },
+   "name": "LIG아큐버",
+   "news": [],
+   "scenario": {
+    "재료": "직접 재료 기사 없음",
+    "자금": "외국인 20일 중 12일 순매수, 누적 +98.9억, 당일 +4.3억 · 기관 당일 -6.4억, 누적 +95.7억",
+    "위치": "20일선 대비 +9.6%, 거래대금 평소 1.2배, 고가권 마감",
+    "up": 45,
+    "down": 55,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 50,000원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 39,928원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "032500",
+   "type": "스윙",
+   "sector": "전기·전자",
+   "market": "KOSDAQ",
+   "close": 22800.0,
+   "chg": 1.1100000143051147,
+   "value": 10244669225.0,
+   "turnover_x": 1.1149578703436756,
+   "disparity": 4.147633838845244,
+   "clv": 0.6481481481481481,
+   "ma20": 21892.0,
+   "high60": 27050.0,
+   "scalp_checks": {
+    "Turnover": false,
+    "등락률": false,
+    "고가권 마감": true,
+    "당일+전일 수급": false,
+    "테마 동반": true
+   },
+   "scalp_score": 2,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 4,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 11,
+    "inst_buy_days": 13,
+    "both_buy_days": 12,
+    "foreign_cum": 3565113230.0,
+    "inst_cum": 165880010.0,
+    "both_cum": 3730993240.0,
+    "foreign_today": -2343008850.0,
+    "inst_today": 2122838225.0,
+    "both_today": -220170625.0,
+    "both_prev": -47951750.0
+   },
+   "name": "케이엠더블유",
+   "news": [
+    {
+     "date": "12-11",
+     "title": "통신장비 상장사 브랜드평판 RFHIC 1위…케이엠더블유·쏠리드 뒤이어",
+     "source": "포인트데일리",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OakNGSnNKYWhMTllod1o0Y2J2R29mUnVjazh5Y05mUDlqTFppWGxaWWVJcW1mOURoSElEX2tWTzhNUkFOdHZkV19MWHpjMnV6TElPNDNPNUVHZ3dwX1lWLWJ3RTZramdlRG82ZlRoeEzSAXRBVV95cUxOMjM4MjZGNjN2YTRtTlVyLXZvZDNZY3ZIdEh6RUJxTUZDT2oyQXByU0pLVHoxaTcyWkd2Z3Z0TG4xOVN2X21Ha2dQWHdUUnVWVTRxOEdqSlRna2t4dmNxTTVuWmtRSVpYNnlrcGh3WTRLaEN1UQ?oc=5"
+    },
+    {
+     "date": "12-10",
+     "title": "RFHIC, 통신장비 브랜드평판 1위…케이엠더블유·쏠리드 추격",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tU3FHQTlkM01mbVkyaTc1YUxPTEt4SFRTS0JhZ3JXd1JIdk5lZ0lsNXYydVdSMFJaTEVXbl9XMUp6TmdlX1cwYWNtNk9oOGxUanBiNW9iLXZsdmpYMElISGVORV9BODRLazJmTExCSkttVjTSAXdBVV95cUxNdjhfcjlQbjFVTEZRTUlDZ1RfOW1SUHVXSGVEM0FfVE1EMndUVy00X3lRMzRjNUxoZkNpUDB1MVJZVm42MmVqSGN4QWhKX3Z4SHNqdk9oY2UzZk5QNUlLRTNGNmo0eGxBbjJOOURyMjZUTDRmUXp2aw?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "통신장비 상장기업 2026년 12월 브랜드평판... RFHIC, 케이엠더블유, 쏠리드 順",
+     "source": "에너지신문",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5scGtSS2swRGZZN25xWXo5eDRjNm1MWDRqMlM1ODZKR0ZVYlJPbThfT00tVkV1RUhLU3Izc0VQRGZOWFJ4V2I3VExzeE1MRVFkMjlxSjU4YWlhSUxOLWRxWDVnWE5HZDZYZG53WFo4d1JpZw?oc=5"
+    },
+    {
+     "date": "12-10",
+     "title": "[브랜드평판] RFHIC, 통신장비 상장기업 12월 1위···케이엠더블유·쏠리드 뒤이어",
+     "source": "이넷뉴스",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53NFk3bHBFT3pBcGpJVUFrN1NmQkh3ci1ReTdvZDVkUjFlMWVpV1ZaTzY1X2dIRGdvX0xkZmE2cXpnRTVfbkkyZnJFUzhia2d3UkdtWFdXMGNDMWtRZVM3cklDVGMtMmJlUjVEU9IBcEFVX3lxTE1QMVVoWEhiZTFFU2h0MDhOOXF5Y2ZyUnZnV3E1dGlpZGRzVVgyS0VBaW5DVHd3d0kyRjR2d19INmUtQzgwZ2huNXFzaVhSZHB2dU5qOTVPbGJRWlk1YjhvZlU2enVPMnVyZ3VCX1pUdUc?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-11 통신장비 상장사 브랜드평판 RFHIC 1위…케이엠더블유·쏠리드 뒤이어 / 12-10 RFHIC, 통신장비 브랜드평판 1위…케이엠더블유·쏠리드 추격 / 12-11 통신장비 상장기업 2026년 12월 브랜드평판... RFHIC, 케이엠더블유, 쏠리드 順",
+    "자금": "외국인 20일 중 11일 순매수, 누적 +35.7억, 당일 -23.4억 · 기관 당일 +21.2억, 누적 +1.7억",
+    "위치": "20일선 대비 +4.1%, 거래대금 평소 1.1배, 고가권 마감",
+    "up": 55,
+    "down": 45,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 27,050원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 21,892원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "036460",
+   "type": "스윙",
+   "sector": "전기·가스",
+   "market": "KOSPI",
+   "close": 36700.0,
+   "chg": 0.4099999964237213,
+   "value": 9133724000.0,
+   "turnover_x": 1.8325527612358001,
+   "disparity": 0.5892832670960635,
+   "clv": 0.5625,
+   "ma20": 36485.0,
+   "high60": 39000.0,
+   "scalp_checks": {
+    "Turnover": false,
+    "등락률": false,
+    "고가권 마감": false,
+    "당일+전일 수급": true,
+    "테마 동반": false
+   },
+   "scalp_score": 1,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 4,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 16,
+    "inst_buy_days": 6,
+    "both_buy_days": 14,
+    "foreign_cum": 15278828375.0,
+    "inst_cum": -4954806175.0,
+    "both_cum": 10324022200.0,
+    "foreign_today": 1340080825.0,
+    "inst_today": -313456775.0,
+    "both_today": 1026624050.0,
+    "both_prev": -814342450.0
+   },
+   "name": "한국가스공사",
+   "news": [
+    {
+     "date": "12-13",
+     "title": "[AI상보] '신인 이주영 23점' 한국가스공사, KCC에 21점 차 역전승…시즌 최다 4연승",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4dEcwOW9DWXhEZDNzYVBxbHpORE0tYVhrM0xVMlB0ZDRwcEVRTzhXZGhMbmp0dWpzT2VLWFM4Zm5WS21PSm5sbjMtTnNFUUZjSTlfd2EyazN4VTJO?oc=5"
+    },
+    {
+     "date": "12-13",
+     "title": "'역사 쓴 라건아, 역사 쓸 이주영' 한국가스공사, 100득점…더 빛났던 '수비'와 '속공' 그리고 '리바운드'",
+     "source": "대구MBC",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBRclM4REtaZjZLQkhLaHh4ZnFKaWtJcllVb2ttNk1NSG9IZndOSTk4OXlLa1RuM1Zyd0ZWVDgwcFZnZDFwMmdWeFJhMjM?oc=5"
+    },
+    {
+     "date": "12-13",
+     "title": "한국가스공사, 매립가스 고부가가치 자원화 추진...수소·고체탄소 실증 모색",
+     "source": "www.hidomin.com",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2UXF2Q2oxc1hRMTVPRkpRaThnYzc5V3QzY2t2QWNxVnBUcFVYY2xTVU4wSnJyN21FRWs5SHlKcjcwWk1rNGp0eEhuTHJCSG1iUEhxVVZ3UjJpTnZfSDhJMk1ycFZ5OUhNNlE?oc=5"
+    },
+    {
+     "date": "12-13",
+     "title": "[BK 리뷰] ‘이주영 23P’ 한국가스공사 100점 폭발... KCC 00점 차 완파하고 시즌 첫 4연승!",
+     "source": "바스켓코리아",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tbDMzWlZjb0Zha2tGaklNb3dDSTRkaElDcTQyREZBNmtLYVZoRzBuLVlnbEZ0anMyM0F1LXJNSUJXLUxPeFpLSzAzOG1USF9uRDNJOEE0WjRYQmJVc3BkQ2Z4cHoxa1BwOGJxRTFZODNzQ0NYM2JF?oc=5"
+    },
+    {
+     "date": "12-13",
+     "title": "한국가스공사, KCC에 21점 차 승리…전반 열세 뒤집었다",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85WEdLMzMxcXRmaDZYUFhaM3dtMElPQ1MybHpWMlZZcVhicDJ6X2pobENQd29NM0VRbWlycHpjdE05OFB5cU9RN2hBYw?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-13 [AI상보] '신인 이주영 23점' 한국가스공사, KCC에 21점 차 역전승…시즌 최다 4연승 / 12-13 '역사 쓴 라건아, 역사 쓸 이주영' 한국가스공사, 100득점…더 빛났던 '수비'와 '속공' 그리고 '리바운드' / 12-13 한국가스공사, 매립가스 고부가가치 자원화 추진...수소·고체탄소 실증 모색",
+    "자금": "외국인 20일 중 16일 순매수, 누적 +152.8억, 당일 +13.4억 · 기관 당일 -3.1억, 누적 -49.5억",
+    "위치": "20일선 대비 +0.6%, 거래대금 평소 1.8배, 고가 대비 밀린 마감",
+    "up": 65,
+    "down": 35,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 39,000원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 36,485원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "117730",
+   "type": "스윙",
+   "sector": "기계·장비",
+   "market": "KOSDAQ",
+   "close": 15560.0,
+   "chg": 0.7099999785423279,
+   "value": 8981888845.0,
+   "turnover_x": 3.0881145632535123,
+   "disparity": 18.978437069888354,
+   "clv": 0.40594059405940597,
+   "ma20": 13078.0,
+   "high60": 16160.0,
+   "scalp_checks": {
+    "Turnover": true,
+    "등락률": false,
+    "고가권 마감": false,
+    "당일+전일 수급": false,
+    "테마 동반": true
+   },
+   "scalp_score": 2,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 4,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 13,
+    "inst_buy_days": 10,
+    "both_buy_days": 13,
+    "foreign_cum": 2443908020.0,
+    "inst_cum": 2048501605.0,
+    "both_cum": 4492409625.0,
+    "foreign_today": -1143242240.0,
+    "inst_today": 1031791950.0,
+    "both_today": -111450290.0,
+    "both_prev": 899418575.0
+   },
+   "name": "티로보틱스",
+   "news": [
+    {
+     "date": "12-10",
+     "title": "티로보틱스, 미국에 지게차형 AGV 133억원 공급",
+     "source": "비건뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kRUtoYWczdEpNcFliYmV4V2VHM01oVzFaSzVkVnRNRzMycE1qMkhNdllpdHJXSEtrUlhsbllsekl3M0p1NWN2dlBwdS04b1RIMkRRd01BenlueUhaRmR4XzE0N2lOZw?oc=5"
+    },
+    {
+     "date": "12-10",
+     "title": "티로보틱스, 美 BESS 기업에 132억대 AGV 공급",
+     "source": "국민기자뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JVXhvSGVMTDJzZmF6UnNqckpiMFNPSVZIaFdOYzZQU1lhS3lsLWV1T1dRV1hlMEVLY2ZXSTBkSGstTVlNOVNKZC1XU2xKamN6elB0eVBjWkMxbkpkWVpYSVJqZngtTzDSAWdBVV95cUxOSVV4b0hlTEwyc2ZhelJzanJKYjBTT0lWSGhXTmM2UFNZYUt5bC1ldU9XUVdYZTBFS2NmV0kwZEhrLU1ZTTlTSmQtV1NsSmpjenpQdHlQY1pDMW5KZFlaWElSamZ4LU8w?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-10 티로보틱스, 미국에 지게차형 AGV 133억원 공급 / 12-10 티로보틱스, 美 BESS 기업에 132억대 AGV 공급",
+    "자금": "외국인 20일 중 13일 순매수, 누적 +24.4억, 당일 -11.4억 · 기관 당일 +10.3억, 누적 +20.5억",
+    "위치": "20일선 대비 +19.0%, 거래대금 평소 3.1배, 고가 대비 밀린 마감",
+    "up": 35,
+    "down": 65,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 16,160원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 13,078원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "950260",
+   "type": "스윙",
+   "sector": "일반서비스",
+   "market": "KOSDAQ",
+   "close": 29600.0,
+   "chg": 1.5399999618530273,
+   "value": 8314577675.0,
+   "turnover_x": 0.646619573834807,
+   "disparity": 8.127853881278547,
+   "clv": 0.851063829787234,
+   "ma20": 27375.0,
+   "high60": 33100.0,
+   "scalp_checks": {
+    "Turnover": false,
+    "등락률": false,
+    "고가권 마감": true,
+    "당일+전일 수급": true,
+    "테마 동반": false
+   },
+   "scalp_score": 2,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 4,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 8,
+    "inst_buy_days": 14,
+    "both_buy_days": 15,
+    "foreign_cum": 2984422160.0,
+    "inst_cum": 20349719300.0,
+    "both_cum": 23334141460.0,
+    "foreign_today": 93639000.0,
+    "inst_today": 1708802200.0,
+    "both_today": 1802441200.0,
+    "both_prev": 606764750.0
+   },
+   "name": "인제니아테라퓨틱스(Reg.S)",
+   "news": [],
+   "scenario": {
+    "재료": "직접 재료 기사 없음",
+    "자금": "외국인 20일 중 8일 순매수, 누적 +29.8억, 당일 +0.9억 · 기관 당일 +17.1억, 누적 +203.5억",
+    "위치": "20일선 대비 +8.1%, 거래대금 평소 0.6배, 고가권 마감",
+    "up": 65,
+    "down": 35,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 33,100원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 27,375원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "317240",
+   "type": "단타",
+   "sector": "화학",
+   "market": "KOSDAQ",
+   "close": 4255.0,
+   "chg": 17.540000915527344,
+   "value": 6543931366.0,
+   "turnover_x": 125.96419339201717,
+   "disparity": 180.07240414678293,
+   "clv": 0.6470588235294118,
+   "ma20": 1519.25,
+   "high60": 4705.0,
+   "scalp_checks": {
+    "Turnover": true,
+    "등락률": true,
+    "고가권 마감": true,
+    "당일+전일 수급": false,
+    "테마 동반": true
+   },
+   "scalp_score": 4,
+   "swing_checks": {
+    "순매수일": false,
+    "누적 양수": false,
+    "정배열": true,
+    "이격": false
+   },
+   "swing_score": 1,
+   "flow": {
+    "days": 5,
+    "foreign_buy_days": 1,
+    "inst_buy_days": 0,
+    "both_buy_days": 1,
+    "foreign_cum": -259246092.0,
+    "inst_cum": -56765.0,
+    "both_cum": -259302857.0,
+    "foreign_today": -161650173.0,
+    "inst_today": 0.0,
+    "both_today": -161650173.0,
+    "both_prev": 44825490.0
+   },
+   "name": "TS트릴리온",
+   "news": [
+    {
+     "date": "12-11",
+     "title": "TS트릴리온, 150억원 유상증자…우노머티리얼즈에 제3자배정",
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SU1ZYY3N5SmdmaEc1dHFpWm0tT3FuZURZekV5d2ZmUTFTYy1qX2NtdGt4eWNkcm41M0lhWDEwTndWVEpmV2hYQ09lekpGdzN6b1ZGMjZRb0gtOG_SAWBBVV95cUxNQVMySUxpOGltY3llNk9aV09GRW1CRjdsSVZxcFVneTRSVldib3FleHZkZGI2RE8weFJEb2hldHJxR2xkSXdaMmx6YWR0UXJsYmktQnBWZUMtbTRhQmRGSjY?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "우노머티리얼즈, TS트릴리온 305억에 인수 추진",
+     "source": "딜사이트",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9haWdpYWI5NlJSVmN1REdNYm54MUpscy1oRHNNLU9lNE8xX1JybmplOXp6Y2RlNVhMRDI0bG5jZkdjZU43S0hNMnk1NENzTVk?oc=5"
+    },
+    {
+     "date": "12-12",
+     "title": "[특징주] TS트릴리온 급등…우노머티리얼즈와 인수 계약",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvWDJiLXhPWlF5UVYyRFFwYUM2M2lHVE9JRm5UWTFQTE1VWk03RTFVcW5YVmhfaVQtc1VlZ2VuUC1vajEzc0ljU1NKMHZhc1dvcGtIRjVjTl8tSGNsNklPeGRhVndJdzA?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "우노머티리얼즈, TS트릴리온 경영권 인수 계약…305억 규모",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KRHJWcnFYaTRfQ0RUQUF1Rl9jLXBuSDRDb2U0TmFacERnbDkwellTS0VMUVdYSjNUUWxmcEczVHBvZGkyRFVlR1luR0ltb3BjaWRiY3YzNVpDb21zMFU1adIBeEFVX3lxTE9INzdKcTRSV2F6UWVMZXRFWjAyb3IxU0UtM3dGTWpwdEVqTGtOa2dIaEhoNVhPd2VENkVIOXNwWk4wZWlFQ3hUeFVzdXYwdkV4allnMnhrTm1SZDl3bVpoVmhkQUtBT3dOak1FNkNkRlVSTGlUUVNaRw?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "우노머티리얼즈, TS트릴리온 경영권 인수 계약…지분 51% 확보해 최대주주로",
+     "source": "팍스경제TV",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBWFlOVDk3dDlkNGlsWGNLWGdMZlRueWFrSmJrbW9Tejh4Q3JLUjJWVEdQVk8xeWJrVFh4eVNBU2FhamFNWG0wVGhIaGhsS0kwU3puUjQ2bEVlaUNvYW56N1g5ZjVqdXFw?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-11 TS트릴리온, 150억원 유상증자…우노머티리얼즈에 제3자배정 / 12-11 우노머티리얼즈, TS트릴리온 305억에 인수 추진 / 12-12 [특징주] TS트릴리온 급등…우노머티리얼즈와 인수 계약",
+    "자금": "외국인 5일 중 1일 순매수, 누적 -2.6억, 당일 -1.6억 · 기관 당일 +0.0억, 누적 -0.0억",
+    "위치": "20일선 대비 +180.1%, 거래대금 평소 126.0배, 고가권 마감",
+    "up": 25,
+    "down": 75,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 4,705원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 1,519원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "455900",
+   "type": "스윙",
+   "sector": "기계·장비",
+   "market": "KOSDAQ",
+   "close": 21950.0,
+   "chg": 2.809999942779541,
+   "value": 6367535500.0,
+   "turnover_x": 5.627936156033524,
+   "disparity": 13.656957928802594,
+   "clv": 0.14705882352941177,
+   "ma20": 19312.5,
+   "high60": 23400.0,
+   "scalp_checks": {
+    "Turnover": true,
+    "등락률": false,
+    "고가권 마감": false,
+    "당일+전일 수급": false,
+    "테마 동반": true
+   },
+   "scalp_score": 2,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 4,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 13,
+    "inst_buy_days": 15,
+    "both_buy_days": 16,
+    "foreign_cum": 1288626145.0,
+    "inst_cum": 1201266805.0,
+    "both_cum": 2489892950.0,
+    "foreign_today": -236145575.0,
+    "inst_today": -176614050.0,
+    "both_today": -412759625.0,
+    "both_prev": 65915575.0
+   },
+   "name": "엔젤로보틱스",
+   "news": [
+    {
+     "date": "12-11",
+     "title": "엔젤로보틱스, 웨어러블 넘어 피지컬 AI 플랫폼 기업으로",
+     "source": "전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mTGkxZ1NFRnpLX1NnTmZYc042YlBuMlB4NF9QRVVXdzBYWmZTMmFPZmw5cHgxRU02ZlNVZkVDTUlMRy1XOVQyaE9YRDBsdw?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "고령자 건강·안전을 위한 ‘차세대 에이지테크’ 특허… 위로보틱스·엔젤로보틱스 등 국내 로봇 기업이 주도",
+     "source": "IPDaily",
+     "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQc0RFLWVOZW1pVjdpMGd2Nk1naEQ2S3hfU1NDLWh5Tjh2clF4RDZSRERMakJUUzdZSnZJY3dSUE9JclM1a2V6dmtiTXNqWmgwNDNBbEk3LU1pOHFPcHNXaFZfcVJrRFNWNUZFclpla0VRWFFEeUlQd0JJWmNocnRCZjlYY3RhdWVwU3A2aHM5Qmw0aXJZY2tmM25VbW5yYzRmYUtnZlJ4S0xYWHJTejdXWnBLNnZMQXgtTzBHb181TlExNzJxdUhjT3pHODNRSHlNN3lwNWM3TVgzeGZtWkw3NFNhV0F6Nm9pcHZUSzhKSE5Sb0RvOVZ2TG43cTJBWTloa096ejdISmNRS01WOGZUUVhvSmdRYkUzRXkzdHFXZVhRdXlsSWhEZGhWYVl1MlUwNFdlVUU4bFNZSndUVFZSckk5UTVfd3NwRkVSNmRoQlpBWFVBUnc?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "엔젤로보틱스 주가 5.39% 상승…테마 강세",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NYzZpbkVYMnhrOHRua1ZfZlVqLThSc2QzaHlNMTN4bXNKUGpWVlNoYWQ5dlpHVkIxOXByNGhTaDVDOXZSRnRGOUk2aw?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-11 엔젤로보틱스, 웨어러블 넘어 피지컬 AI 플랫폼 기업으로 / 12-11 고령자 건강·안전을 위한 ‘차세대 에이지테크’ 특허… 위로보틱스·엔젤로보틱스 등 국내 로봇 기업이 주도 / 12-11 엔젤로보틱스 주가 5.39% 상승…테마 강세",
+    "자금": "외국인 20일 중 13일 순매수, 누적 +12.9억, 당일 -2.4억 · 기관 당일 -1.8억, 누적 +12.0억",
+    "위치": "20일선 대비 +13.7%, 거래대금 평소 5.6배, 고가 대비 밀린 마감",
+    "up": 45,
+    "down": 55,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 23,400원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 19,312원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "099320",
+   "type": "스윙",
+   "sector": "운송장비·부품",
+   "market": "KOSDAQ",
+   "close": 85800.0,
+   "chg": -0.5799999833106995,
+   "value": 6078674000.0,
+   "turnover_x": 0.9713203916064919,
+   "disparity": 14.28571428571428,
+   "clv": 0.569620253164557,
+   "ma20": 75075.0,
+   "high60": 90800.0,
+   "scalp_checks": {
+    "Turnover": false,
+    "등락률": false,
+    "고가권 마감": false,
+    "당일+전일 수급": false,
+    "테마 동반": true
+   },
+   "scalp_score": 1,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 4,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 7,
+    "inst_buy_days": 14,
+    "both_buy_days": 15,
+    "foreign_cum": -7808116500.0,
+    "inst_cum": 17701164800.0,
+    "both_cum": 9893048300.0,
+    "foreign_today": -1647450.0,
+    "inst_today": -197056600.0,
+    "both_today": -198704050.0,
+    "both_prev": 14168300.0
+   },
+   "name": "쎄트렉아이",
+   "news": [],
+   "scenario": {
+    "재료": "직접 재료 기사 없음",
+    "자금": "외국인 20일 중 7일 순매수, 누적 -78.1억, 당일 -0.0억 · 기관 당일 -2.0억, 누적 +177.0억",
+    "위치": "20일선 대비 +14.3%, 거래대금 평소 1.0배, 고가 대비 밀린 마감",
+    "up": 35,
+    "down": 65,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 90,800원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 75,075원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "340570",
+   "type": "스윙",
+   "sector": "제약",
+   "market": "KOSDAQ",
+   "close": 29100.0,
+   "chg": -1.690000057220459,
+   "value": 5599250325.0,
+   "turnover_x": 2.774422760455747,
+   "disparity": 3.0270844397238372,
+   "clv": 0.6521739130434783,
+   "ma20": 28245.0,
+   "high60": 30200.0,
+   "scalp_checks": {
+    "Turnover": false,
+    "등락률": false,
+    "고가권 마감": true,
+    "당일+전일 수급": true,
+    "테마 동반": false
+   },
+   "scalp_score": 2,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 4,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 13,
+    "inst_buy_days": 12,
+    "both_buy_days": 18,
+    "foreign_cum": 3653871475.0,
+    "inst_cum": 4175904375.0,
+    "both_cum": 7829775850.0,
+    "foreign_today": 2711900525.0,
+    "inst_today": 255407525.0,
+    "both_today": 2967308050.0,
+    "both_prev": 352131450.0
+   },
+   "name": "티앤엘",
+   "news": [],
+   "scenario": {
+    "재료": "직접 재료 기사 없음",
+    "자금": "외국인 20일 중 13일 순매수, 누적 +36.5억, 당일 +27.1억 · 기관 당일 +2.6억, 누적 +41.8억",
+    "위치": "20일선 대비 +3.0%, 거래대금 평소 2.8배, 고가권 마감",
+    "up": 65,
+    "down": 35,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 30,200원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 28,245원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "280360",
+   "type": "스윙",
+   "sector": "음식료·담배",
+   "market": "KOSPI",
+   "close": 150900.0,
+   "chg": 4.210000038146973,
+   "value": 4917162950.0,
+   "turnover_x": 0.9686266593069961,
+   "disparity": 10.845851544422814,
+   "clv": 0.6238532110091743,
+   "ma20": 136135.0,
+   "high60": 155000.0,
+   "scalp_checks": {
+    "Turnover": false,
+    "등락률": false,
+    "고가권 마감": true,
+    "당일+전일 수급": true,
+    "테마 동반": false
+   },
+   "scalp_score": 2,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 4,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 11,
+    "inst_buy_days": 13,
+    "both_buy_days": 13,
+    "foreign_cum": 852067850.0,
+    "inst_cum": 7190363350.0,
+    "both_cum": 8042431200.0,
+    "foreign_today": -768613800.0,
+    "inst_today": 1728091100.0,
+    "both_today": 959477300.0,
+    "both_prev": -192188100.0
+   },
+   "name": "롯데웰푸드",
+   "news": [
+    {
+     "date": "12-12",
+     "title": "식품업계 인사 기준은 해외 실적…오리온·롯데웰푸드 승진",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14Zlh5eHl2RGF2NkdZYVFwb2NpMjB4MktqQ2JvR2RBQ1d2VVo4OFZhbjlHejNwcTJOa2dKRml1M0FnZnVmYjQ3OFdFQnBVdlkwZk5UYmJ3VHNRUG15a1E3SFpuUlp0UzQ?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "방어주 부각?...장중 롯데웰푸드 '껑충', 농심·오리온도 '선방'",
+     "source": "초이스경제",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kSXIwLXpKWDNHLXM0Y0dFN2p0U09hblFGamg4NTNSQk1JaTYyLVM4c2dqaG5XMlVvTGRRdmRvOXFueGs3X09INzVSV0tKamdxMjVkQXNmYnZXdk10elBremYtSEJrVnNkZjRKMG8wa9IBc0FVX3lxTE9NVFRHZk5vZTlLWVFuYUszdFR2M19tMnhEMURXRjlSVXlUVUR5Y01TZ2NBZXZXYnBtdWVvbzZ0ZkpuemJHRGxGeE1uSHllaXNfbmVrcGNKdUFvMHducXMzdy1TcVRPZ2dTeFR4SUgtZlNMNFU?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "[단독] 롯데웰푸드 '설향딸기' 빼빼로 출시 준비",
+     "source": "뉴스저널리즘",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QNkIyZzVERlp0VlprMDhSX1NYQ19sNy1GMFVaUF9telc5UTlCZlIwQ3dmNGNtVEczVF9QYzBDSVdiV2Q0amk2ZzN6M3d2TEJZVEtJQkU2QnhQVTlKLUJIcHREblE2TW43WURz?oc=5"
+    },
+    {
+     "date": "12-10",
+     "title": "세계 코코아 가격 하락에 수요 반등 중...롯데웰푸드·오리온 등 좋겠네",
+     "source": "CNews",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pU3JndHJfdHdwakp2T0FsSUpUREdEOG5GRWVCbVpFbFdDNXFPYnJCczNuQkZpNk1HMEkxUjUwN3Y3UUJOUzJxaUMtb1RJTWR1cTc0bTVsbkxWVlVpSTBLNEFHZmY4MHpZSXMwdVdmaXJqVGRKMTVv?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "롯데웰푸드, 칸쵸 초코호빵 주문 10배 폭증에 생산 확대",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xWXJoR2x3aGw4aW1PS2xqOUc4cFJZVHFtaXdJUDRqTW5Fc2F5Z3oyVTRUQndjeDNHN1IzSHhncEJKelladTdITmk4UQ?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-12 식품업계 인사 기준은 해외 실적…오리온·롯데웰푸드 승진 / 12-11 방어주 부각?...장중 롯데웰푸드 '껑충', 농심·오리온도 '선방' / 12-11 [단독] 롯데웰푸드 '설향딸기' 빼빼로 출시 준비",
+    "자금": "외국인 20일 중 11일 순매수, 누적 +8.5억, 당일 -7.7억 · 기관 당일 +17.3억, 누적 +71.9억",
+    "위치": "20일선 대비 +10.8%, 거래대금 평소 1.0배, 고가권 마감",
+    "up": 75,
+    "down": 25,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 155,000원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 136,135원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "145020",
+   "type": "스윙",
+   "sector": "제약",
+   "market": "KOSDAQ",
+   "close": 210500.0,
+   "chg": -1.409999966621399,
+   "value": 4864565000.0,
+   "turnover_x": 0.5023679442613396,
+   "disparity": 3.024667188723562,
+   "clv": 0.6,
+   "ma20": 204320.0,
+   "high60": 238500.0,
+   "scalp_checks": {
+    "Turnover": false,
+    "등락률": false,
+    "고가권 마감": true,
+    "당일+전일 수급": true,
+    "테마 동반": false
+   },
+   "scalp_score": 2,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 4,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 11,
+    "inst_buy_days": 12,
+    "both_buy_days": 15,
+    "foreign_cum": -3208023850.0,
+    "inst_cum": 16579904300.0,
+    "both_cum": 13371880450.0,
+    "foreign_today": 218337000.0,
+    "inst_today": 270061000.0,
+    "both_today": 488398000.0,
+    "both_prev": 643146500.0
+   },
+   "name": "휴젤",
+   "news": [
+    {
+     "date": "12-13",
+     "title": "[바이오 브리프] GC녹십자·휴젤·온코닉테라퓨틱스·파마리서치",
+     "source": "ER 이코노믹리뷰",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vRW5SSTFkTnRheDlFemNFcWlOSTJ0R3I0LXdHMUJ6ZkZuRkpRR3FGX0R1RWRKUE5uTzRxOGhUSE0xc1doVnluZDhSRUJzVmpuTTRUNEJWMjBWMkExdnpGb2xoLWpGNFdOZWxTQQ?oc=5"
+    },
+    {
+     "date": "12-12",
+     "title": "중동서 판 커지는 ‘K-보툴리눔 톡신’…대웅·휴젤·메디톡스 영토 확장",
+     "source": "세계일보",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IdWJiVGR4YkI1YnRBbVEwTmFkMUM0WHFFb19lenZGVk5qY29ERXMxVHlYaFd0TXgwUElyaFNnbXV0WldTU2lEdGZydjY1aGhn0gFUQVVfeXFMTXdQVl9yWUdkMGQ3M3Bta2VxYzZiU0pvQUpQbkFuNE1IS2FJdkp0enlYeTFaRE9JX2RQS1BCS2pfbnBhUC1KUTlWOWFwZEpWVkZlcUFM?oc=5"
+    },
+    {
+     "date": "12-10",
+     "title": "휴젤, 대만 톡신 시장 1위 정조준…2027년 점유율 35% 목표",
+     "source": "약업신문",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWnU0ZEFLTlZ0cjFpOXBaSGYyLXd4N2JNYzVoQjkxSnYxeHF6Z2FUVnhkSnpub1RfdGh3WGc3emdhRFJXc3hITVh6MWVVSVdtS3YzMHZVSjhia0ktVW0zZDRXSjh5VnBWb2lPVWw0d2ZSdmcxVS1aRWp4am5oM2RsNGE2TkpnYVlSX3h2WmNQbVBfMnJJckVzdC0zVXh6Zw?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-13 [바이오 브리프] GC녹십자·휴젤·온코닉테라퓨틱스·파마리서치 / 12-12 중동서 판 커지는 ‘K-보툴리눔 톡신’…대웅·휴젤·메디톡스 영토 확장 / 12-10 휴젤, 대만 톡신 시장 1위 정조준…2027년 점유율 35% 목표",
+    "자금": "외국인 20일 중 11일 순매수, 누적 -32.1억, 당일 +2.2억 · 기관 당일 +2.7억, 누적 +165.8억",
+    "위치": "20일선 대비 +3.0%, 거래대금 평소 0.5배, 고가권 마감",
+    "up": 75,
+    "down": 25,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 238,500원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 204,320원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "293490",
+   "type": "스윙",
+   "sector": "IT 서비스",
+   "market": "KOSDAQ",
+   "close": 12930.0,
+   "chg": 1.409999966621399,
+   "value": 4793367900.0,
+   "turnover_x": 0.7233107480037926,
+   "disparity": 3.324276809972826,
+   "clv": 0.7966101694915254,
+   "ma20": 12514.0,
+   "high60": 13820.0,
+   "scalp_checks": {
+    "Turnover": false,
+    "등락률": false,
+    "고가권 마감": true,
+    "당일+전일 수급": true,
+    "테마 동반": true
+   },
+   "scalp_score": 3,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 4,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 14,
+    "inst_buy_days": 13,
+    "both_buy_days": 16,
+    "foreign_cum": 13638600855.0,
+    "inst_cum": -375734065.0,
+    "both_cum": 13262866790.0,
+    "foreign_today": 269495890.0,
+    "inst_today": 1007937320.0,
+    "both_today": 1277433210.0,
+    "both_prev": 297016510.0
+   },
+   "name": "카카오게임즈",
+   "news": [
+    {
+     "date": "12-12",
+     "title": "8분기 적자 끊을까…카카오게임즈, 연말·연초 신작 승부수",
+     "source": "서울경제TV",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDNnk3T29obFBTbHhWNGdQbVV1RnBvOGcxUjUyN1VmRm56LWVoUWJpeG94Z1NkUndSbUxCcVVINVVGTUhRYlR6cG9uX19aSlhqcktQS2RFb0dYb0FIU3FVQ05XRTU?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "카카오게임즈, '패스 오브 엑자일 2' 12일 정식 출시",
+     "source": "비즈워치",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VczZtUGt4ek5fRDFIY3E5RDBScUMtNTU3M3RscTNiSGRyRk9uamV1M1h4NDlnTXM2MENqdVlGUlJNOWVIN0hWNkZWTzBEbzh6Zk1MUFZVLXVEQlpoRjBPQ0xKN28tZEVkSEE?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "카카오게임즈 '패스 오브 엑자일 2', 12일 정식 출시... 무료 플레이 전환",
+     "source": "전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwMmtTTkdvYjVQczhMNUdaMlVvcS1KcTJrUGFlNzYxYnhYTkVDSEEweFNGRW9JYWJNenB1M2ZXLUNBZ2tCeThjX0dPYk1YUQ?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "카카오게임즈, '패스 오브 엑자일 2' 12일 정식 출시…무료 플레이 전환",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ISU1EV0ZaRHJMMXp4UG10ZkE1WmpkNUZoU0lvMm5rYWNqWXR2YkN2T0t2Sm5xZWpXVUpkT2ktaVV4SW9seDJjMUVCUXFCd1ZCeVlyTFhvcXhQMkRB?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "카카오게임즈, '패스 오브 엑자일 2' 12일 정식 출시…무료로 즐긴다",
+     "source": "지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zZHJRRkYtcUZ6RGxTMl94LWJfbmt6U3RucERybmtfdWNJQzNta04xR0NVTVh0LUFISGxyYzYxOTgtTVNGUmk4eFBpNzFEdlJfa1pPdUNB?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-12 8분기 적자 끊을까…카카오게임즈, 연말·연초 신작 승부수 / 12-11 카카오게임즈, '패스 오브 엑자일 2' 12일 정식 출시 / 12-11 카카오게임즈 '패스 오브 엑자일 2', 12일 정식 출시... 무료 플레이 전환",
+    "자금": "외국인 20일 중 14일 순매수, 누적 +136.4억, 당일 +2.7억 · 기관 당일 +10.1억, 누적 -3.8억",
+    "위치": "20일선 대비 +3.3%, 거래대금 평소 0.7배, 고가권 마감",
+    "up": 75,
+    "down": 25,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 13,820원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 12,514원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "272450",
+   "type": "스윙",
+   "sector": "운송·창고",
+   "market": "KOSPI",
+   "close": 8670.0,
+   "chg": 4.840000152587891,
+   "value": 4088398490.0,
+   "turnover_x": 0.8560225495258508,
+   "disparity": 9.084046300956206,
+   "clv": 0.9516129032258065,
+   "ma20": 7948.0,
+   "high60": 8770.0,
+   "scalp_checks": {
+    "Turnover": false,
+    "등락률": false,
+    "고가권 마감": true,
+    "당일+전일 수급": true,
+    "테마 동반": false
+   },
+   "scalp_score": 2,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 4,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 15,
+    "inst_buy_days": 10,
+    "both_buy_days": 13,
+    "foreign_cum": 6407715610.0,
+    "inst_cum": 3088064825.0,
+    "both_cum": 9495780435.0,
+    "foreign_today": 696169920.0,
+    "inst_today": 878983375.0,
+    "both_today": 1575153295.0,
+    "both_prev": 477747450.0
+   },
+   "name": "진에어",
+   "news": [
+    {
+     "date": "12-12",
+     "title": "[롤챔스] 한상용 감독, \"진에어, 스프링 때와는 다르다\"",
+     "source": "OSEN",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nREM4UnVRdkFjcFFvSzMtU0pHWDdrX3BVXzZoaXpoa2R0eXhrdE1TekJrRDBVVUZBSXFPb09hMUVHNlhKY182eTZsc0M2WS0tSDZVLQ?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "착륙 앞두고 하늘에서 '몸싸움'…진에어 조종실에서 위험천만 [지금이뉴스]",
+     "source": "YTN",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uY1hUQ2NBc0gyblNJZG4xalAwYWdCOXJSSjQ5cEEyTXA1UVpxX2tWZ2tmYmMtZ2xJak9YM01LWVp2ck1LMnVQczRJY0VCczdrY2dKQWd2b2JNYkpvbmc?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "[흑과백⑬-흑] 진에어, 3사 통합 '규모의 경제'…인천·부산 듀얼 허브 구축",
+     "source": "신아일보",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05ajNxTzByQk12ekhtM3dTYnlwVjNCRXl3QXIxQUMtM0dHeUd1TGRwTnVtNzNsY1Z1RUp0WHdUbHNjMldxLWlBOXpQTEJjWTdJLS14RkplRnNEdlZ6Zi1MTWZ5bWhxTnFldTBzSDc2cnE?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "조원태, 진에어 '장거리'에 셀프 비판…소형기 중심 재편 불가피",
+     "source": "Daum",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1qZDlpZ0ljdWdZcUMwOVFpZ2hZV1l6bld3LVZHOWFNOTlzckJBeE9kX2NwQlFIMnhzQ0ZZQTNIeHFNS3ktaWc?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "통합앞둔 에어부산·진에어, 김해공항 합산 점유율 42%",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tcDdJMFRfLXNYWUFiRV85Z1daTmJMMVZQM2hhenk2VGZyamJQeExXLWM4WU1FN1ptRGlObENTeDgtSFhnVjZCMGVmRXJ4Z2VtS1FmSlh4bWhPVkVTVzdDdEZOV3lMdU1CWmx2cjN5WUhJaEp2NmY4ZdIBeEFVX3lxTE1tcDdJMFRfLXNYWUFiRV85Z1daTmJMMVZQM2hhenk2VGZyamJQeExXLWM4WU1FN1ptRGlObENTeDgtSFhnVjZCMGVmRXJ4Z2VtS1FmSlh4bWhPVkVTVzdDdEZOV3lMdU1CWmx2cjN5WUhJaEp2NmY4ZQ?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-12 [롤챔스] 한상용 감독, \"진에어, 스프링 때와는 다르다\" / 12-11 착륙 앞두고 하늘에서 '몸싸움'…진에어 조종실에서 위험천만 [지금이뉴스] / 12-11 [흑과백⑬-흑] 진에어, 3사 통합 '규모의 경제'…인천·부산 듀얼 허브 구축",
+    "자금": "외국인 20일 중 15일 순매수, 누적 +64.1억, 당일 +7.0억 · 기관 당일 +8.8억, 누적 +30.9억",
+    "위치": "20일선 대비 +9.1%, 거래대금 평소 0.9배, 고가권 마감",
+    "up": 75,
+    "down": 25,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 8,770원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 7,948원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "323350",
+   "type": "스윙",
+   "sector": "기계·장비",
+   "market": "KOSDAQ",
+   "close": 15040.0,
+   "chg": -5.590000152587891,
+   "value": 3543209880.0,
+   "turnover_x": 1.525779165867111,
+   "disparity": 2.827060472430176,
+   "clv": 0.7295081967213115,
+   "ma20": 14626.5,
+   "high60": 16600.0,
+   "scalp_checks": {
+    "Turnover": false,
+    "등락률": false,
+    "고가권 마감": true,
+    "당일+전일 수급": false,
+    "테마 동반": true
+   },
+   "scalp_score": 2,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 4,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 7,
+    "inst_buy_days": 15,
+    "both_buy_days": 14,
+    "foreign_cum": -828404000.0,
+    "inst_cum": 3951260920.0,
+    "both_cum": 3122856920.0,
+    "foreign_today": -155160715.0,
+    "inst_today": -339290135.0,
+    "both_today": -494450850.0,
+    "both_prev": 397334575.0
+   },
+   "name": "다원넥스뷰",
+   "news": [
+    {
+     "date": "12-11",
+     "title": "[특징주] 'AI 투자 불안' 반도체 기판·장비株 줄하락…다원넥스뷰 10%↓",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BdDNyREFSZVpWOGs3LW9vR3hCZjhUV1c3aVlvTjJKZHVfMTRnNXhKRjlmZW9IRllfQmdGV0J6VzNKckVpMENFeXAtUlZwS1UzVmJwRVNQb0kwR0NR?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-11 [특징주] 'AI 투자 불안' 반도체 기판·장비株 줄하락…다원넥스뷰 10%↓",
+    "자금": "외국인 20일 중 7일 순매수, 누적 -8.3억, 당일 -1.6억 · 기관 당일 -3.4억, 누적 +39.5억",
+    "위치": "20일선 대비 +2.8%, 거래대금 평소 1.5배, 고가권 마감",
+    "up": 55,
+    "down": 45,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 16,600원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 14,626원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "024850",
+   "type": "스윙",
+   "sector": "전기·전자",
+   "market": "KOSDAQ",
+   "close": 19900.0,
+   "chg": -2.930000066757202,
+   "value": 3477659690.0,
+   "turnover_x": 1.0739020057450794,
+   "disparity": 17.08637326429747,
+   "clv": 0.09090909090909091,
+   "ma20": 16996.0,
+   "high60": 21000.0,
+   "scalp_checks": {
+    "Turnover": false,
+    "등락률": false,
+    "고가권 마감": false,
+    "당일+전일 수급": false,
+    "테마 동반": true
+   },
+   "scalp_score": 1,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 4,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 12,
+    "inst_buy_days": 12,
+    "both_buy_days": 13,
+    "foreign_cum": 3969394040.0,
+    "inst_cum": 4485791500.0,
+    "both_cum": 8455185540.0,
+    "foreign_today": -444051370.0,
+    "inst_today": -88033350.0,
+    "both_today": -532084720.0,
+    "both_prev": 1092240065.0
+   },
+   "name": "HLB이노베이션",
+   "news": [
+    {
+     "date": "12-11",
+     "title": "HLB이노베이션 CAR-T, ASH 주목 연구 6위 선정",
+     "source": "데일리팜",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80WTVXaFVkeHNDamE3WEdoRzlSdTdGZ3BtblV3R01DaVhhUmtRTnlXV3BfNzJzQU5sZElXMmFHamEzMlRRTHFuQkhCa09fS3piZmZzRjJ3?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "HLB이노베이션, 차세대 CAR-T 치료제 美 ASH 주목 연구 톱10 선정",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xSEFuVVN1V0o4SjlPdGp4Tm50UzZ1WjVtVWotV3AzS3lSVTAzaFN3SG1jR084RGYzdGQxQlRGZjNTWExWczFmaWNtOHM0MTJZTFlKTktpZDZpRW40?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "HLB이노베이션, 美 림프종 권위자 선정 ‘ASH 주목 연구 톱10’",
+     "source": "메드월드뉴스",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PSjgyYTh1VXo0d0hHTHNpdmZoTGdfMGtKUm1jNlRlNDZKc2JKUXRpOXRHSk9hTmJWM2xvNnJ3VHlndk9mZ2hlX0QyQ2M1VjRFNkpfc1VCMXJUYWRPNVdVTzhGWThHd3BFb3BwTVp3?oc=5"
+    },
+    {
+     "date": "12-11",
+     "title": "HLB이노베이션, 'SynKIR-310' 임상 초록 美 ASH 주목 연구 6위 선정",
+     "source": "팜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tYm81NTV1TWR0NGVwMW5oODl5d0E2R2paTGlGa0JEcGFvbDNLRGJQTHlUVjdYWk5qVUhwNGx2QTlCc3hjVFBITmJOcko3RHdQekFZQzllaHdfTGpoM1JaemdQV1p6WXNoNjVDUg?oc=5"
+    },
+    {
+     "date": "12-10",
+     "title": "HLB이노베이션, CAR-T 치료제 미국혈액암학회 10대 연구 선정",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12WVl5bEV4M3BqNzl6T1BIZWtoWTUzRFlnaHY1cUNIUnlNTVltWU5iUGctd0xxQVVpSUpkaDJjMlNScEhuMUdheUlVcDUyWWx4RXlISmRqdEM1Zw?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-11 HLB이노베이션 CAR-T, ASH 주목 연구 6위 선정 / 12-11 HLB이노베이션, 차세대 CAR-T 치료제 美 ASH 주목 연구 톱10 선정 / 12-11 HLB이노베이션, 美 림프종 권위자 선정 ‘ASH 주목 연구 톱10’",
+    "자금": "외국인 20일 중 12일 순매수, 누적 +39.7억, 당일 -4.4억 · 기관 당일 -0.9억, 누적 +44.9억",
+    "위치": "20일선 대비 +17.1%, 거래대금 평소 1.1배, 고가 대비 밀린 마감",
+    "up": 35,
+    "down": 65,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 21,000원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 16,996원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "393890",
+   "type": "단타",
+   "sector": "전기·전자",
+   "market": "KOSDAQ",
+   "close": 6660.0,
+   "chg": 5.710000038146973,
+   "value": 3416844260.0,
+   "turnover_x": 3.0118849562592866,
+   "disparity": 5.789849892780552,
+   "clv": 0.696078431372549,
+   "ma20": 6295.5,
+   "high60": 12250.0,
+   "scalp_checks": {
+    "Turnover": true,
+    "등락률": true,
+    "고가권 마감": true,
+    "당일+전일 수급": true,
+    "테마 동반": true
+   },
+   "scalp_score": 5,
+   "swing_checks": {
+    "순매수일": false,
+    "누적 양수": false,
+    "정배열": false,
+    "이격": true
+   },
+   "swing_score": 1,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 7,
+    "inst_buy_days": 9,
+    "both_buy_days": 8,
+    "foreign_cum": -473284940.0,
+    "inst_cum": 159216240.0,
+    "both_cum": -314068700.0,
+    "foreign_today": -280743105.0,
+    "inst_today": 1262108180.0,
+    "both_today": 981365075.0,
+    "both_prev": -401882300.0
+   },
+   "name": "더블유씨피",
+   "news": [],
+   "scenario": {
+    "재료": "직접 재료 기사 없음",
+    "자금": "외국인 20일 중 7일 순매수, 누적 -4.7억, 당일 -2.8억 · 기관 당일 +12.6억, 누적 +1.6억",
+    "위치": "20일선 대비 +5.8%, 거래대금 평소 3.0배, 고가권 마감",
+    "up": 45,
+    "down": 55,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 12,250원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 6,296원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  },
+  {
+   "ticker": "145720",
+   "type": "스윙",
+   "sector": "의료·정밀기기",
+   "market": "KOSPI",
+   "close": 43950.0,
+   "chg": -1.6799999475479126,
+   "value": 3111331500.0,
+   "turnover_x": 2.5468175452174457,
+   "disparity": 5.168700646087587,
+   "clv": 0.25,
+   "ma20": 41790.0,
+   "high60": 45950.0,
+   "scalp_checks": {
+    "Turnover": false,
+    "등락률": false,
+    "고가권 마감": false,
+    "당일+전일 수급": true,
+    "테마 동반": true
+   },
+   "scalp_score": 2,
+   "swing_checks": {
+    "순매수일": true,
+    "누적 양수": true,
+    "정배열": true,
+    "이격": true
+   },
+   "swing_score": 4,
+   "flow": {
+    "days": 20,
+    "foreign_buy_days": 7,
+    "inst_buy_days": 18,
+    "both_buy_days": 19,
+    "foreign_cum": 61701325.0,
+    "inst_cum": 8934849075.0,
+    "both_cum": 8996550400.0,
+    "foreign_today": 530418350.0,
+    "inst_today": -116761300.0,
+    "both_today": 413657050.0,
+    "both_prev": 476172800.0
+   },
+   "name": "덴티움",
+   "news": [
+    {
+     "date": "12-12",
+     "title": "덴티움, 예측 가능한 골이식 임상 해법 제시",
+     "source": "치과신문",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rcDdGNElqYko0RWVDaUNiTlRnTDlNTDNRc3d4YnN1amVLVmZVdmR4WHpWT0d3dmtuZmNQZXJpZ1pzSkd5Y2RNWkRUVDdnOExYbHRkSTFGdlZJLTRqSWNsdw?oc=5"
+    },
+    {
+     "date": "12-10",
+     "title": "덴티움, 다낭 심포지엄에 1500명 집결…AI 임플란트 공유",
+     "source": "글로벌이코노믹",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN3JxT1VTbk1VUW01MkJwTEptSVYyUUVsWmEySWpJeEVmNXM5VldDUExtcy05YnJpWFVYOWlTMWtLRU1fem41ckxDX1U1dmk4dkR5eVV3dTgwcHAyT1hkbVE1dW9kc21EYTB4OUQzMmQ1TkhPUlE2dTgwRVozN2JwOQ?oc=5"
+    }
+   ],
+   "scenario": {
+    "재료": "12-12 덴티움, 예측 가능한 골이식 임상 해법 제시 / 12-10 덴티움, 다낭 심포지엄에 1500명 집결…AI 임플란트 공유",
+    "자금": "외국인 20일 중 7일 순매수, 누적 +0.6억, 당일 +5.3억 · 기관 당일 -1.2억, 누적 +89.3억",
+    "위치": "20일선 대비 +5.2%, 거래대금 평소 2.5배, 고가 대비 밀린 마감",
+    "up": 65,
+    "down": 35,
+    "up_scenario": [
+     "거래대금 증가와 함께 상승 흐름 유지",
+     "60일 고가 45,950원 재도전 가능성"
+    ],
+    "up_invalid": "외국인·기관 매도 전환 시 무효",
+    "down_scenario": [
+     "재료 효과 소멸 시 차익 매물",
+     "20일선 41,790원까지 되돌림 가능성"
+    ],
+    "down_confirm": "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    "summary": "AI 키가 없어 규칙 기반으로 만든 요약입니다.",
+    "ai": false
+   }
+  }
+ ]
+}
