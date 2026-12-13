@@ -21,16 +21,22 @@ def facts(s):
     }
 
 
-def rule_based(s):
-    fx = facts(s)
+def rule_score(s, use_news=True):
+    """상승 점수 (규칙 기반). 백테스트에서는 과거 뉴스를 알 수 없어 use_news=False."""
     f = s["flow"]
     up = 50
     up += 10 if f["both_today"] > 0 else -10
     up += 10 if f["both_cum"] > 0 else -10
     up += 5 if s["clv"] >= C.SCALP_CLV_MIN else -5
     up -= 10 if (s["disparity"] or 0) > 15 else 0
-    up -= 10 if not s.get("news") else 0
-    up = max(10, min(90, up))
+    if use_news:
+        up -= 10 if not s.get("news") else 0
+    return max(10, min(90, up))
+
+
+def rule_based(s):
+    fx = facts(s)
+    up = rule_score(s)
     return {
         **fx,
         "up": up, "down": 100 - up,

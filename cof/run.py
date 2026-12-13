@@ -5,7 +5,7 @@ import time
 from datetime import datetime
 
 from . import config as C
-from . import data, engine, news, scenario
+from . import backtest, data, engine, news, scenario
 from .data import KST, log
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "docs", "data")
@@ -97,6 +97,9 @@ def main():
     log("judge", f"단타 {result['counts']['단타']} · 스윙 {result['counts']['스윙']}")
     log("run", f"done in {time.time() - t0:.1f}s")
 
-
-if __name__ == "__main__":
-    main()
+    # 과거 검증은 일주일에 한 번만 다시 계산 (실패해도 오늘 결과에는 영향 없음)
+    if backtest.needs_update():
+        try:
+            backtest.main()
+        except Exception as e:
+            log("bt", f"과거 검증 실패: {e}")
