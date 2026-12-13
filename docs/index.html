@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>COF 종목필터</title>
+<meta name="theme-color" content="#f4f6f8">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--bg:#f4f6f8;--card:#fff;--ink:#14171a;--sub:#6b7280;--line:#e5e7eb;--red:#e5484d;--blue:#3b6fe0;--green:#1f9d6b;--chip:#eef7f2;--chipline:#bfe3cf;--muted:#f1f3f5}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1013;--card:#171a1f;--ink:#eceef1;--sub:#9aa1ab;--line:#262a31;--chip:#13261e;--chipline:#24523d;--muted:#1d2127}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom)}
+header{padding:28px 20px 12px;text-align:center}
+h1{margin:0;font-size:28px;letter-spacing:-.5px;font-weight:800}
+.tag{font-size:11px;letter-spacing:4px;color:var(--sub);margin-top:6px}
+.meta{font-size:13px;color:var(--sub);margin-top:10px}
+.tabs{position:sticky;top:0;z-index:5;display:flex;gap:8px;padding:10px 16px;background:var(--bg)}
+.tabs button{flex:1;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:11px 0;border-radius:12px;font:inherit;font-weight:700;font-size:15px}
+.tabs button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.crit{margin:0 16px 10px;font-size:12px;color:var(--sub);line-height:1.5}
+main{padding:0 12px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
+.top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.name{font-size:20px;font-weight:800;letter-spacing:-.3px}
+.code{font-size:12px;color:var(--sub);margin-top:2px}
+.chg{font-size:20px;font-weight:800;color:var(--red);white-space:nowrap}
+.chg.dn{color:var(--blue)}
+.badge{display:inline-block;font-size:11px;font-weight:700;border:1px solid #e0a43a;color:#c27c0e;border-radius:6px;padding:2px 6px;margin-top:6px}
+.nums{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;color:var(--sub);margin:10px 0 8px}
+.nums b{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chips span{font-size:12px;padding:4px 8px;border-radius:6px;border:1px solid var(--line);color:var(--sub);text-decoration:line-through;opacity:.7}
+.chips span.ok{background:var(--chip);border-color:var(--chipline);color:var(--green);text-decoration:none;opacity:1}
+.lbl{font-size:12px;color:var(--sub);margin-right:2px;align-self:center}
+.news{margin:10px 0 0;padding:0;list-style:none;font-size:13px;line-height:1.5}
+.news li{padding:3px 0;color:var(--ink)}
+.news a{color:inherit;text-decoration:none}
+.news .d{color:var(--sub);margin-right:6px}
+.btn{width:100%;margin-top:12px;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--muted);color:var(--ink);font:inherit;font-weight:700}
+.scn{margin-top:12px;display:none}
+.scn.open{display:block}
+.bar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:8px 0 4px}
+.bar i{display:block;background:var(--green)}.bar s{display:block;background:var(--red);flex:1}
+.barl{display:flex;justify-content:space-between;font-size:13px;font-weight:700}
+.barl .u{color:var(--green)}.barl .d{color:var(--red)}
+.facts{background:var(--muted);border-radius:10px;padding:10px 12px;margin:10px 0;font-size:13px;line-height:1.55}
+.facts div{display:flex;gap:10px}.facts dt{color:var(--sub);min-width:28px;font-weight:700}
+.facts dd{margin:0}
+h4{margin:14px 0 6px;font-size:14px;padding-left:8px;border-left:3px solid var(--green);color:var(--green)}
+h4.dn{border-color:var(--red);color:var(--red)}
+ol{margin:0;padding-left:20px;font-size:13px;line-height:1.6}
+.cond{font-size:12px;color:var(--sub);margin-top:4px}
+.sum{font-size:12px;color:var(--sub);border-top:1px dashed var(--line);margin-top:12px;padding-top:8px;line-height:1.5}
+.empty{text-align:center;color:var(--sub);padding:50px 20px;font-size:14px;line-height:1.7}
+footer{font-size:11px;color:var(--sub);text-align:center;padding:0 24px 30px;line-height:1.6}
+</style>
+</head>
+<body>
+<header>
+  <h1>COF 종목필터</h1>
+  <div class="tag">CHART + ORDER FLOW</div>
+  <div class="meta" id="meta">불러오는 중…</div>
+</header>
+<div class="tabs" id="tabs">
+  <button data-t="단타" class="on">단타</button>
+  <button data-t="스윙">스윙</button>
+</div>
+<div class="crit" id="crit"></div>
+<main id="list"></main>
+<footer>장 마감 후 매일 자동으로 갱신됩니다. 상승·하락 점수는 근거의 강약을 나타낸 점수일 뿐 확률이 아니며, 이 페이지는 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.</footer>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const eok = v => (v/1e8).toLocaleString("ko-KR",{maximumFractionDigits:0}) + "억";
+let DATA = null, TAB = "단타";
+
+function chips(label, checks){
+  return `<div class="chips"><span class="lbl" style="border:0;text-decoration:none;opacity:1">${label}</span>` +
+    Object.entries(checks).map(([k,v]) => `<span class="${v?'ok':''}">${esc(k)}</span>`).join("") + `</div>`;
+}
+function scenario(s){
+  const c = s.scenario; if(!c) return "";
+  const li = a => (a||[]).map(x=>`<li>${esc(x)}</li>`).join("");
+  return `<div class="barl"><span class="u">상승 ${c.up}</span><span class="d">하락 ${c.down}</span></div>
+  <div class="bar"><i style="width:${c.up}%"></i><s></s></div>
+  <dl class="facts">
+    <div><dt>재료</dt><dd>${esc(c["재료"])}</dd></div>
+    <div><dt>자금</dt><dd>${esc(c["자금"])}</dd></div>
+    <div><dt>위치</dt><dd>${esc(c["위치"])}</dd></div>
+  </dl>
+  <h4>상승 시나리오</h4><ol>${li(c.up_scenario)}</ol><div class="cond">무효: ${esc(c.up_invalid)}</div>
+  <h4 class="dn">하락 시나리오</h4><ol>${li(c.down_scenario)}</ol><div class="cond">확정: ${esc(c.down_confirm)}</div>
+  <div class="sum">${esc(c.summary)}${c.ai?"":" (규칙 기반)"}</div>`;
+}
+function card(s, i){
+  const dn = (s.chg||0) < 0;
+  const news = (s.news||[]).map(n => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener"><span class="d">${esc(n.date)}</span>${esc(n.title)}</a></li>`).join("");
+  return `<div class="card">
+    <div class="top"><div>
+      <div class="name">${esc(s.name)}</div>
+      <div class="code">${esc(s.ticker)} ${esc(s.market)} · ${esc(s.sector||"업종 미분류")}</div>
+      ${s.type==="단타+스윙"?'<span class="badge">단타+스윙</span>':""}
+    </div><div class="chg ${dn?'dn':''}">${dn?"":"+"}${(s.chg||0).toFixed(1)}%</div></div>
+    <div class="nums"><span>거래대금 <b>${eok(s.value)}</b> x${(s.turnover_x||0).toFixed(1)}</span><span>20일선 <b>${(s.disparity>=0?"+":"")+(s.disparity||0).toFixed(1)}%</b></span></div>
+    ${chips("단타 "+s.scalp_score+"/5", s.scalp_checks)}
+    ${chips("스윙 "+s.swing_score+"/4", s.swing_checks)}
+    ${news?`<ul class="news">${news}</ul>`:'<div class="cond">최근 3일 관련 뉴스 없음</div>'}
+    <button class="btn" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'시나리오 닫기':'예상 시나리오 분석'">예상 시나리오 분석</button>
+    <div class="scn">${scenario(s)}</div>
+  </div>`;
+}
+function render(){
+  document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("on", b.dataset.t===TAB));
+  if(!DATA) return;
+  $("#crit").textContent = DATA.criteria?.[TAB] || "";
+  const list = DATA.stocks.filter(s => s.type.includes(TAB));
+  $("#list").innerHTML = list.length ? list.map(card).join("") : `<div class="empty">오늘은 ${TAB} 조건을 통과한 종목이 없어요.</div>`;
+}
+document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => { TAB = b.dataset.t; render(); });
+fetch("data/latest.json?t=" + Date.now()).then(r => { if(!r.ok) throw 0; return r.json(); }).then(d => {
+  DATA = d;
+  const dt = d.date.replace(/(\d{4})(\d{2})(\d{2})/, "$1.$2.$3");
+  $("#meta").textContent = `${dt} 기준 · ${d.counts.scanned.toLocaleString()}종목 스캔 · 단타 ${d.counts["단타"]} · 스윙 ${d.counts["스윙"]}`;
+  render();
+}).catch(() => {
+  $("#meta").textContent = "";
+  $("#list").innerHTML = '<div class="empty">아직 분석 데이터가 없어요.<br>첫 자동 실행이 끝나면 여기에 종목이 표시됩니다.</div>';
+});
+</script>
+</body>
+</html>
