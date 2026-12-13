@@ -1,0 +1,38 @@
+name: intraday-filter
+
+on:
+  schedule:
+    - cron: "*/15 0-6 * * 1-5"   # 평일 9:00~15:45 (한국시간), 15분마다
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-filter          # 하루 분석과 겹치지 않게 같은 줄에 세움
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: 장중 종목필터 실행
+        env:
+          KRX_ID: ${{ secrets.KRX_ID }}
+          KRX_PW: ${{ secrets.KRX_PW }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -m cof.run
+      - name: 결과 저장
+        run: |
+          git config user.name "stock-filter-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs/data
+          git diff --cached --quiet || git commit -m "data: 장중 $(TZ=Asia/Seoul date +%H:%M) 분석 결과"
+          git push

@@ -45,10 +45,17 @@ def flow_series(flow):
     return out
 
 
+def market_open_now(day):
+    """오늘이 거래일이고 지금이 장중(9:00~15:40)이면 True → 결과를 '장중 잠정'으로 표시"""
+    now = datetime.now(KST)
+    return day == now.strftime("%Y%m%d") and (9, 0) <= (now.hour, now.minute) < (15, 40)
+
+
 def main():
     t0 = time.time()
     day = os.environ.get("COF_DATE") or data.latest_business_day()
-    log("run", f"기준일 {day}")
+    live = market_open_now(day)
+    log("run", f"기준일 {day}" + (" (장중 잠정)" if live else ""))
     days = data.business_days(day, C.LOOKBACK_DAYS)
     panel = data.market_panel(days)
     ind = engine.indicators(panel)
@@ -99,6 +106,7 @@ def main():
     result = {
         "date": day,
         "generated_at": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
+        "live": live,  # 장중 잠정 결과 여부 (수급은 전일까지 반영)
         "criteria": {
             "단타": f"거래대금 x{C.SCALP_TURNOVER_X:g} · +{C.SCALP_CHG_MIN:g}~{C.SCALP_CHG_MAX:g}% · "
                    f"CLV {C.SCALP_CLV_MIN} · 당일+전일 수급 · 테마 동반 ({C.SCALP_MIN_SCORE}/5 이상)",
@@ -122,7 +130,7 @@ def main():
     log("run", f"done in {time.time() - t0:.1f}s")
 
     # 과거 검증은 일주일에 한 번만 다시 계산 (실패해도 오늘 결과에는 영향 없음)
-    if backtest.needs_update():
+    if not live and backtest.needs_update():
         try:
             backtest.main()
         except Exception as e:
