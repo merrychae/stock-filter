@@ -71,6 +71,21 @@ ol{margin:0;padding-left:20px;font-size:13px;line-height:1.6}
 .cond{font-size:12px;color:var(--sub);margin-top:4px}
 .sum{font-size:12px;color:var(--sub);border-top:1px dashed var(--line);margin-top:12px;padding-top:8px;line-height:1.5}
 .empty{text-align:center;color:var(--sub);padding:50px 20px;font-size:14px;line-height:1.7}
+.bt h3{margin:4px 0 6px;font-size:16px}
+.bt .note{font-size:12px;color:var(--sub);line-height:1.55;margin-bottom:10px}
+.hz{display:flex;gap:6px;margin:0 0 12px}
+.hz button{flex:1;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:8px 0;font:inherit;font-size:13px;font-weight:700}
+.hz button.on{background:var(--ink);color:var(--bg)}
+table.bt{width:100%;border-collapse:collapse;font-size:13px}
+table.bt th{font-size:11px;color:var(--sub);font-weight:600;text-align:right;padding:6px 4px;border-bottom:1px solid var(--line)}
+table.bt th:first-child,table.bt td:first-child{text-align:left}
+table.bt td{text-align:right;padding:8px 4px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+table.bt tr.tot td{font-weight:700}
+.pos{color:var(--red)}.neg{color:var(--blue)}
+.verdict{background:var(--muted);border-radius:10px;padding:10px 12px;font-size:13px;line-height:1.55;margin-top:10px}
+.sig{display:flex;justify-content:space-between;gap:8px;font-size:13px;padding:7px 0;border-bottom:1px solid var(--line)}
+.sig .l{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sig .r{white-space:nowrap;font-variant-numeric:tabular-nums}
 footer{font-size:11px;color:var(--sub);text-align:center;padding:0 24px 30px;line-height:1.6}
 </style>
 </head>
@@ -83,6 +98,7 @@ footer{font-size:11px;color:var(--sub);text-align:center;padding:0 24px 30px;lin
 <div class="tabs" id="tabs">
   <button data-t="단타" class="on">단타</button>
   <button data-t="스윙">스윙</button>
+  <button data-t="검증">검증</button>
 </div>
 <div class="bar0"><div class="crit" id="crit"></div><button class="rall" id="rall">↻ 전체 뉴스</button></div>
 <main id="list"></main>
@@ -218,7 +234,7 @@ function card(s, rank){
   return `<div class="card" id="c${i}">
     <div class="top"><div>
       <div class="name"><span class="rk">${rank}</span>${esc(s.name)}</div>
-      ${up != null ? `<div class="ups">상승 점수 <b>${up}</b></div>` : ""}
+      ${up != null ? `<div class="ups">상승 점수 <b>${up}</b> / 70</div>` : ""}
       <div class="code">${esc(s.ticker)} ${esc(s.market)} · ${esc(s.sector||"업종 미분류")}</div>
       ${s.type==="단타+스윙"?'<span class="badge">단타+스윙</span>':""}
     </div><div class="px"><div class="chg ${dn?'dn':''}">${dn?"":"+"}${(s.chg||0).toFixed(1)}%</div>
@@ -237,12 +253,62 @@ function card(s, rank){
 }
 function render(){
   document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("on", b.dataset.t===TAB));
+  $(".bar0").style.display = TAB === "검증" ? "none" : "";
+  if (TAB === "검증") return renderBT();
   if(!DATA) return;
   $("#crit").textContent = DATA.criteria?.[TAB] || "";
   const up = s => s.scenario?.up ?? 0;
   const list = DATA.stocks.filter(s => s.type.includes(TAB)).sort((a,b) => up(b) - up(a) || (b.value||0) - (a.value||0));
   $("#list").innerHTML = list.length ? list.map((s,k) => card(s, k+1)).join("") : `<div class="empty">오늘은 ${TAB} 조건을 통과한 종목이 없어요.</div>`;
   document.querySelectorAll(".chart").forEach(el => io.observe(el));
+}
+/* ── 과거 검증 탭 ─────────────────────────── */
+let BT = null, HZ = 3;
+const pct = (v, sign=true) => v == null ? "-" : `<span class="${v>0?"pos":v<0?"neg":""}">${sign && v>0?"+":""}${v.toFixed(2)}%</span>`;
+const fmtD = d => d.replace(/(\d{4})(\d{2})(\d{2})/, "$1.$2.$3");
+function btTable(g){
+  const keys = Object.keys(g || {}).filter(k => k !== "전체").concat("전체");
+  const rows = keys.map(b => {
+    const v = g?.[b]?.["d"+HZ]; if (!v) return `<tr><td>${b}</td><td colspan="4" style="color:var(--sub)">신호 없음</td></tr>`;
+    return `<tr class="${b==="전체"?"tot":""}"><td>${b}</td><td>${v.n}</td><td>${pct(v.avg)}</td><td>${v.win.toFixed(0)}%</td><td>${pct(v.excess)}</td></tr>`;
+  }).join("");
+  return `<table class="bt"><tr><th>상승 점수</th><th>건수</th><th>평균</th><th>오른 비율</th><th>시장 대비</th></tr>${rows}</table>`;
+}
+function verdict(g){
+  const ks = Object.keys(g || {}).filter(k => k !== "전체");
+  const hk = ks[0], lk = ks[ks.length - 1];
+  const hi = g?.[hk]?.["d"+HZ], lo = g?.[lk]?.["d"+HZ];
+  if (!hi || !lo) return "";
+  const d = hi.excess - lo.excess;
+  const msg = d > 0.5 ? "고득점 종목이 저득점보다 확실히 나았어요." : d > 0 ? "고득점이 조금 나았지만 차이가 작아요." : "고득점이 오히려 나빴어요. 이 점수는 믿지 마세요.";
+  return `<div class="verdict">${HZ}일 기준 ${hk} vs ${lk}: 시장 대비 ${pct(hi.excess)} vs ${pct(lo.excess)} → <b>${msg}</b></div>`;
+}
+function renderBT(){
+  if (!BT){
+    $("#list").innerHTML = '<div class="empty">검증 결과를 불러오는 중…</div>';
+    fetch("data/backtest.json?t=" + Date.now()).then(r => { if(!r.ok) throw 0; return r.json(); })
+      .then(d => { BT = d; if (TAB === "검증") renderBT(); })
+      .catch(() => { $("#list").innerHTML = '<div class="empty">아직 검증 결과가 없어요.<br>일주일에 한 번 자동으로 계산됩니다.</div>'; });
+    return;
+  }
+  const t3 = BT.top3_daily?.["d"+HZ];
+  const recent = (BT.recent || []).slice().sort((a,b) => b.date.localeCompare(a.date) || b.up - a.up).slice(0, 30);
+  $("#list").innerHTML = `<div class="card bt">
+      <h3>과거 검증</h3>
+      <div class="note">${fmtD(BT.period[0])} ~ ${fmtD(BT.period[1])} · ${BT.test_days}거래일 동안 매일 필터를 다시 돌려, 신호가 나온 날 종가에 샀다면 며칠 뒤 어땠는지 계산했어요. ${esc(BT.note)}<br>계산 시각 ${esc(BT.generated_at)}</div>
+      <div class="hz">${[1,3,5].map(h => `<button data-h="${h}" class="${h===HZ?"on":""}">${h}일 뒤</button>`).join("")}</div>
+    </div>
+    <div class="card bt"><h3>상승 점수 계산법</h3><div class="note">기본 30점에서 조건 하나당 +10점 (최고 70점). 과거 120거래일 데이터로 정한 규칙이에요.</div>
+      <div class="note"><b>단타</b> · 당일 +12% 이하 · 20일선 대비 +12% 이하 · 기관 20일 중 10일 이상 순매수 · 60일 고점보다 20% 이상 아래</div>
+      <div class="note" style="margin-bottom:0"><b>스윙</b> · 당일 보합·하락(눌림) · 고가권 마감 아님 · 당일 외국인+기관 추격 매수 적음 · 누적 순매수가 과하지 않음</div></div>
+    ${["단타","스윙"].map(t => `<div class="card bt"><h3>${t}</h3>${btTable(BT.groups?.[t])}${verdict(BT.groups?.[t])}</div>`).join("")}
+    ${t3 ? `<div class="card bt"><h3>매일 상위 3종목만 샀다면</h3>
+      <table class="bt"><tr><th></th><th>건수</th><th>평균</th><th>오른 비율</th><th>시장 대비</th></tr>
+      <tr class="tot"><td>${HZ}일 뒤</td><td>${t3.n}</td><td>${pct(t3.avg)}</td><td>${t3.win.toFixed(0)}%</td><td>${pct(t3.excess)}</td></tr></table></div>` : ""}
+    <div class="card bt"><h3>최근 신호와 실제 결과</h3>
+      ${recent.map(s => `<div class="sig"><span class="l">${fmtD(s.date).slice(5)} · ${esc(s.name)} <small style="color:var(--sub)">${esc(s.type)} ${s.up}점</small></span><span class="r">${pct(s["r"+HZ])}</span></div>`).join("") || '<div class="note">없음</div>'}
+    </div>`;
+  document.querySelectorAll(".hz button").forEach(b => b.onclick = () => { HZ = +b.dataset.h; renderBT(); });
 }
 document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => { TAB = b.dataset.t; render(); });
 fetch("data/latest.json?t=" + Date.now()).then(r => { if(!r.ok) throw 0; return r.json(); }).then(d => {
