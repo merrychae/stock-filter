@@ -103,3 +103,7 @@ def main():
             backtest.main()
         except Exception as e:
             log("bt", f"과거 검증 실패: {e}")
+
+
+if __name__ == "__main__":
+    main()
