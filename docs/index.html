@@ -21,6 +21,7 @@ h1{margin:0;font-size:28px;letter-spacing:-.5px;font-weight:800}
 .tabs button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .bar0{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 16px 10px}
 .crit{font-size:12px;color:var(--sub);line-height:1.5}
+.bbtn{display:flex;gap:6px;flex:none}
 .rall{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:8px 10px;font:inherit;font-size:12px;font-weight:700}
 main{padding:0 12px 40px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
@@ -105,7 +106,7 @@ footer{font-size:11px;color:var(--sub);text-align:center;padding:0 24px 30px;lin
   <button data-t="스윙">스윙</button>
   <button data-t="검증">검증</button>
 </div>
-<div class="bar0"><div class="crit" id="crit"></div><button class="rall" id="rall">↻ 전체 뉴스</button></div>
+<div class="bar0"><div class="crit" id="crit"></div><div class="bbtn"><button class="rall" id="rld">↻ 새로고침</button><button class="rall" id="rall">↻ 전체 뉴스</button></div></div>
 <main id="list"></main>
 <footer>종목 선정·차트·수급은 평일 장 마감 후 자동 갱신되고, 뉴스는 ↻ 버튼으로 바로 새로 불러올 수 있습니다. 상승·하락 점수는 근거의 강약을 나타낸 점수일 뿐 확률이 아니며, 이 페이지는 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.</footer>
 <script>
@@ -341,15 +342,22 @@ addEventListener("touchmove", e => {
   if (scrollY > 0) { sy = null; setPtr(0, "", true); return; }
   setPtr(pull, pull >= 60 ? "↑ 놓으면 새로고침" : "↓ 당겨서 새로고침");
 }, {passive: true});
-addEventListener("touchend", async () => {
-  if (sy == null) return; sy = null;
-  if (pull < 60){ setPtr(0, null, true); return; }
+async function doRefresh(){
+  if (busy) return;
   busy = true; setPtr(48, "<i></i>새로고침 중…", true);
+  const b = $("#rld"); b.disabled = true; b.textContent = "불러오는 중…";
   const ok = await loadData();
   BT = null;
   if (ok) render();
   setPtr(48, ok ? "업데이트 완료" : "불러오지 못했어요", true);
+  b.disabled = false; b.textContent = "↻ 새로고침";
   setTimeout(() => { setPtr(0, null, true); busy = false; }, 800);
+}
+$("#rld").onclick = doRefresh;
+addEventListener("touchend", () => {
+  if (sy == null) return; sy = null;
+  if (pull < 60){ setPtr(0, null, true); return; }
+  doRefresh();
 });
 </script>
 </body>
