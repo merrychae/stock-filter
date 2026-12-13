@@ -104,6 +104,7 @@ footer{font-size:11px;color:var(--sub);text-align:center;padding:0 24px 30px;lin
 <div class="tabs" id="tabs">
   <button data-t="단타" class="on">단타</button>
   <button data-t="스윙">스윙</button>
+  <button data-t="관심">관심</button>
   <button data-t="검증">검증</button>
 </div>
 <div class="bar0"><div class="crit" id="crit"></div><div class="bbtn"><button class="rall" id="rld">↻ 새로고침</button><button class="rall" id="rall">↻ 전체 뉴스</button></div></div>
@@ -240,7 +241,8 @@ function card(s, rank){
   return `<div class="card" id="c${i}">
     <div class="top"><div>
       <div class="name"><span class="rk">${rank}</span>${esc(s.name)}</div>
-      ${up != null ? `<div class="ups">상승 점수 <b>${up}</b> / 70</div>` : ""}
+      ${s.scores ? `<div class="ups">단타 기준 <b>${s.scores["단타"]}</b> · 스윙 기준 <b>${s.scores["스윙"]}</b> / 70</div><div class="code">오늘 필터: ${s.passed === "미통과" ? "통과 못 함" : esc(s.passed) + " 통과"}</div>`
+        : up != null ? `<div class="ups">상승 점수 <b>${up}</b> / 70</div>` : ""}
       <div class="code">${esc(s.ticker)} ${esc(s.market)} · ${esc(s.sector||"업종 미분류")}</div>
       ${s.type==="단타+스윙"?'<span class="badge">단타+스윙</span>':""}
     </div><div class="px"><div class="chg ${dn?'dn':''}">${dn?"":"+"}${(s.chg||0).toFixed(1)}%</div>
@@ -262,10 +264,10 @@ function render(){
   $(".bar0").style.display = TAB === "검증" ? "none" : "";
   if (TAB === "검증") return renderBT();
   if(!DATA) return;
-  $("#crit").textContent = DATA.criteria?.[TAB] || "";
+  $("#crit").textContent = TAB === "관심" ? "필터 통과와 상관없이 매일 점수를 계산하는 종목이에요." : (DATA.criteria?.[TAB] || "");
   const up = s => s.scenario?.up ?? 0;
   const list = DATA.stocks.filter(s => s.type.includes(TAB)).sort((a,b) => up(b) - up(a) || (b.value||0) - (a.value||0));
-  $("#list").innerHTML = list.length ? list.map((s,k) => card(s, k+1)).join("") : `<div class="empty">오늘은 ${TAB} 조건을 통과한 종목이 없어요.</div>`;
+  $("#list").innerHTML = list.length ? list.map((s,k) => card(s, k+1)).join("") : `<div class="empty">${TAB === "관심" ? "관심 종목 데이터가 아직 없어요. 다음 분석부터 표시돼요." : `오늘은 ${TAB} 조건을 통과한 종목이 없어요.`}</div>`;
   document.querySelectorAll(".chart").forEach(el => io.observe(el));
 }
 /* ── 과거 검증 탭 ─────────────────────────── */
@@ -321,7 +323,7 @@ document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => { TAB =
 async function loadData(){
   try {
     const r = await fetch("data/latest.json?t=" + Date.now()); if (!r.ok) throw 0;
-    const d = await r.json(); DATA = d;
+    const d = await r.json(); d.stocks = d.stocks.concat(d.watch || []); DATA = d;
     const dt = d.date.replace(/(\d{4})(\d{2})(\d{2})/, "$1.$2.$3");
     const gen = (d.generated_at || "").slice(5).replace("-", ".");
     $("#meta").textContent = `${dt} 장마감 기준 · ${d.counts.scanned.toLocaleString()}종목 · 단타 ${d.counts["단타"]} · 스윙 ${d.counts["스윙"]}` + (gen ? ` · ${gen} 갱신` : "");
