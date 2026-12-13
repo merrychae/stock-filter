@@ -1,6 +1,7 @@
 """지표 계산과 단타·스윙 판정. 네트워크 없이 표(DataFrame)만으로 동작한다."""
 import math
 
+import numpy as np
 import pandas as pd
 
 from . import config as C
@@ -31,10 +32,11 @@ def indicators(panel):
         "ma60": close.iloc[-60:].mean() if len(close) >= 60 else close.mean(),
         "high60": high.iloc[-60:].max(),
     })
-    rng = (df["high"] - df["low"]).replace(0, pd.NA)
-    df["clv"] = ((df["close"] - df["low"]) / rng).fillna(1.0).astype(float)
-    df["turnover_x"] = (df["value"] / df["avg_value20"].replace(0, pd.NA)).astype(float)
-    df["disparity"] = ((df["close"] / df["ma20"] - 1) * 100).astype(float)
+    df = df.apply(pd.to_numeric, errors="coerce").astype(float)  # 빈 값은 NaN으로 통일
+    rng = (df["high"] - df["low"]).replace(0, np.nan)
+    df["clv"] = ((df["close"] - df["low"]) / rng).fillna(1.0)
+    df["turnover_x"] = df["value"] / df["avg_value20"].replace(0, np.nan)
+    df["disparity"] = (df["close"] / df["ma20"].replace(0, np.nan) - 1) * 100
     df["aligned"] = (df["close"] > df["ma5"]) & (df["ma5"] > df["ma20"]) & (df["ma20"] > df["ma60"])
     return df
 
@@ -62,7 +64,7 @@ def flow_stats(flow):
     """외국인+기관 수급 요약."""
     if flow is None or flow.empty:
         return None
-    f = flow.tail(C.SWING_FLOW_DAYS)
+    f = flow.tail(C.SWING_FLOW_DAYS).apply(pd.to_numeric, errors="coerce").fillna(0)
     both = f["foreign"] + f["inst"]
     return {
         "days": int(len(f)),
@@ -93,6 +95,8 @@ def judge(ind, flows, sectors):
         if fs is None or t not in ind.index:
             continue
         r = ind.loc[t]
+        if any(_f(r[k]) is None for k in ("close", "chg", "value", "turnover_x", "disparity", "ma20", "high60")):
+            continue
         sec = sectors.get(t, {}).get("sector", "")
         scalp = {
             "Turnover": bool(r["turnover_x"] >= C.SCALP_TURNOVER_X),
