@@ -93,6 +93,18 @@ table.bt tr.tot td{font-weight:700}
 #ptr.anim{transition:height .2s}
 #ptr i{display:inline-block;width:14px;height:14px;border:2px solid var(--line);border-top-color:var(--ink);border-radius:50%;animation:spin .7s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
+.wbox{padding:12px}
+.wrow{display:flex;gap:8px}
+.wrow input{flex:1;min-width:0;border:1px solid var(--line);background:var(--muted);color:var(--ink);border-radius:10px;padding:10px 12px;font:inherit;font-size:15px}
+.wsug{margin-top:6px}
+.wsug button{display:flex;width:100%;justify-content:space-between;gap:8px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);padding:10px 4px;font:inherit;font-size:14px;text-align:left}
+.wsug small{color:var(--sub)}
+.wdel{position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:10;padding:14px;border-radius:12px;border:0;background:var(--red);color:#fff;font:inherit;font-size:15px;font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.wdel:disabled{opacity:.4}
+.wsel{width:22px;height:22px;margin:0 8px 0 0;vertical-align:-4px;accent-color:var(--red)}
+.card.sel{border-color:var(--red)}
+.spark{width:100%;height:56px;display:block;margin:8px 0 2px}
+.lnk{font-size:12px;color:var(--blue);text-decoration:none}
 footer{font-size:11px;color:var(--sub);text-align:center;padding:0 24px 30px;line-height:1.6}
 </style>
 </head>
@@ -240,9 +252,9 @@ function scenario(s){
 }
 function card(s, rank){
   const i = DATA.stocks.indexOf(s), dn = (s.chg||0) < 0, up = s.scenario?.up;
-  return `<div class="card" id="c${i}">
+  return `<div class="card${SEL.has(s.ticker) && EDIT && TAB === "관심" ? " sel" : ""}" id="c${i}">
     <div class="top"><div>
-      <div class="name"><span class="rk">${rank}</span>${esc(s.name)}</div>
+      <div class="name">${EDIT && TAB === "관심" ? `<input type="checkbox" class="wsel" data-t="${esc(s.ticker)}" ${SEL.has(s.ticker) ? "checked" : ""}>` : ""}<span class="rk">${rank}</span>${esc(s.name)}</div>
       ${s.scores ? `<div class="ups">단타 기준 <b>${s.scores["단타"]}</b> · 스윙 기준 <b>${s.scores["스윙"]}</b> / 70</div>${s.passed ? `<div class="code">오늘 필터: ${s.passed === "미통과" ? "통과 못 함" : esc(s.passed) + " 통과"}</div>` : ""}`
         : up != null ? `<div class="ups">상승 점수 <b>${up}</b> / 70</div>` : ""}
       <div class="code">${esc(s.ticker)} ${esc(s.market)} · ${esc(s.sector||"업종 미분류")}</div>
@@ -252,13 +264,14 @@ function card(s, rank){
     <div class="nums"><span>거래대금 <b>${eok(s.value)}</b> x${(s.turnover_x||0).toFixed(1)}</span><span>20일선 <b>${(s.disparity>=0?"+":"")+(s.disparity||0).toFixed(1)}%</b></span></div>
     ${(s.chart||[]).length ? `<div class="chart" data-i="${i}"></div>
     <div class="legend"><span><i style="background:var(--ma5)"></i>5일선</span><span><i style="background:var(--ma20)"></i>20일선</span><span>아래 막대: 거래대금</span></div>` : ""}
+    ${s.lite ? liteHtml(s) : ""}
     ${flowSvg(s)}
-    ${chips("단타 "+s.scalp_score+"/5", s.scalp_checks)}
-    ${chips("스윙 "+s.swing_score+"/4", s.swing_checks)}
+    ${s.scalp_checks ? chips("단타 "+s.scalp_score+"/5", s.scalp_checks) : ""}
+    ${s.swing_checks ? chips("스윙 "+s.swing_score+"/4", s.swing_checks) : ""}
     <div class="nh"><span>뉴스<small class="nt"></small></span><button class="rf" onclick="refreshNews(${i})">↻ 새로고침</button></div>
     <ul class="news">${newsHtml(s.news)}</ul>
-    <button class="btn" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'시나리오 닫기':'예상 시나리오 분석'">예상 시나리오 분석</button>
-    <div class="scn">${scenario(s)}</div>
+    ${s.scenario ? `<button class="btn" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'시나리오 닫기':'예상 시나리오 분석'">예상 시나리오 분석</button>
+    <div class="scn">${scenario(s)}</div>` : ""}
   </div>`;
 }
 function render(){
@@ -266,11 +279,89 @@ function render(){
   $(".bar0").style.display = TAB === "검증" ? "none" : "";
   if (TAB === "검증") return renderBT();
   if(!DATA) return;
-  $("#crit").textContent = TAB === "관심" ? "필터 통과와 상관없이 매일 점수를 계산하는 종목이에요." : (DATA.criteria?.[TAB] || "");
+  $("#crit").textContent = TAB === "관심" ? "필터 통과와 상관없이 점수를 계산하는 내 종목이에요." : (DATA.criteria?.[TAB] || "");
+  if (TAB === "관심") return renderWatch();
   const up = s => s.scores?.[TAB] ?? s.scenario?.up ?? 0;  // 단타 탭은 단타 기준, 스윙 탭은 스윙 기준
   const list = DATA.stocks.filter(s => s.type.includes(TAB)).sort((a,b) => up(b) - up(a) || (b.value||0) - (a.value||0));
   $("#list").innerHTML = list.length ? list.map((s,k) => card(s, k+1)).join("") : `<div class="empty">${TAB === "관심" ? "관심 종목 데이터가 아직 없어요. 다음 분석부터 표시돼요." : `오늘은 ${TAB} 조건을 통과한 종목이 없어요.`}</div>`;
   document.querySelectorAll(".chart").forEach(el => io.observe(el));
+}
+/* ── 관심 종목: 이 기기에 저장, 검색해서 추가 · 선택해서 삭제 ───────── */
+const WKEY = "merry.watch.v1";
+let UNI = null, uniLoading = null, EDIT = false, SEL = new Set(), WQ = "";
+function myWatch(){
+  try { const v = JSON.parse(localStorage.getItem(WKEY)); if (Array.isArray(v)) return v; } catch(e) {}
+  return (DATA?.watch || []).map(w => w.ticker);  // 처음엔 기본 관심 종목
+}
+function saveWatch(list){ try { localStorage.setItem(WKEY, JSON.stringify(list)); } catch(e) {} }
+function loadUni(){
+  if (UNI) return Promise.resolve(UNI);
+  return uniLoading ||= fetch("data/universe.json?t=" + Date.now()).then(r => r.ok ? r.json() : null)
+    .then(d => (UNI = d)).catch(() => null).finally(() => { uniLoading = null; });
+}
+function sparkSvg(sp){
+  if (!sp || sp.length < 2) return "";
+  const lo = Math.min(...sp), hi = Math.max(...sp), r = hi - lo || 1, w = 200 / (sp.length - 1);
+  const pts = sp.map((v,k) => `${(k*w).toFixed(1)},${(52 - (v - lo) / r * 48).toFixed(1)}`).join(" ");
+  const col = sp.at(-1) >= sp[0] ? "var(--red)" : "var(--blue)";
+  return `<svg class="spark" viewBox="0 0 200 56" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>`;
+}
+function liteHtml(s){
+  return `${sparkSvg(s.spark)}<div class="legend"><span>최근 ${(s.spark||[]).length}일 종가</span><a class="lnk" href="https://m.stock.naver.com/domestic/stock/${esc(s.ticker)}/total" target="_blank" rel="noopener">자세한 차트 보기 ›</a></div>
+    <div class="flow"><div class="fl"><span>외국인+기관 순매수 20일</span><span>누적 <b style="color:${s.fcum>=0?"var(--red)":"var(--blue)"}">${s.fcum>=0?"+":""}${(s.fcum||0).toLocaleString("ko-KR")}억</b> · 당일 ${s.ftoday>=0?"+":""}${s.ftoday||0}억</span></div></div>`;
+}
+function watchItem(t){
+  const full = (DATA.watch || []).find(w => w.ticker === t) || DATA.stocks.find(x => x.ticker === t);
+  if (full) return full;
+  const u = UNI?.stocks?.[t]; if (!u) return null;
+  const s = {ticker: t, name: u.n, market: u.m, sector: u.sec, close: u.c, chg: u.g, value: u.v * 1e8, turnover_x: u.tx,
+    disparity: u.d, scores: {"단타": u.s[0], "스윙": u.s[1]}, passed: u.p || "미통과", type: "관심", lite: true,
+    spark: u.sp, fcum: u.f, ftoday: u.ft, news: []};
+  DATA.stocks.push(s);
+  return s;
+}
+async function renderWatch(){
+  const list = myWatch();
+  const missing = list.filter(t => !(DATA.watch || []).some(w => w.ticker === t) && !DATA.stocks.some(x => x.ticker === t));
+  if ((missing.length || WQ) && !UNI) { $("#list").innerHTML = '<div class="empty">관심 종목 불러오는 중…</div>'; await loadUni(); if (TAB !== "관심") return; }
+  const items = list.map(watchItem).filter(Boolean);
+  const best = s => Math.max(s.scores?.["단타"] ?? 0, s.scores?.["스윙"] ?? 0);
+  items.sort((a,b) => best(b) - best(a) || (b.value||0) - (a.value||0));
+  const gone = list.filter(t => !items.some(s => s.ticker === t));
+  $("#list").innerHTML = `<div class="card wbox">
+      <div class="wrow"><input id="wq" type="search" placeholder="종목명·코드로 검색해서 추가" value="${esc(WQ)}" autocomplete="off"><button class="rall" id="wedit">${EDIT ? "완료" : "편집"}</button></div>
+      <div class="wsug" id="wsug"></div>
+      ${EDIT ? `<button class="wdel" id="wdel" ${SEL.size ? "" : "disabled"}>선택한 ${SEL.size}개 삭제</button>` : ""}
+      <div class="note" style="margin:8px 0 0;font-size:11px;color:var(--sub)">관심 목록은 이 기기(브라우저)에 저장돼요. 점수는 매일 장 마감 분석 기준이에요.${gone.length ? ` 데이터가 없는 종목 ${gone.length}개는 다음 분석 때 표시돼요.` : ""}</div>
+    </div>` + (items.length ? items.map((s,k) => card(s, k+1)).join("") : '<div class="empty">관심 종목이 없어요.<br>위에서 검색해서 추가해 보세요.</div>');
+  document.querySelectorAll(".chart").forEach(el => io.observe(el));
+  const q = $("#wq");
+  q.oninput = () => { WQ = q.value; suggest(); };
+  if (WQ) { suggest(); q.focus(); }
+  $("#wedit").onclick = () => { EDIT = !EDIT; SEL.clear(); renderWatch(); };
+  document.querySelectorAll(".wsel").forEach(cb => cb.onchange = () => {
+    cb.checked ? SEL.add(cb.dataset.t) : SEL.delete(cb.dataset.t);
+    cb.closest(".card").classList.toggle("sel", cb.checked);
+    const d = $("#wdel"); d.disabled = !SEL.size; d.textContent = `선택한 ${SEL.size}개 삭제`;
+  });
+  if ($("#wdel")) $("#wdel").onclick = () => {
+    saveWatch(myWatch().filter(t => !SEL.has(t))); SEL.clear(); EDIT = false; renderWatch();
+  };
+}
+async function suggest(){
+  const box = $("#wsug"), q = WQ.trim().toLowerCase();
+  if (!q) { box.innerHTML = ""; return; }
+  if (!UNI) { box.innerHTML = '<div class="note">종목 목록 불러오는 중…</div>'; await loadUni(); if (WQ.trim().toLowerCase() !== q) return; }
+  if (!UNI) { box.innerHTML = '<div class="note">종목 목록을 아직 못 불러왔어요. 다음 분석 뒤에 다시 시도해 주세요.</div>'; return; }
+  const mine = new Set(myWatch());
+  const hits = Object.entries(UNI.stocks).filter(([t,u]) => t.startsWith(q) || u.n.toLowerCase().includes(q))
+    .sort((a,b) => (b[1].n.toLowerCase() === q) - (a[1].n.toLowerCase() === q) || b[1].v - a[1].v).slice(0, 8);
+  box.innerHTML = hits.length ? hits.map(([t,u]) => `<button data-t="${t}"><span>${esc(u.n)} <small>${t} ${esc(u.m)}</small></span><small>${mine.has(t) ? "추가됨" : "+ 추가"}</small></button>`).join("")
+    : '<div class="note">찾는 종목이 없어요.</div>';
+  box.querySelectorAll("button").forEach(b => b.onclick = () => {
+    const list = myWatch(); if (!list.includes(b.dataset.t)) { list.push(b.dataset.t); saveWatch(list); }
+    WQ = ""; renderWatch();
+  });
 }
 /* ── 과거 검증 탭 ─────────────────────────── */
 let BT = null, HZ = 3;
@@ -363,7 +454,7 @@ setInterval(async () => {
   const hm = kst.getHours() * 100 + kst.getMinutes(), wd = kst.getDay();
   if (busy || document.hidden || wd === 0 || wd === 6 || hm < 900 || hm > 1600) return;
   const before = DATA?.generated_at;
-  if (await loadData() && DATA.generated_at !== before && TAB !== "검증") render();
+  if (await loadData() && DATA.generated_at !== before && TAB !== "검증" && !(TAB === "관심" && (EDIT || WQ))) { UNI = null; render(); }
 }, 180000);
 
 const ptr = $("#ptr"); let sy = null, pull = 0, busy = false;
@@ -380,7 +471,7 @@ async function doRefresh(){
   busy = true; setPtr(48, "<i></i>새로고침 중…", true);
   const b = $("#rld"); b.disabled = true; b.textContent = "불러오는 중…";
   const ok = await loadData();
-  BT = null;
+  BT = null; UNI = null;
   if (ok) render();
   setPtr(48, ok ? "업데이트 완료" : "불러오지 못했어요", true);
   b.disabled = false; b.textContent = "↻ 새로고침";
@@ -401,7 +492,7 @@ $("#ran").onclick = () => {
     b.textContent = `⏳ 분석 중 ${min}분`;
     if (busy || document.hidden) return;
     if (await loadData() && DATA.generated_at !== before){
-      clearInterval(waitTimer); BT = null; render();
+      clearInterval(waitTimer); BT = null; UNI = null; render();
       b.textContent = "✓ 새 결과"; setTimeout(() => b.textContent = "⚡ 재분석", 4000);
     }
   }, 30000);
