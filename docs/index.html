@@ -105,6 +105,11 @@ table.bt tr.tot td{font-weight:700}
 .card.sel{border-color:var(--red)}
 .spark{width:100%;height:56px;display:block;margin:8px 0 2px}
 .lnk{font-size:12px;color:var(--blue);text-decoration:none}
+.runbox{margin:0 12px 12px;padding:14px}
+.rb-t{font-weight:800;font-size:15px}
+.rb-n{font-size:13px;margin:6px 0;line-height:1.5}
+.rb-s{font-size:12px;color:var(--sub);line-height:1.55}
+.rb-go{display:block;text-align:center;margin-top:10px;padding:11px;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:700;font-size:14px;text-decoration:none}
 footer{font-size:11px;color:var(--sub);text-align:center;padding:0 24px 30px;line-height:1.6}
 </style>
 </head>
@@ -122,8 +127,14 @@ footer{font-size:11px;color:var(--sub);text-align:center;padding:0 24px 30px;lin
   <button data-t="검증">검증</button>
 </div>
 <div class="bar0"><div class="crit" id="crit"></div><div class="bbtn"><button class="rall" id="ran">⚡ 재분석</button><button class="rall" id="rld">↻ 새로고침</button><button class="rall" id="rall">↻ 전체 뉴스</button></div></div>
+<div class="card runbox" id="runbox" hidden>
+  <div class="rb-t">⚡ 재분석</div>
+  <div class="rb-n" id="rbnext"></div>
+  <div class="rb-s">지금 바로 돌리려면 GitHub에 <b>로그인한 상태</b>에서 아래 버튼 → 오른쪽 <b>Run workflow</b> → 초록색 <b>Run workflow</b>를 누르세요. 3~6분 뒤 화면이 알아서 바뀌어요.</div>
+  <a class="rb-go" id="rbgo" href="https://github.com/merrychae/stock-filter/actions/workflows/intraday.yml" target="_blank" rel="noopener">GitHub에서 지금 실행 ›</a>
+</div>
 <main id="list"></main>
-<footer>종목 선정·차트는 평일 장 마감 후(16:40) 자동 갱신되고, ⚡ 재분석을 누르면 지금 시세로 다시 분석합니다(장중에는 잠정, 수급은 전일까지). 뉴스는 ↻ 버튼으로 바로 새로 불러올 수 있습니다. 상승·하락 점수는 근거의 강약을 나타낸 점수일 뿐 확률이 아니며, 이 페이지는 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.</footer>
+<footer>종목 선정·차트는 평일 장중 30분마다(잠정, 수급은 전일까지), 장 마감 후 16:40에 확정 분석으로 자동 갱신되고, 뉴스는 ↻ 버튼으로 바로 새로 불러올 수 있습니다. 상승·하락 점수는 근거의 강약을 나타낸 점수일 뿐 확률이 아니며, 이 페이지는 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.</footer>
 <script>
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -478,17 +489,28 @@ async function doRefresh(){
   setTimeout(() => { setPtr(0, null, true); busy = false; }, 800);
 }
 $("#rld").onclick = doRefresh;
-/* ── 재분석 요청: GitHub에서 'Run workflow'를 누르면 분석이 돌고, 끝나면 화면이 알아서 바뀜 ── */
-const RUN_URL = "https://github.com/merrychae/stock-filter/actions/workflows/intraday.yml";
+/* ── 재분석: 장중에는 30분마다 자동. 지금 바로 돌리려면 GitHub에서 'Run workflow' ── */
 let waitTimer = null;
+function kstNow(){ const n = new Date(); return new Date(n.getTime() + (n.getTimezoneOffset() + 540) * 60000); }
+function nextAuto(){
+  const k = kstNow(), wd = k.getDay(), hm = k.getHours() * 60 + k.getMinutes();
+  if (wd === 0 || wd === 6 || hm >= 15 * 60 + 30) return "다음 자동 분석은 <b>다음 거래일 9:00</b>이에요. 오늘 확정 분석은 16:40에 돌아요.";
+  if (hm < 9 * 60) return "장중 자동 분석은 <b>9:00</b>부터 30분마다 돌아요.";
+  const m = (Math.floor(hm / 30) + 1) * 30;
+  return `장중에는 30분마다 자동으로 다시 분석해요. 다음 자동 분석은 <b>${Math.floor(m / 60)}:${String(m % 60).padStart(2, "0")} 무렵</b> (분석에 5분쯤 걸려요).`;
+}
 $("#ran").onclick = () => {
-  window.open(RUN_URL, "_blank", "noopener");
+  const box = $("#runbox"); box.hidden = !box.hidden;
+  if (!box.hidden) $("#rbnext").innerHTML = nextAuto();
+};
+$("#rbgo").onclick = () => {
   const before = DATA?.generated_at, b = $("#ran"), t0 = Date.now();
+  $("#runbox").hidden = true;
   clearInterval(waitTimer);
   b.textContent = "⏳ 분석 대기";
   waitTimer = setInterval(async () => {
     const min = Math.floor((Date.now() - t0) / 60000);
-    if (min >= 12){ clearInterval(waitTimer); b.textContent = "⚡ 재분석"; return; }
+    if (min >= 15){ clearInterval(waitTimer); b.textContent = "⚡ 재분석"; return; }
     b.textContent = `⏳ 분석 중 ${min}분`;
     if (busy || document.hidden) return;
     if (await loadData() && DATA.generated_at !== before){
