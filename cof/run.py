@@ -5,7 +5,7 @@ import time
 from datetime import datetime
 
 from . import config as C
-from . import backtest, data, engine, news, scenario, scorecard
+from . import backtest, data, engine, news, scenario, scorecard, universe
 from .data import KST, log
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "docs", "data")
@@ -132,6 +132,12 @@ def main():
             json.dump(result, f, ensure_ascii=False, indent=1)
     log("judge", f"단타 {result['counts']['단타']} · 스윙 {result['counts']['스윙']}")
     log("run", f"done in {time.time() - t0:.1f}s")
+
+    # 전 종목 요약: 화면에서 아무 종목이나 관심에 추가할 수 있도록 (실패해도 오늘 결과에는 영향 없음)
+    try:
+        universe.build(panel, ind, secs, day, OUT, live)
+    except Exception as e:
+        log("universe", f"전 종목 요약 실패: {e}")
 
     # 매일 채점: 전 거래일 신호 → 오늘 종가 (실패해도 오늘 결과에는 영향 없음)
     try:
