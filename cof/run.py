@@ -53,6 +53,10 @@ def market_open_now(day):
 
 def main():
     t0 = time.time()
+    # 장중 분석은 화면의 '⚡ 재분석' 요청(수동 실행)으로만 돈다. 장중 예약 실행은 건너뜀.
+    if os.environ.get("GITHUB_WORKFLOW") == "intraday-filter" and os.environ.get("GITHUB_EVENT_NAME") == "schedule":
+        log("run", "장중 예약 실행은 꺼져 있음 (⚡ 재분석 버튼으로 실행)")
+        return
     day = os.environ.get("COF_DATE") or data.latest_business_day()
     live = market_open_now(day)
     log("run", f"기준일 {day}" + (" (장중 잠정)" if live else ""))
