@@ -22,6 +22,8 @@ h1{margin:0;font-size:28px;letter-spacing:-.5px;font-weight:800}
 .bar0{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 16px 10px}
 .crit{font-size:12px;color:var(--sub);line-height:1.5}
 .bbtn{display:flex;gap:6px;flex:none}
+.bar0{flex-wrap:wrap}
+#ran{border-color:var(--ink)}
 .rall{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:8px 10px;font:inherit;font-size:12px;font-weight:700}
 main{padding:0 12px 40px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
@@ -107,9 +109,9 @@ footer{font-size:11px;color:var(--sub);text-align:center;padding:0 24px 30px;lin
   <button data-t="관심">관심</button>
   <button data-t="검증">검증</button>
 </div>
-<div class="bar0"><div class="crit" id="crit"></div><div class="bbtn"><button class="rall" id="rld">↻ 새로고침</button><button class="rall" id="rall">↻ 전체 뉴스</button></div></div>
+<div class="bar0"><div class="crit" id="crit"></div><div class="bbtn"><button class="rall" id="ran">⚡ 재분석</button><button class="rall" id="rld">↻ 새로고침</button><button class="rall" id="rall">↻ 전체 뉴스</button></div></div>
 <main id="list"></main>
-<footer>종목 선정·차트는 평일 장중 15분마다 잠정 갱신(수급은 전일까지), 장 마감 후 확정 갱신되고, 뉴스는 ↻ 버튼으로 바로 새로 불러올 수 있습니다. 상승·하락 점수는 근거의 강약을 나타낸 점수일 뿐 확률이 아니며, 이 페이지는 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.</footer>
+<footer>종목 선정·차트는 평일 장 마감 후(16:40) 자동 갱신되고, ⚡ 재분석을 누르면 지금 시세로 다시 분석합니다(장중에는 잠정, 수급은 전일까지). 뉴스는 ↻ 버튼으로 바로 새로 불러올 수 있습니다. 상승·하락 점수는 근거의 강약을 나타낸 점수일 뿐 확률이 아니며, 이 페이지는 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.</footer>
 <script>
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -385,6 +387,25 @@ async function doRefresh(){
   setTimeout(() => { setPtr(0, null, true); busy = false; }, 800);
 }
 $("#rld").onclick = doRefresh;
+/* ── 재분석 요청: GitHub에서 'Run workflow'를 누르면 분석이 돌고, 끝나면 화면이 알아서 바뀜 ── */
+const RUN_URL = "https://github.com/merrychae/stock-filter/actions/workflows/intraday.yml";
+let waitTimer = null;
+$("#ran").onclick = () => {
+  window.open(RUN_URL, "_blank", "noopener");
+  const before = DATA?.generated_at, b = $("#ran"), t0 = Date.now();
+  clearInterval(waitTimer);
+  b.textContent = "⏳ 분석 대기";
+  waitTimer = setInterval(async () => {
+    const min = Math.floor((Date.now() - t0) / 60000);
+    if (min >= 12){ clearInterval(waitTimer); b.textContent = "⚡ 재분석"; return; }
+    b.textContent = `⏳ 분석 중 ${min}분`;
+    if (busy || document.hidden) return;
+    if (await loadData() && DATA.generated_at !== before){
+      clearInterval(waitTimer); BT = null; render();
+      b.textContent = "✓ 새 결과"; setTimeout(() => b.textContent = "⚡ 재분석", 4000);
+    }
+  }, 30000);
+};
 addEventListener("touchend", () => {
   if (sy == null) return; sy = null;
   if (pull < 60){ setPtr(0, null, true); return; }
