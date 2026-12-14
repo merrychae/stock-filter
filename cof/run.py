@@ -5,7 +5,7 @@ import time
 from datetime import datetime
 
 from . import config as C
-from . import backtest, data, engine, news, scenario
+from . import backtest, data, engine, news, scenario, scorecard
 from .data import KST, log
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "docs", "data")
@@ -128,6 +128,16 @@ def main():
             json.dump(result, f, ensure_ascii=False, indent=1)
     log("judge", f"단타 {result['counts']['단타']} · 스윙 {result['counts']['스윙']}")
     log("run", f"done in {time.time() - t0:.1f}s")
+
+    # 매일 채점: 전 거래일 신호 → 오늘 종가 (실패해도 오늘 결과에는 영향 없음)
+    try:
+        sc = scorecard.grade(panel, OUT, day, live)
+        if sc:
+            for tab, g in sc["groups"].items():
+                a = g.get("전체") or {}
+                log("score", f"{sc['signal_date']} {tab} {a.get('n')}종목 평균 {a.get('avg')}% (시장 {sc['bench']}%)")
+    except Exception as e:
+        log("score", f"채점 실패: {e}")
 
     # 과거 검증은 일주일에 한 번만 다시 계산 (실패해도 오늘 결과에는 영향 없음)
     if not live and backtest.needs_update():
