@@ -9,6 +9,14 @@ from . import data, engine, scenario
 from .data import log
 
 
+def _i(frame, t):
+    try:
+        v = float(frame[t].iloc[-1])
+        return int(v) if v == v else 0
+    except Exception:
+        return 0
+
+
 def build(panel, ind, secs, day, out_dir, live=False):
     from .backtest import daily_flows  # 하루에 2번 호출로 전 종목 외국인·기관 수급을 받는다
 
@@ -43,6 +51,7 @@ def build(panel, ind, secs, day, out_dir, live=False):
             "p": "" if j["type"] == "미통과" else j["type"],
             "f": round(j["flow"]["both_cum"] / 1e8), "ft": round(j["flow"]["both_today"] / 1e8),
             "sp": [round(float(x)) for x in sp],
+            "ohl": [_i(panel["open"], t), _i(panel["high"], t), _i(panel["low"], t)],  # 오늘 시가·고가·저가 (장중 차트 마지막 봉)
             # 관심 카드에서 차트 아래 수급 막대·조건 칩·예상 시나리오를 그리기 위한 값
             "k": bits(j["scalp_checks"]) + bits(j["swing_checks"]),
             "x": [round(j["ma20"] or 0), round(j["high60"] or 0), round(j["clv"] or 0, 2)],
