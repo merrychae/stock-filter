@@ -65,15 +65,14 @@ def main():
     if t < start:
         log("live", f"{start:%H:%M}까지 대기")
         time.sleep((start - t).total_seconds())
-    # 개장 직후엔 거래소 자료가 아직 없어 '오늘'이 안 잡힐 수 있어 30분까지 2분 간격으로 다시 확인
-    for _ in range(16):
-        if data.latest_business_day() == now().strftime("%Y%m%d"):
-            break
+    # 개장 후 한동안은 거래소가 오늘 시세를 아직 공개하지 않아 '오늘'이 안 잡힌다 → 12시까지 2분 간격으로 다시 확인
+    while data.latest_business_day() != now().strftime("%Y%m%d"):
+        if now().hour >= 12:
+            log("live", "12시까지 오늘 시세가 안 잡힘 (휴장일로 보고) → 종료")
+            return
         log("live", "오늘 시세가 아직 안 잡힘 → 2분 뒤 다시 확인")
         time.sleep(120)
-    else:
-        log("live", "오늘은 휴장일 → 종료")
-        return
+    log("live", f"오늘 시세 확인 ({now():%H:%M})")
 
     while True:
         t = now()
