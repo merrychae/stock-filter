@@ -1,6 +1,6 @@
 {
  "date": "20261215",
- "generated_at": "2026-12-16 06:25",
+ "generated_at": "2026-12-16 06:36",
  "live": false,
  "criteria": {
   "단타": "거래대금 x3 · +5~25% · CLV 0.6 · 당일+전일 수급 · 테마 동반 (4/5 이상)",
@@ -651,15 +651,15 @@
    "news": [
     {
      "date": "12-15",
-     "title": "엇갈리는 엔터 4사 내년 실적…하이브 '숨 고르기', 3사는 증익",
-     "source": "한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FMTZTcU1UbERQSmJTZzBOUkhMdXBpTEQwYmJNNUdiWFRpTmQwcDhSWGlUUnUtT2x3Y2hpSmJJZTR4REh4MmMzUUowSlFnMUVVT1B6X3hKTEJuQQ?oc=5"
-    },
-    {
-     "date": "12-15",
      "title": "BTS, 매출로 비욘세 넘었다…“하이브 주식 지난달에 줍줍할걸”",
      "source": "매일경제 마켓",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nS3IwYVNDZ2xyZzBBeEg5a0R2NTBFZ3RTaTFBTGxjRXRiczczN2R6TGRoVTBUdEFKdk1yY1lXRVRwZUc2dF9NSkNnX21TZ3JFYVE?oc=5"
+    },
+    {
+     "date": "12-15",
+     "title": "엇갈리는 엔터 4사 내년 실적…하이브 '숨 고르기', 3사는 증익",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FMTZTcU1UbERQSmJTZzBOUkhMdXBpTEQwYmJNNUdiWFRpTmQwcDhSWGlUUnUtT2x3Y2hpSmJJZTR4REh4MmMzUUowSlFnMUVVT1B6X3hKTEJuQQ?oc=5"
     },
     {
      "date": "12-15",
@@ -669,19 +669,19 @@
     },
     {
      "date": "12-15",
-     "title": "하이브 분석",
-     "source": "네이버 프리미엄콘텐츠",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYlpyVWNMZ1hFMzdEUHd5dk53SHdmWlVlMEgzamlRZE9IU3BHZmNaTjN5VjBkaUYxby1ZWFE3Y2RoOUZ3dWQwZVdBd2JyWE5MX3NQZUxteC1yOUd4S2I4TlNHcVVrcU5aRVQyQnA2bUdqcTZwYUhPbkJTUEtZdlVSQlRLSFExWFVqcG5GVXZ3QjFHQzVveVRJ?oc=5"
-    },
-    {
-     "date": "12-15",
      "title": "[AI 복제 시대①] 하이브·SM도 대응 한계…도용 게시물 지워도 다시 등장",
      "source": "산업일보",
      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5DYjJ2U3J0SzZORzZCb0daVlp5S0E2dnVVMm1WNEpWTVhndmdGX1JUZ2ZncEs3WUNlUGQtT1h0S2ZxTXVj?oc=5"
+    },
+    {
+     "date": "12-15",
+     "title": "미디어 아트로 변신한 K팝 응원봉…하이브 사옥에 팝업 전시",
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16Y0pxSFZxNXVMZ2d5RGN4cE9YckczQ0NxYmlZZTBZVkNkNmMwRUdjZXRsaWxnUTU5c1BiV2pWemFqdUFiZHFWWThzXzVITnEyUkZPMEVUZEgtYUXSAWBBVV95cUxOQ3J4N3VNTkwyMFZkNTFjVEFNcV9MSVRqSExPMFpCVzNCXzZodW5BM2JENFJMUmJZbEJrOXFZTU9vYWFqTXJyV3h6dEdtT1FSQ3dQVXhhelE3cDhZTHNRZVc?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-15 엇갈리는 엔터 4사 내년 실적…하이브 '숨 고르기', 3사는 증익 / 12-15 BTS, 매출로 비욘세 넘었다…“하이브 주식 지난달에 줍줍할걸” / 12-15 방탄소년단부터 캣츠아이까지…하이브, 첫 공식 응원봉 팝업 개막",
+    "재료": "12-15 BTS, 매출로 비욘세 넘었다…“하이브 주식 지난달에 줍줍할걸” / 12-15 엇갈리는 엔터 4사 내년 실적…하이브 '숨 고르기', 3사는 증익 / 12-15 방탄소년단부터 캣츠아이까지…하이브, 첫 공식 응원봉 팝업 개막",
     "자금": "외국인 20일 중 10일 순매수, 누적 +18.0억, 당일 -105.9억 · 기관 당일 +107.8억, 누적 +1,158.9억",
     "위치": "20일선 대비 +4.9%, 거래대금 평소 0.8배, 고가 대비 밀린 마감",
     "up": 70,
@@ -2730,25 +2730,25 @@
     },
     {
      "date": "12-15",
+     "title": "공정위, ‘좌석 공급 의무 위반 혐의’ 진에어에 이행강제금 107억 부과",
+     "source": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOelJaOWRNaGhNZlRwMkh0eVZDeG1wMnVJcG5GZ1RGa1RhWHJkZHpKcXZHRUx0c1N5cEFaQXdydEtfb2FQbERYQzRqTnJCbV9JQ0dzd1Z5Y1BJREJuOEkzWXZZVWJlVWtONnFMR1hhUGNYYmVyb0l3WjlPeFpvTDBFNGQwdDBXZ9IBmgFBVV95cUxNM2JOblZ3NVlVcVNxcDJjWVU4MERKMHNxWEJLUjZpQU9JTkR5RzNJVi04Sl9pdkFYX1ZnQnBaS3Q1WlhkSi05OUJaVGJmUTJQOW5jTzBZUnpLMm1MUU1WeVhPUWczZE81QVJsTzE2VkhWd2d6WEJBRmhFRjloMDEyRGdCSVk0M3gxc2FOSmpibmxhNlhhZlp4cWp3?oc=5"
+    },
+    {
+     "date": "12-15",
      "title": "공정위, '청주-제주 좌석 유지의무' 어긴 진에어에 107억 이행강제금",
      "source": "머니투데이",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5teWNFOVBWUW84Ql9jTjJWemVpUmw2TV81cll6Z09uN3VMNlNQSDRzUnJZZ3JwODFhUjRkR2FMaDYwZmJhOVJra0laSHBYVERLT2F4UG5WUUNvcnVMLUIwLXJKdUI1Zk5zVUMyMdIBckFVX3lxTFBHUzVHaUd1WmdPZVJRZ3IyMDVveThvQzhVdHNKaHN1SkFGSkF3VzdkMlB3MFlCQ0xPWUxhLUVPSUFwcHJ2QVJ3SjdRLXd5cTdtRU9Hc1pFZGFJdzgzN2pCYk14MDc3LVd1ZWI0UTVQR1M2QQ?oc=5"
     },
     {
      "date": "12-15",
-     "title": "공정위, 진에어에 107억 강제금 부과···연간 실적 결산 부담",
-     "source": "시사저널e",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mMGsxUE5BbkVmTEhDSW4yQ0g1eThJZUNPQW5Ob1R4Zm9LazdVYmFwYlVPdGp5SGVFUjE5cm96Q1U3WW8zR0M4WjA3NXA0UWd0OTNGb2t6Q0RCRE5iYkZCWUktdGJPVkVCUFFOUnU0cVhXZ9IBdkFVX3lxTE9vd3MyWl9yVzc2cUp6NkI2bjZwdnNrQmdmdjRpVE56RkNCbFJvRG04NVNJN2N6VTNMbU1mYlE0WXZpUlRqUFB1ZXlVV3E5WWVWT2ltbU1OVWdxbWVvR1NZZnVKdmI3N19Wd2RzSmNVdGVHMnlOYWc?oc=5"
-    },
-    {
-     "date": "12-15",
-     "title": "합병 이후 줄어든 항공편…공정위, 진에어에 107억원 이행강제금",
-     "source": "녹색경제신문",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TVTVzSHQ2eGh2VUlDalNmQVAxa2Nha1RNSERacmtXcl9MUUpiTjQwWURNeHRIdl9fcUxaVjlNUTNCOFc2TmNzdFU5SmZIRVNub1NqS3hmWGllOWFEOFhjUURUd0d2RGJn?oc=5"
+     "title": "공정위, 진에어에 이행강제금 107억 부과... 좌석 공급 의무 위반",
+     "source": "파이낸셜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLUlA4MURteDVnSFRHZXB3cU8tSmVsMmNZU19tdk9aXzF2bFNhRklkTXRBVTFlWm5jVFBrV01sMTlZd0R0clR2Wl84U0Mza3VhRkZacFJXMnRZdw?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-15 진에어, 공정위 이행강제금 107억원…좌석 공급 의무 위반 / 12-15 진에어, 대한항공·아시아나 합병 조건 위반…107억원 이행강제금 / 12-15 공정위, '청주-제주 좌석 유지의무' 어긴 진에어에 107억 이행강제금",
+    "재료": "12-15 진에어, 공정위 이행강제금 107억원…좌석 공급 의무 위반 / 12-15 진에어, 대한항공·아시아나 합병 조건 위반…107억원 이행강제금 / 12-15 공정위, ‘좌석 공급 의무 위반 혐의’ 진에어에 이행강제금 107억 부과",
     "자금": "외국인 20일 중 14일 순매수, 누적 +78.5억, 당일 -7.1억 · 기관 당일 +2.7억, 누적 +81.7억",
     "위치": "20일선 대비 +12.2%, 거래대금 평소 0.9배, 고가 대비 밀린 마감",
     "up": 70,
@@ -3426,16 +3426,16 @@
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vcXEyZlJuRlhJQmFYMFo4TWhQRTd1Q3R1YnBqWTkyRG9xMDB6UnBNQWJpRWNaS3NWVFM4eFQ1RW9VRHNjeWxwRXQwLU5zeWtxVGNMSFdpaw?oc=5"
     },
     {
-     "date": "12-15",
-     "title": "화장품 상장사 평판 1위 아모레퍼시픽…LG생활건강·한국콜마 뒤이어",
-     "source": "포인트데일리",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZTFNXcTFSUkZqc0VMS0lPVUxGb3lQalNZUE5tLWNBN18tYWNsY2Z0ZWlWaVdzclpvSGVuNUltM3pHNUVjd0g3VEFlOVdkZlFXcE5NQTYxY25fS2JpTThKNXpqWkZEa1ljZ2RxUXNLeVPSAXRBVV95cUxNSmNlRVRiWFFSX3QyaWE0RFR0SFZxeFJRNmxkYXJtSlRZUVdsS2h3V0phYUxpeHR0TXFkYkdrWFRSdlZ5eHhxc0pQZkFoTy1ScTZjN2hCUGNublhfYnJUdWN4bnBhRVAxWEhKS0tHZGx0cHI2bw?oc=5"
-    },
-    {
      "date": "12-14",
      "title": "한국콜마, 비타민 E 기반 항노화 소재 개발",
      "source": "약업신문",
      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMlJMbTRnWGRHUExwNi1VOFUyQkJnXzNCb3ljbHBVMC1ZSy1LcGlYczBEUlQ1NlVyWVowekNraFNrQzdXRzQzUWt6YTZkbF9ZcFB4NWVPdXJJUjlQeW0yTzNoUXdrbjRweE9udzgwdDlCU3FKWHVmQ1ZaR2J3dWJKYTZlbmpsS1o0bDRYcXU1ekZ2eW5vNGkya01fcDlFbEVmeW54VnBmOUdRVnpkRkVHYm5YamllMmlOUUxLbDA3Tmp6UGRlQ3kyS0xQdnRGOUNkWWJSQVlTdWlIX2JGSnJz?oc=5"
+    },
+    {
+     "date": "12-15",
+     "title": "화장품 상장사 평판 1위 아모레퍼시픽…LG생활건강·한국콜마 뒤이어",
+     "source": "포인트데일리",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZTFNXcTFSUkZqc0VMS0lPVUxGb3lQalNZUE5tLWNBN18tYWNsY2Z0ZWlWaVdzclpvSGVuNUltM3pHNUVjd0g3VEFlOVdkZlFXcE5NQTYxY25fS2JpTThKNXpqWkZEa1ljZ2RxUXNLeVPSAXRBVV95cUxNSmNlRVRiWFFSX3QyaWE0RFR0SFZxeFJRNmxkYXJtSlRZUVdsS2h3V0phYUxpeHR0TXFkYkdrWFRSdlZ5eHhxc0pQZkFoTy1ScTZjN2hCUGNublhfYnJUdWN4bnBhRVAxWEhKS0tHZGx0cHI2bw?oc=5"
     }
    ],
    "scenario": {
@@ -9307,6 +9307,12 @@
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GWWV3cGRRTGhsVU9nTlg5Z3Q1TkZsNXg1aEM4d2V0VEI5MmVCS2Z3djNvbkF2amxBcVU2b19tS0xNQlJLWklsUmpWSElKbmQ1RnRRdm9GV1RubjlHR1FOajc3N0cweHVPQy0xeXVzeUNxWEp2?oc=5"
     },
     {
+     "date": "12-14",
+     "title": "[현대오토에버 리스크] 차량 SW 경쟁 심화… 美 법인 개인정보 침해 이력",
+     "source": "뉴스클레임",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6ckFEVEs2ZHV3TTFhV1dheWhlWjE1VDFjcFZ1WFpIRmRkYWJzS2stR0NmU015R0dzYmh4cmxSS0RMZkJTMEFXWUNxWTBDNUN1ci04bUFwUUU1alg0N1NhSTFBLThvRDQzWGJTY1BvSmnSAXRBVV95cUxPM3ZIeXFyb2FMMmZOM0FuX0ctTnBYaUlMRkd5OUxZV25TMnh0QjNGczgxOVJpSXk2LTZvS3NiNWNLSFN3TWE0bkUwTTFRQ1Z6eV92MnhOakh2Q1ZtZjZQVWVBdVdRdzFHT2NjYUgtZVBDTFU0eQ?oc=5"
+    },
+    {
      "date": "12-13",
      "title": "검찰, ‘지분고가 매입 의혹’ 현대오토에버 등 압수수색",
      "source": "JTBC",
@@ -9317,16 +9323,10 @@
      "title": "현대오토에버, 배당기준일 이사회가 정하도록 정관 변경…배당 여부·기준일 추후 결정",
      "source": "파이낸스투데이",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JS3FsamM3Q1RNRkg1ZEI3M2x2M0h6N3VKOE9jUHpiWnMtZ2JacGg3YmE3TGtGNUFEYTBjNk1fVHJzRXdhSTR6dmliSmFfaERqWTZNR0tWR2JTeFhDMnVHNjBES0RLXy1JNi1FNg?oc=5"
-    },
-    {
-     "date": "12-15",
-     "title": "현대오토에버 주가 하락 중",
-     "source": "아시아뉴스통신",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9feE05ekhnWFZQYWZ4Smgzd3BkbXFWa0hCdXM0MlIyak5GdnUtSDhQaEEycm4ybUNvVm84Sk5lMi1BZW1ZWmM5VW9uTlRZU3VaaTFGSE5uMUFmYUxSWjVicnlFRGc5cEs5RFpTb19xaUJWVGhS?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-15 車 넘어 AI·로봇으로…현대오토에버, 그룹 신사업 타고 영역 확장 / 12-15 현대오토에버 주가 1,000 상승 후 장마감 / 12-13 검찰, ‘지분고가 매입 의혹’ 현대오토에버 등 압수수색",
+    "재료": "12-15 車 넘어 AI·로봇으로…현대오토에버, 그룹 신사업 타고 영역 확장 / 12-15 현대오토에버 주가 1,000 상승 후 장마감 / 12-14 [현대오토에버 리스크] 차량 SW 경쟁 심화… 美 법인 개인정보 침해 이력",
     "자금": "외국인 20일 중 5일 순매수, 누적 -545.9억, 당일 -29.9억 · 기관 당일 +39.3억, 누적 +1,459.4억",
     "위치": "20일선 대비 +15.2%, 거래대금 평소 0.6배, 고가권 마감",
     "up": 50,
@@ -11332,15 +11332,15 @@
     },
     {
      "date": "12-15",
-     "title": "NHN클라우드, 광주 리전 해킹사고 이후 보안 조치…22일 판교 리전 SSL VPN 장비 교체 예정",
-     "source": "데일리시큐",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yZDFDdE9ocXJsblRkWUtLWHFsaEp2ZDJ1MlZZNGJHMGdOVFF3VWgtTnB5Q3pLSGVKX2xtX2lrbXFIRmZxenZaV293QnBPaVh6aEotTVotajRpbWxFTTZ0dUR6V0pVU0doZGdYNQ?oc=5"
-    },
-    {
-     "date": "12-15",
      "title": "NHN KCP, 디지털 지갑에 든 '예금토큰', 온라인 쇼핑 때 쓴다…내년 3월 개시 예정",
      "source": "한국경제",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1OXJsd3dUQ2JSWmFTcF8ySjNNcEV4cXllZmRJcUE3VUN3LU9QNGhHdllySHFYb1VmQ2JnbzZsRmloUS0zVjEwTnNfNDJxQ0lyZXQtZ0tjTkFWdw?oc=5"
+    },
+    {
+     "date": "12-15",
+     "title": "NHN클라우드, 광주 리전 해킹사고 이후 보안 조치…22일 판교 리전 SSL VPN 장비 교체 예정",
+     "source": "데일리시큐",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yZDFDdE9ocXJsblRkWUtLWHFsaEp2ZDJ1MlZZNGJHMGdOVFF3VWgtTnB5Q3pLSGVKX2xtX2lrbXFIRmZxenZaV293QnBPaVh6aEotTVotajRpbWxFTTZ0dUR6V0pVU0doZGdYNQ?oc=5"
     },
     {
      "date": "12-15",
@@ -11356,7 +11356,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-13 NHN 클라우드 뚫리자 기아·日 프로야구까지… 현실이 된 ‘해킹 도미노’ / 12-15 NHN클라우드, 광주 리전 해킹사고 이후 보안 조치…22일 판교 리전 SSL VPN 장비 교체 예정 / 12-15 NHN KCP, 디지털 지갑에 든 '예금토큰', 온라인 쇼핑 때 쓴다…내년 3월 개시 예정",
+    "재료": "12-13 NHN 클라우드 뚫리자 기아·日 프로야구까지… 현실이 된 ‘해킹 도미노’ / 12-15 NHN KCP, 디지털 지갑에 든 '예금토큰', 온라인 쇼핑 때 쓴다…내년 3월 개시 예정 / 12-15 NHN클라우드, 광주 리전 해킹사고 이후 보안 조치…22일 판교 리전 SSL VPN 장비 교체 예정",
     "자금": "외국인 20일 중 10일 순매수, 누적 -6.3억, 당일 -12.0억 · 기관 당일 +24.2억, 누적 +122.4억",
     "위치": "20일선 대비 +3.8%, 거래대금 평소 0.9배, 고가권 마감",
     "up": 50,
@@ -12702,6 +12702,12 @@
     },
     {
      "date": "12-15",
+     "title": "코스피 2.36% 하락 5,010…삼성바이오로직스 6.3% 하락·레인보우로보틱스 8.3% 상승",
+     "source": "CBC뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UaUEtUHNvZHVUa1h1QWFZcGhVZlpQR3dtM0hDcW5IM2s5OFlmeUU0WndiRUFSel9fWm9XcWhNaS0zZDg5c2tVekwxQ0N4OVVmNXp3ODJFdm9qbnZzLXo1OXo1dG1NUHpY?oc=5"
+    },
+    {
+     "date": "12-15",
      "title": "코스닥, 강보합에 740선 회복...레인보우로보틱스, 삼천당제약 등 상승",
      "source": "이코노뉴스",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZTUZlT1JGN19xalB4NWtidVFPV29CMHhrdlduakRGblFZQ3J2X0JpNXdhbW9vdkVCV0laakJtSEJFTkhZamdEREo5VktsbHZFeVRMQkxmNG55RDh0SGFPcU5RY0gtVGhLLTNNUk05bw?oc=5"
@@ -12717,16 +12723,10 @@
      "title": "[장중수급포착] 레인보우로보틱스, 외국인 5일 연속 순매수행진... 주가 +1.77%",
      "source": "뉴스핌",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05bjhfWkFNaWoxaWtMcE41TEtZWGlSbXI2OFJHZEVwQ2ZOME03bncxcEd3QVVITmZkX3BfdjJJWGxJVzJyMzRmYkJWRjB6SWNBSGFyTlE1bXNwZWE4?oc=5"
-    },
-    {
-     "date": "12-15",
-     "title": "코스닥 '막판 상승'...레인보우로보틱스·삼현·에스피지 '껑충'",
-     "source": "초이스경제",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzaXY1R1FKWnhuLUE0V3plVGF2X1VwSTY4SmFBWFlWc1VxTjFEZEY5R2Y2QlJYRkRxRmdWRGo4OGpaS3dIS2k4MGV3aFE2YkpTSTlrMzE0TzhJc2ozVzBfWEd4Q1FheXdsb0Y5Z1hzUQ?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-15 中 로봇 막으려다 ‘차이나 규제’ 유탄…레인보우로보틱스, 美 매출 99% 날아갔다 / 12-15 코스닥, 강보합에 740선 회복...레인보우로보틱스, 삼천당제약 등 상승 / 12-15 레인보우로보틱스, 코스닥 외국인·기관 순매수 548억원",
+    "재료": "12-15 中 로봇 막으려다 ‘차이나 규제’ 유탄…레인보우로보틱스, 美 매출 99% 날아갔다 / 12-15 코스피 2.36% 하락 5,010…삼성바이오로직스 6.3% 하락·레인보우로보틱스 8.3% 상승 / 12-15 코스닥, 강보합에 740선 회복...레인보우로보틱스, 삼천당제약 등 상승",
     "자금": "외국인 20일 중 13일 순매수, 누적 +326.5억, 당일 +420.2억 · 기관 당일 +128.6억, 누적 +1,776.1억",
     "위치": "20일선 대비 +18.9%, 거래대금 평소 1.3배, 고가권 마감",
     "up": 40,
@@ -13387,15 +13387,15 @@
    "news": [
     {
      "date": "12-15",
-     "title": "매드업, 15일 20.19% 상승해 1만5060원 마감",
-     "source": "비건뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zQ2ZDSXpoS3ZibTc4cjN3SlA4ckpicUJhVjRvd2RLVGpxQ21nYUtjZ010RjhBVlM5c1VKdUQtbTN2RlRwRzRiQ2JidnpNai10R3BkcHNHRzVXUkVTQTdLYUNGVnpHUQ?oc=5"
-    },
-    {
-     "date": "12-15",
      "title": "매드업 주가, 급등세... 어떤 회사길래?",
      "source": "금강일보",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0NDZ4YkR1TWk0Z3h1bVV2eVIwcnJUazJXYWlKdDFwUG1MeXpHM1AzWE9XQlN2OXg1NG5QczN4RHJ3LTBwZXV3cmJ4VVZzWGpmYmZsd1IwR0dSSnNQc0wwcF9yVTZoOEY2?oc=5"
+    },
+    {
+     "date": "12-15",
+     "title": "매드업, 15일 20.19% 상승해 1만5060원 마감",
+     "source": "비건뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zQ2ZDSXpoS3ZibTc4cjN3SlA4ckpicUJhVjRvd2RLVGpxQ21nYUtjZ010RjhBVlM5c1VKdUQtbTN2RlRwRzRiQ2JidnpNai10R3BkcHNHRzVXUkVTQTdLYUNGVnpHUQ?oc=5"
     },
     {
      "date": "12-15",
@@ -13417,7 +13417,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-15 매드업, 15일 20.19% 상승해 1만5060원 마감 / 12-15 매드업 주가, 급등세... 어떤 회사길래? / 12-15 매드업, 2026 카카오 파트너스 커넥트 '파트너 오브 더 이어' 수상",
+    "재료": "12-15 매드업 주가, 급등세... 어떤 회사길래? / 12-15 매드업, 15일 20.19% 상승해 1만5060원 마감 / 12-15 매드업, 2026 카카오 파트너스 커넥트 '파트너 오브 더 이어' 수상",
     "자금": "외국인 20일 중 8일 순매수, 누적 +15.6억, 당일 -41.3억 · 기관 당일 +22.5억, 누적 +51.3억",
     "위치": "20일선 대비 +55.9%, 거래대금 평소 5.8배, 고가권 마감",
     "up": 40,
@@ -15218,15 +15218,15 @@
     },
     {
      "date": "12-15",
-     "title": "英 여성 70만명 유방암 AI 실증…루닛 국가검진 도전",
-     "source": "메디칼타임즈",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EM3Z1WGF0MUY4ODE4V3JwanFBbi0xbTNlSzhrSnhZbjVtWDRhYVIwVUxzUlFDa20yTDM4dW4tcVdQMlF3RlJVanBMV185WjFiTEVzeGsxbVhyNk5rVXVJblhUT0xDaWk3YnptY2Z2LWQ?oc=5"
-    },
-    {
-     "date": "12-15",
      "title": "‘모두의 AI’ 프로젝트 실시…루닛·굿닥 참여",
      "source": "데일리메디",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rVTJmb04teHlBYXo1ejQzU1pnRm5BempKUjhHZ0hfYklIZHFyVnlLeVZzbXpEX1V5UnFxbGkxd2x2WVM4WEFiSWxfSGlNdUduakhFNExXbnU4M1VRZzF4bDE5VQ?oc=5"
+    },
+    {
+     "date": "12-15",
+     "title": "英 여성 70만명 유방암 AI 실증…루닛 국가검진 도전",
+     "source": "메디칼타임즈",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EM3Z1WGF0MUY4ODE4V3JwanFBbi0xbTNlSzhrSnhZbjVtWDRhYVIwVUxzUlFDa20yTDM4dW4tcVdQMlF3RlJVanBMV185WjFiTEVzeGsxbVhyNk5rVXVJblhUT0xDaWk3YnptY2Z2LWQ?oc=5"
     },
     {
      "date": "12-15",
@@ -15242,7 +15242,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-15 루닛, 英 70만명 대상 '유방암 AI' 임상 참여…\"국가 검진시장 공략\" / 12-15 英 여성 70만명 유방암 AI 실증…루닛 국가검진 도전 / 12-15 ‘모두의 AI’ 프로젝트 실시…루닛·굿닥 참여",
+    "재료": "12-15 루닛, 英 70만명 대상 '유방암 AI' 임상 참여…\"국가 검진시장 공략\" / 12-15 ‘모두의 AI’ 프로젝트 실시…루닛·굿닥 참여 / 12-15 英 여성 70만명 유방암 AI 실증…루닛 국가검진 도전",
     "자금": "외국인 20일 중 12일 순매수, 누적 +112.7억, 당일 +80.5억 · 기관 당일 +60.1억, 누적 +89.9억",
     "위치": "20일선 대비 +10.6%, 거래대금 평소 2.1배, 고가권 마감",
     "up": 40,
@@ -16594,15 +16594,15 @@
     },
     {
      "date": "12-15",
-     "title": "로레알·美 와이스, 올릭스에 또 투자…450억원 추가 유치",
-     "source": "Chosunbiz",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbzkzODlrbHZ1bGdiVVZNRFM4NE4yWV9fVEVxUjRpcmhadVY1Y0QtNDJ0aXB1QVdZZVJvcGFtT2FUWDFzVXZQUEEzV0RPaDJ4V09kOGxPa0Q4RThYeTZzMEpHREJoQ3lwWlpzUlhlb0FLRGc4Nm5qN0Z5VGxkd1RjeEVxT2pRdUXSAZsBQVVfeXFMUHhXOV9ZVW5NMnhLWVhteURRX2lfb2lQenVBQWwydXE0NVRpNHVqTXlnbElOTDcxUFRWcGtuZ3N1LXkzcjNhZG1fUGc5N0FkUmRlVmdxRU1odGJwZHJTSHl2MG5iaWlHMlBibWYxOTlSOGVRWGNzOTNzY0pOUV9qNlAzemluVzQwRHFSalZyWU5VcTk1MHpGNC00QUk?oc=5"
-    },
-    {
-     "date": "12-15",
      "title": "로레알·美와이스, 올릭스에 또 450억 베팅…올해만 1556억 투자",
      "source": "팜이데일리",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPck9zUWIydnFiTTFVbkU0S0owMWFHRFI3ZEc3YTZXQ1laSTRIQk43VFgyS015aHEzUFNPYTZMeFc0UWw3dzQ2LUgzUFI0dzhPOGlTNkstUFNKTndMZ21PZXhyREFjQzBCWFZ5TnFDcElSN3F4M0VSY25ma29aWWpxNVJHdjg?oc=5"
+    },
+    {
+     "date": "12-15",
+     "title": "로레알·美 와이스, 올릭스에 또 투자…450억원 추가 유치",
+     "source": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbzkzODlrbHZ1bGdiVVZNRFM4NE4yWV9fVEVxUjRpcmhadVY1Y0QtNDJ0aXB1QVdZZVJvcGFtT2FUWDFzVXZQUEEzV0RPaDJ4V09kOGxPa0Q4RThYeTZzMEpHREJoQ3lwWlpzUlhlb0FLRGc4Nm5qN0Z5VGxkd1RjeEVxT2pRdUXSAZsBQVVfeXFMUHhXOV9ZVW5NMnhLWVhteURRX2lfb2lQenVBQWwydXE0NVRpNHVqTXlnbElOTDcxUFRWcGtuZ3N1LXkzcjNhZG1fUGc5N0FkUmRlVmdxRU1odGJwZHJTSHl2MG5iaWlHMlBibWYxOTlSOGVRWGNzOTNzY0pOUV9qNlAzemluVzQwRHFSalZyWU5VcTk1MHpGNC00QUk?oc=5"
     }
    ],
    "scenario": {
@@ -17285,15 +17285,15 @@
     },
     {
      "date": "12-13",
-     "title": "성수동에 펼쳐진 뉴욕 크리스마스 거리… 다날엔터테인먼트·디즈니코리아 협업 팝업 ‘디즈니 스타라이트 빌리지’ 개막",
-     "source": "뉴스버즈",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUTDZ4YWZaaUdnQnpVU0xmMHh1UzRGUnd4cnNVZFJTMVUtaTJ4ajlwWDZMaWtIa1kxNmllR19Ha2VRNmxIRUVqMnAtMk1VM2NVdmQzNG9kU1huVGJQdVBiSGsxcmVZWmhUeWQ5Tw?oc=5"
-    },
-    {
-     "date": "12-13",
      "title": "월가 돈 몰리는 '예측시장' 제도화…증시선 다날·갤럭시아머니트리 온기",
      "source": "핀포인트뉴스",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PZzk0OUgzZXZwNFRjR1RsWUdOanYzYU5TNlpPZ09ZTFl5Z2ZlUllXVTRoVTRUaks4Y0FTemM4V3YtX1laSF9BWXZ5M0RiZjdOS2lvNTNSNkhXY2dEOTlOb29rV1p0U1dveS1NVEhNTEhObmtDZldN0gF3QVVfeXFMTU9nOTQ5SDNldnA0VGNHVGxZR05qdjNhTlM2Wk9nT1lMWXlnZmVSWVdVNGhVNFRqSzhjQVN6YzhXdi1fWVpIX0FZdnkzRGJmN05LaW81M1I2SFdjZ0Q5OU5vb2tXWnRTV295LU1USE1MSE5ua0NmV00?oc=5"
+    },
+    {
+     "date": "12-13",
+     "title": "성수동에 펼쳐진 뉴욕 크리스마스 거리… 다날엔터테인먼트·디즈니코리아 협업 팝업 ‘디즈니 스타라이트 빌리지’ 개막",
+     "source": "뉴스버즈",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUTDZ4YWZaaUdnQnpVU0xmMHh1UzRGUnd4cnNVZFJTMVUtaTJ4ajlwWDZMaWtIa1kxNmllR19Ha2VRNmxIRUVqMnAtMk1VM2NVdmQzNG9kU1huVGJQdVBiSGsxcmVZWmhUeWQ5Tw?oc=5"
     }
    ],
    "scenario": {
@@ -18649,19 +18649,19 @@
     },
     {
      "date": "12-14",
-     "title": "지투지바이오 5만5,100원…대사질환 장기지속 제형 기술이전 옵션 행사",
-     "source": "잡포스트",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIRWRWZ0d0X0J3ZkdEWkFXNmJ5c0ZOVWFlZkd2bzd2RGtpVG1heXJDRUY3b01fNklQNldEbW9HRWNrdEpEVXlqYVZ3QU9kZDhXT0theVRaWU42YnVRUnNRTEo5UkxYWE00eXFHdTRwVlMyd9IBckFVX3lxTFBIRWRWZ0d0X0J3ZkdEWkFXNmJ5c0ZOVWFlZkd2bzd2RGtpVG1heXJDRUY3b01fNklQNldEbW9HRWNrdEpEVXlqYVZ3QU9kZDhXT0theVRaWU42YnVRUnNRTEo5UkxYWE00eXFHdTRwVlMydw?oc=5"
-    },
-    {
-     "date": "12-14",
      "title": "신약 개발주 왜 강하게 뛰었나…지투지바이오 무슨 호재?",
      "source": "핀포인트뉴스",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCQWVDcjVrREFxcmFnT3VFVGQ4TDRrcFkxVG5UQ1o1dEtDZ0tISmRoakhqaVNZdGg5ZC1PMFZxSkRueUZXdGVUN2hiR2NvbFlkTkJEQ1AyM1hOU1JmRXA1TzRldnYtN05UUWNfNWM5bm9lWlHSAXdBVV95cUxNdzByaTNkM3VoSF9VMjVqMjdSY0JDck9Cc0RHZy0tdE9hdjgwdVFrWHFfVG45Q2V4TFBMLU9JNFZDWUlJUnMtT2tNWTVTQXFyUmk5S3Fqb05EY0doTm1obngxdlBobWNZV0l3UGVIaHVVYk50UWgyQQ?oc=5"
+    },
+    {
+     "date": "12-14",
+     "title": "지투지바이오 5만5,100원…대사질환 장기지속 제형 기술이전 옵션 행사",
+     "source": "잡포스트",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIRWRWZ0d0X0J3ZkdEWkFXNmJ5c0ZOVWFlZkd2bzd2RGtpVG1heXJDRUY3b01fNklQNldEbW9HRWNrdEpEVXlqYVZ3QU9kZDhXT0theVRaWU42YnVRUnNRTEo5UkxYWE00eXFHdTRwVlMyd9IBckFVX3lxTFBIRWRWZ0d0X0J3ZkdEWkFXNmJ5c0ZOVWFlZkd2bzd2RGtpVG1heXJDRUY3b01fNklQNldEbW9HRWNrdEpEVXlqYVZ3QU9kZDhXT0theVRaWU42YnVRUnNRTEo5UkxYWE00eXFHdTRwVlMydw?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-14 [장중수급포착] 지투지바이오, 외국인/기관 동시 순매수… 주가 +14.96% / 12-14 [종목 브리핑] 지투지바이오, 14일 외국인·기관 113억원 순매수 / 12-14 지투지바이오 5만5,100원…대사질환 장기지속 제형 기술이전 옵션 행사",
+    "재료": "12-14 [장중수급포착] 지투지바이오, 외국인/기관 동시 순매수… 주가 +14.96% / 12-14 [종목 브리핑] 지투지바이오, 14일 외국인·기관 113억원 순매수 / 12-14 신약 개발주 왜 강하게 뛰었나…지투지바이오 무슨 호재?",
     "자금": "외국인 20일 중 8일 순매수, 누적 -30.3억, 당일 -26.5억 · 기관 당일 +30.9억, 누적 +606.0억",
     "위치": "20일선 대비 +19.5%, 거래대금 평소 1.0배, 고가권 마감",
     "up": 40,
@@ -20686,21 +20686,15 @@
    "news": [
     {
      "date": "12-15",
-     "title": "[종목 브리핑] 코나아이, 2거래일간 35.02% 상승",
-     "source": "비건뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PQlNCVGFfOGZtMGU0WVhEZ3JmdThrVlFSVlVSajRfQ3d3cmdxMVJfcDdqTF9pOU5KbUNQeWIxeHlYbXd5dDVMZWpXMnpaTGFPODNYMko3cEw1WXdsWmJuemY3enhfUQ?oc=5"
-    },
-    {
-     "date": "12-15",
      "title": "[특징주] 코나아이 21.75% 급등…한준호 테마주 거론",
      "source": "자본시장뉴스",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GRWI1eUQ1dld0RjNocWRGbmZJb2FxSTE2ZGVfcnhHcm1BRTNMRGhjV2pTU056MnloeGxQT3VuZDhUTnBxQWRrdE5RRkRKaXlQRGVzU250aDVBWGlfdDluaS13S1lseDBo?oc=5"
     },
     {
      "date": "12-15",
-     "title": "특징주, 코나아이-지역화폐 테마 상승세에 7.02% ↑",
-     "source": "매일경제 마켓",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84Q3Z0VkhoRUlDMFhtOWItVWZIWWlsRXBrQk1yS3drZHpMbUxuNVNqOF8wZ1hYM1JZLVpISGM5Yl9LQW5laGExcWN3eUQtUXcwN3c?oc=5"
+     "title": "[종목 브리핑] 코나아이, 2거래일간 35.02% 상승",
+     "source": "비건뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PQlNCVGFfOGZtMGU0WVhEZ3JmdThrVlFSVlVSajRfQ3d3cmdxMVJfcDdqTF9pOU5KbUNQeWIxeHlYbXd5dDVMZWpXMnpaTGFPODNYMko3cEw1WXdsWmJuemY3enhfUQ?oc=5"
     },
     {
      "date": "12-15",
@@ -20710,13 +20704,19 @@
     },
     {
      "date": "12-15",
+     "title": "특징주, 코나아이-지역화폐 테마 상승세에 7.02% ↑",
+     "source": "매일경제 마켓",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84Q3Z0VkhoRUlDMFhtOWItVWZIWWlsRXBrQk1yS3drZHpMbUxuNVNqOF8wZ1hYM1JZLVpISGM5Yl9LQW5laGExcWN3eUQtUXcwN3c?oc=5"
+    },
+    {
+     "date": "12-15",
      "title": "코나아이 주가, 급등세... 어떤 회사길래?",
      "source": "금강일보",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uQ2VNNWJnVkdIUnY4SElPZmxWZ1YtcndlU0ZrUHVpeDYzcVNzQXJNcWZrRE9KNmNFZS1HcUpORTJBaHduQXJ6TWtQSzFNbUtxRDZvT2VjdzdTdlZHR0VaWDdSTlBYLWlHelE?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-15 [종목 브리핑] 코나아이, 2거래일간 35.02% 상승 / 12-15 [특징주] 코나아이 21.75% 급등…한준호 테마주 거론 / 12-15 특징주, 코나아이-지역화폐 테마 상승세에 7.02% ↑",
+    "재료": "12-15 [특징주] 코나아이 21.75% 급등…한준호 테마주 거론 / 12-15 [종목 브리핑] 코나아이, 2거래일간 35.02% 상승 / 12-15 [특징주] 코나아이 22% 급등…이젠 한준호 테마주로 변신?",
     "자금": "외국인 20일 중 9일 순매수, 누적 -204.1억, 당일 -78.5억 · 기관 당일 +69.8억, 누적 +86.8억",
     "위치": "20일선 대비 +54.5%, 거래대금 평소 15.2배, 고가권 마감",
     "up": 30,
@@ -24117,25 +24117,25 @@
     },
     {
      "date": "12-15",
-     "title": "삼성운용 'KODEX 주주환원고배당주', 삼성전자 7.40% 새로 담아",
-     "source": "비즈월드",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91ajRWZ1E3VjkwY2FoN0twNE92T3M0Y19FVkZkeHdIampLbFB6ekViV0lDMVB5R2JxOGMxdlFfR2hDWlpjanZ3TzI3UlFNd0VSMTh4a2wzMGptblNTVnpWXzFvUVMwZWR0Rmc?oc=5"
+     "title": "삼성전자보다 올리브영이 낫다고?…1년 만에 확 뒤집혔다",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lczJGbmgzQ3QwSURNd09IRU9yT0RyYzVlT21MZUg5U3ZiaFJzQzBBZEVfS0xkbjRfX0I2NU5XM1dKelUyNUZtdDBxTTNJdnhSMHhMVzVFNTZtZw?oc=5"
     },
     {
      "date": "12-15",
-     "title": "삼성전자, 한때 시총 1천조 아래로…SK하이닉스도 '수급 공백'",
-     "source": "글로벌이코노믹",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWFg5U0E5dThsTko2bEFXRW1QQ25mNkQwZDlwZ2M2dUdmTS02czFKLUhBYzdaUUpJVXQwVEdLU2luLUh1eVJYYm9VRk8tSTBZaVNxOEtvWEpfTjZuWnNrSVJTcGxuOE5BN2RzN19vd2t3UkpSWXYtUVJ4aXFzUy0yVk8tc1E?oc=5"
+     "title": "\"이래서 대감집 머슴 하라는구나\"…삼성전자 직원의 '2100원 하루'",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01REhPNUl4UUZlM2FYY3VadjlJaENqOW9YcDVGWHB0R3dsSXA1U05jVTQtTXpVVld5X0kySy0wUkg1M1BJV05xUXlVeVVmV1psUHh4TWZtWVBobUU2V2NPcDhXLVkxVXJ5b1MzLWd6YlRjdmlucmZTNdIBeEFVX3lxTE01REhPNUl4UUZlM2FYY3VadjlJaENqOW9YcDVGWHB0R3dsSXA1U05jVTQtTXpVVld5X0kySy0wUkg1M1BJV05xUXlVeVVmV1psUHh4TWZtWVBobUU2V2NPcDhXLVkxVXJ5b1MzLWd6YlRjdmlucmZTNQ?oc=5"
     },
     {
      "date": "12-15",
-     "title": "삼성전자 100주 있으면 연말 배당금 얼마?…세금 떼고 받는 돈 계산해보니",
-     "source": "데일리25",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BeGh3dmZ2b00xbkpNMkVya3MyUTdjY2RxMEZzNklhNUVXU3VkT3dvUi1SSVVoM1RHZnhCNDBaYlVJYncyUHdjS2JHbUZTQTZvYVlnVDJUb1o1M0o3cExiRXJJek13eGxSWW0zb1pn?oc=5"
+     "title": "삼성전자, 2027년형 AI TV 스포츠 모드 8개 종목 확대",
+     "source": "국제뉴스",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyVzBPRngzVkFTV3dWWlppVFBkYTNHbVByNnVrNlhDTzZkVGYwdmR6Q0lERklNZVJqSUc1ek5YeUJyQzdOQ08xZGtSNm0tOTVCTFZEY2JoRGFyQ2s4VGp0a0tTa1ZiZUdCbTV5MmRR?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-15 삼성 준법감시위원회·삼성전자 사업지원실 첫 간담회 / 12-15 삼성전자 “점유율보다 수익”… 스마트폰 물량 줄이고 값 올린다 / 12-15 삼성운용 'KODEX 주주환원고배당주', 삼성전자 7.40% 새로 담아",
+    "재료": "12-15 삼성 준법감시위원회·삼성전자 사업지원실 첫 간담회 / 12-15 삼성전자 “점유율보다 수익”… 스마트폰 물량 줄이고 값 올린다 / 12-15 삼성전자보다 올리브영이 낫다고?…1년 만에 확 뒤집혔다",
     "자금": "외국인 20일 중 7일 순매수, 누적 -20,822.9억, 당일 -7,719.9억 · 기관 당일 +1,587.1억, 누적 +7,771.4억",
     "위치": "20일선 대비 -7.1%, 거래대금 평소 1.1배, 고가 대비 밀린 마감",
     "up": 70,
@@ -24797,9 +24797,9 @@
    "news": [
     {
      "date": "12-15",
-     "title": "용인 SK하이닉스 반도체클러스터 현장 정전…근로자 8명 구조",
-     "source": "연합뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42Tk90UG1iUi1ZTmNHRVpQalF2OXhQWWZ5MjR4X0hrVnZZZEpQX3JhVEY0c0gwLUZwT0draTZ3LXVBSFN5aEkwbko0NHJKbEtsQVd0bFd5X3hVbm_SAWBBVV95cUxQTUdrOUMxSlRuamhJVjNyQUlkTnJ4Y08zSEFXNHpzNUZha3g0Q1FpaGQ0ZDZDeDNaX29YQ1RyUTlDVGxkMFhoMmFJUGJfR1Z2eWRUYk5PODQ0VE9BZ2VMQTU?oc=5"
+     "title": "20조 자사주 매입 끝나는 SK하이닉스…절반은 다시 시장에?",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fOHVPVlBOc2JULWZJVFQtSGZYcFhMbmxCX2VTa2ktMmZEbzNBdURWLXlkblFvVzRxVWZoQkZzenYtaGphNkhHQThQSDJ1ZUNzWDJzejlMZTVuQXdEZnZGMGNhcW9BWVQ40gFuQVVfeXFMTkRVVDhkQkV2YmVIbnBOLW9qZHZRN0V2ZXFJWWRTRE5hak5xMDFaS2pMX2tNUzUxZ2xpckhqajBSamlOdFNISUtwcGpuVmZYUEk2RnZkWnNqd1F3VWp0NDBFZmtxSU5ITW5Rd194YlE?oc=5"
     },
     {
      "date": "12-15",
@@ -24809,25 +24809,25 @@
     },
     {
      "date": "12-15",
-     "title": "20조 자사주 매입 끝나는 SK하이닉스…절반은 다시 시장에?",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fOHVPVlBOc2JULWZJVFQtSGZYcFhMbmxCX2VTa2ktMmZEbzNBdURWLXlkblFvVzRxVWZoQkZzenYtaGphNkhHQThQSDJ1ZUNzWDJzejlMZTVuQXdEZnZGMGNhcW9BWVQ40gFuQVVfeXFMTkRVVDhkQkV2YmVIbnBOLW9qZHZRN0V2ZXFJWWRTRE5hak5xMDFaS2pMX2tNUzUxZ2xpckhqajBSamlOdFNISUtwcGpuVmZYUEk2RnZkWnNqd1F3VWp0NDBFZmtxSU5ITW5Rd194YlE?oc=5"
-    },
-    {
-     "date": "12-15",
-     "title": "SK하이닉스 용인 팹 4500억 규모 CCSS, 국내 4사가 싹쓸이",
-     "source": "디일렉",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1US0tzSkZsSWlrSzBuZUx5b0UtRXNOY3BHMEpoeTd1X2d1SE9GaDBxS0wxNno5MzktNG9QLUFoeFhGTTZyUjFyRklLYVQwZ2xVWXJCallZcjA1MVJmOFQ4QU9YalktQQ?oc=5"
+     "title": "용인 SK하이닉스 반도체클러스터 현장 정전…근로자 8명 구조",
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42Tk90UG1iUi1ZTmNHRVpQalF2OXhQWWZ5MjR4X0hrVnZZZEpQX3JhVEY0c0gwLUZwT0draTZ3LXVBSFN5aEkwbko0NHJKbEtsQVd0bFd5X3hVbm_SAWBBVV95cUxQTUdrOUMxSlRuamhJVjNyQUlkTnJ4Y08zSEFXNHpzNUZha3g0Q1FpaGQ0ZDZDeDNaX29YQ1RyUTlDVGxkMFhoMmFJUGJfR1Z2eWRUYk5PODQ0VE9BZ2VMQTU?oc=5"
     },
     {
      "date": "12-15",
      "title": "SK하이닉스 반도체클러스터 건설 현장 정전…11시간만에 복구",
      "source": "연합뉴스TV",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzay1oQ3Q0VUk2Z2lyd3N0alBoM21oQ1RYS1BTWUNpS0RpVzEtQlJDV0I4UjVlcTN0SU53dUlJa21tUXhObktMV2otSW0tWDNIN1JIYkM4OFdWTGxReDBUb2RaSlBaS00?oc=5"
+    },
+    {
+     "date": "12-15",
+     "title": "SK하이닉스 용인 팹 4500억 규모 CCSS, 국내 4사가 싹쓸이",
+     "source": "디일렉",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1US0tzSkZsSWlrSzBuZUx5b0UtRXNOY3BHMEpoeTd1X2d1SE9GaDBxS0wxNno5MzktNG9QLUFoeFhGTTZyUjFyRklLYVQwZ2xVWXJCallZcjA1MVJmOFQ4QU9YalktQQ?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-15 용인 SK하이닉스 반도체클러스터 현장 정전…근로자 8명 구조 / 12-15 [단독] 용인 SK하이닉스 반도체 팹 건설 현장서 정전… “원인 파악 중” / 12-15 20조 자사주 매입 끝나는 SK하이닉스…절반은 다시 시장에?",
+    "재료": "12-15 20조 자사주 매입 끝나는 SK하이닉스…절반은 다시 시장에? / 12-15 [단독] 용인 SK하이닉스 반도체 팹 건설 현장서 정전… “원인 파악 중” / 12-15 용인 SK하이닉스 반도체클러스터 현장 정전…근로자 8명 구조",
     "자금": "외국인 20일 중 6일 순매수, 누적 -30,140.7억, 당일 -8,451.7억 · 기관 당일 -2,111.2억, 누적 -44,748.7억",
     "위치": "20일선 대비 -2.8%, 거래대금 평소 0.9배, 고가 대비 밀린 마감",
     "up": 70,
