@@ -249,30 +249,32 @@ const io = new IntersectionObserver(es => es.forEach(e => {
     el.innerHTML = '<div class="empty" style="padding:70px 0;font-size:12px">차트 불러오는 중…</div>';
     loadLiteChart(s).then(ok => {
       if (ok) { el.innerHTML = ""; drawChart(el, s); }
-      else el.outerHTML = sparkSvg(s.spark) + '<div class="legend"><span>최근 20일 종가 (일봉 차트를 못 불러왔어요)</span></div>';
+      else el.outerHTML = sparkSvg(s.spark) + '<div class="legend"><span>최근 20일 종가 (거래가 적어 일봉 차트는 생략)</span></div>';
     });
   }
 }), {rootMargin: "300px"});
+const SHARDS = {};
+function loadShard(k){
+  return SHARDS[k] ||= fetch(`data/charts/${k}.json?t=${(DATA?.generated_at || "").slice(0, 10)}`)
+    .then(r => r.ok ? r.json() : null).catch(() => null);
+}
 async function loadLiteChart(s){
-  // 직접 추가한 종목은 네이버 일봉을 바로 불러온다 (뉴스와 같은 중계 서버 사용)
+  // 직접 추가한 종목: 장 마감 때 저장한 일봉(끝자리별 파일) + 장중이면 오늘 봉을 붙인다
   return s._chartP ||= (async () => {
-    const url = `https://fchart.stock.naver.com/sise.nhn?symbol=${s.ticker}&timeframe=day&count=61&requestType=0`;
-    for (const p of PROXIES){
-      const ac = new AbortController(), tm = setTimeout(() => ac.abort(), 8000);
-      try {
-        const r = await fetch(p(url), {signal: ac.signal}); clearTimeout(tm);
-        if (!r.ok) continue;
-        const t = await r.text();
-        const rows = [...t.matchAll(/data="(\d{8})\|(\d+)\|(\d+)\|(\d+)\|(\d+)\|(\d+)"/g)].map(m => ({
-          t: `${m[1].slice(0,4)}-${m[1].slice(4,6)}-${m[1].slice(6)}`, o: +m[2] || +m[5], h: +m[3], l: +m[4], c: +m[5], v: +m[6] * +m[5]}))
-          .filter(r => r.c > 0 && r.h > 0 && r.l > 0);
-        if (rows.length >= 5) { s.chart = rows; return true; }
-      } catch(e) { clearTimeout(tm); }
+    const sh = await loadShard(s.ticker.slice(-1));
+    const bars = sh?.s?.[s.ticker]; if (!bars) return false;
+    const fmt = d => `${d.slice(0,4)}-${d.slice(4,6)}-${d.slice(6)}`;
+    const rows = [];
+    sh.days.forEach((d, k) => { const b = bars[k]; if (b) rows.push({t: fmt(d), o: b[0], h: b[1], l: b[2], c: b[3], v: b[4] * 1e8}); });
+    const u = UNI?.stocks?.[s.ticker], ud = UNI?.date;
+    if (u?.ohl && ud && ud > sh.days.at(-1) && u.c > 0) {
+      const [o, h, l] = u.ohl;
+      rows.push({t: fmt(ud), o: o || u.c, h: Math.max(h || u.c, u.c), l: Math.min(l || u.c, u.c), c: u.c, v: (u.v || 0) * 1e8});
     }
-    return false;
+    if (rows.length < 5) return false;
+    s.chart = rows; return true;
   })();
 }
-
 /* ── 카드 ───────────────────────────────── */
 function chips(label, checks){
   return `<div class="chips"><span class="lbl">${label}</span>` +
@@ -540,7 +542,7 @@ async function doRefresh(){
   busy = true; setPtr(48, "<i></i>새로고침 중…", true);
   const b = $("#rld"); b.disabled = true; b.textContent = "불러오는 중…";
   const ok = await loadData();
-  BT = null; UNI = null;
+  BT = null; UNI = null; for (const k in SHARDS) delete SHARDS[k];
   if (ok) render();
   setPtr(48, ok ? "업데이트 완료" : "불러오지 못했어요", true);
   b.disabled = false; b.textContent = "↻ 새로고침";
