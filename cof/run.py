@@ -5,7 +5,7 @@ import time
 from datetime import datetime
 
 from . import config as C
-from . import backtest, data, engine, news, scenario, scorecard, universe
+from . import backtest, charts, data, engine, news, scenario, scorecard, universe
 from .data import KST, log
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "docs", "data")
@@ -138,6 +138,13 @@ def main():
         universe.build(panel, ind, secs, day, OUT, live)
     except Exception as e:
         log("universe", f"전 종목 요약 실패: {e}")
+
+    # 전 종목 일봉: 장 마감 분석 때만 (장중에는 화면이 오늘 봉을 붙인다)
+    if not live:
+        try:
+            charts.build(panel, ind, OUT)
+        except Exception as e:
+            log("charts", f"일봉 저장 실패: {e}")
 
     # 매일 채점: 전 거래일 신호 → 오늘 종가 (실패해도 오늘 결과에는 영향 없음)
     try:
