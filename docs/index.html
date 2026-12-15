@@ -240,7 +240,38 @@ function flowSvg(s){
   return `<div class="flow"><div class="fl"><span>외국인+기관 순매수 ${f.length}일</span><span>누적 <b style="color:${sum>=0?"var(--red)":"var(--blue)"}">${sum>=0?"+":""}${sum.toLocaleString("ko-KR",{maximumFractionDigits:0})}억</b> · 당일 ${v.at(-1)>=0?"+":""}${v.at(-1).toFixed(0)}억</span></div>
   <svg viewBox="0 0 200 34" preserveAspectRatio="none"><line x1="0" x2="200" y1="17" y2="17" stroke="var(--line)" stroke-width="0.5"/>${bars}</svg></div>`;
 }
-const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ drawChart(e.target, DATA.stocks[+e.target.dataset.i]); io.unobserve(e.target); } }), {rootMargin: "300px"});
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  io.unobserve(e.target);
+  const el = e.target, s = DATA.stocks[+el.dataset.i];
+  if ((s.chart||[]).length) return drawChart(el, s);
+  if (s.lite) {
+    el.innerHTML = '<div class="empty" style="padding:70px 0;font-size:12px">차트 불러오는 중…</div>';
+    loadLiteChart(s).then(ok => {
+      if (ok) { el.innerHTML = ""; drawChart(el, s); }
+      else el.outerHTML = sparkSvg(s.spark) + '<div class="legend"><span>최근 20일 종가 (일봉 차트를 못 불러왔어요)</span></div>';
+    });
+  }
+}), {rootMargin: "300px"});
+async function loadLiteChart(s){
+  // 직접 추가한 종목은 네이버 일봉을 바로 불러온다 (뉴스와 같은 중계 서버 사용)
+  return s._chartP ||= (async () => {
+    const url = `https://fchart.stock.naver.com/sise.nhn?symbol=${s.ticker}&timeframe=day&count=61&requestType=0`;
+    for (const p of PROXIES){
+      const ac = new AbortController(), tm = setTimeout(() => ac.abort(), 8000);
+      try {
+        const r = await fetch(p(url), {signal: ac.signal}); clearTimeout(tm);
+        if (!r.ok) continue;
+        const t = await r.text();
+        const rows = [...t.matchAll(/data="(\d{8})\|(\d+)\|(\d+)\|(\d+)\|(\d+)\|(\d+)"/g)].map(m => ({
+          t: `${m[1].slice(0,4)}-${m[1].slice(4,6)}-${m[1].slice(6)}`, o: +m[2] || +m[5], h: +m[3], l: +m[4], c: +m[5], v: +m[6] * +m[5]}))
+          .filter(r => r.c > 0 && r.h > 0 && r.l > 0);
+        if (rows.length >= 5) { s.chart = rows; return true; }
+      } catch(e) { clearTimeout(tm); }
+    }
+    return false;
+  })();
+}
 
 /* ── 카드 ───────────────────────────────── */
 function chips(label, checks){
@@ -262,6 +293,7 @@ function scenario(s){
   <div class="sum">${esc(c.summary)}${c.ai?"":" (규칙 기반)"}</div>`;
 }
 function card(s, rank){
+  if (s.lite) s.scenario = liteScenario(s);
   const i = DATA.stocks.indexOf(s), dn = (s.chg||0) < 0, up = s.scenario?.up;
   return `<div class="card${SEL.has(s.ticker) && EDIT && TAB === "관심" ? " sel" : ""}" id="c${i}">
     <div class="top"><div>
@@ -273,9 +305,8 @@ function card(s, rank){
     </div><div class="px"><div class="chg ${dn?'dn':''}">${dn?"":"+"}${(s.chg||0).toFixed(1)}%</div>
       <div class="price">${s.close ? Math.round(s.close).toLocaleString("ko-KR")+"원" : ""}</div></div></div>
     <div class="nums"><span>거래대금 <b>${eok(s.value)}</b> x${(s.turnover_x||0).toFixed(1)}</span><span>20일선 <b>${(s.disparity>=0?"+":"")+(s.disparity||0).toFixed(1)}%</b></span></div>
-    ${(s.chart||[]).length ? `<div class="chart" data-i="${i}"></div>
-    <div class="legend"><span><i style="background:var(--ma5)"></i>5일선</span><span><i style="background:var(--ma20)"></i>20일선</span><span>아래 막대: 거래대금</span></div>` : ""}
-    ${s.lite ? liteHtml(s) : ""}
+    ${(s.chart||[]).length || s.lite ? `<div class="chart" data-i="${i}"></div>
+    <div class="legend"><span><i style="background:var(--ma5)"></i>5일선</span><span><i style="background:var(--ma20)"></i>20일선</span><span>아래 막대: 거래대금</span>${s.lite ? liteLink(s) : ""}</div>` : ""}
     ${flowSvg(s)}
     ${s.scalp_checks ? chips("단타 "+s.scalp_score+"/5", s.scalp_checks) : ""}
     ${s.swing_checks ? chips("스윙 "+s.swing_score+"/4", s.swing_checks) : ""}
@@ -317,9 +348,27 @@ function sparkSvg(sp){
   const col = sp.at(-1) >= sp[0] ? "var(--red)" : "var(--blue)";
   return `<svg class="spark" viewBox="0 0 200 56" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>`;
 }
-function liteHtml(s){
-  return `${sparkSvg(s.spark)}<div class="legend"><span>최근 ${(s.spark||[]).length}일 종가</span><a class="lnk" href="https://m.stock.naver.com/domestic/stock/${esc(s.ticker)}/total" target="_blank" rel="noopener">자세한 차트 보기 ›</a></div>
-    <div class="flow"><div class="fl"><span>외국인+기관 순매수 20일</span><span>누적 <b style="color:${s.fcum>=0?"var(--red)":"var(--blue)"}">${s.fcum>=0?"+":""}${(s.fcum||0).toLocaleString("ko-KR")}억</b> · 당일 ${s.ftoday>=0?"+":""}${s.ftoday||0}억</span></div></div>`;
+function liteLink(s){
+  return `<a class="lnk" style="margin-left:auto" href="https://m.stock.naver.com/domestic/stock/${esc(s.ticker)}/total" target="_blank" rel="noopener">네이버 ›</a>`;
+}
+const SCALP_KEYS = ["Turnover", "등락률", "고가권 마감", "당일+전일 수급", "테마 동반"], SWING_KEYS = ["순매수일", "누적 양수", "정배열", "이격"];
+function liteScenario(s){
+  // 서버의 규칙 기반 시나리오(scenario.rule_based)와 같은 문장 (AI 분석은 서버에서 고른 종목만)
+  const fl = s.fl; if (!fl) return null;
+  const ek = v => `${v >= 0 ? "+" : ""}${(v || 0).toLocaleString("ko-KR", {minimumFractionDigits: 1, maximumFractionDigits: 1})}억`;
+  const up = Math.max(s.scores["단타"], s.scores["스윙"]);
+  return {
+    "재료": (s.news || []).slice(0, 3).map(n => `${n.date} ${n.title}`).join(" / ") || "직접 재료 기사 없음 (뉴스 ↻로 불러오면 반영돼요)",
+    "자금": `외국인 ${fl[0]}일 중 ${fl[1]}일 순매수, 누적 ${ek(fl[2])}, 당일 ${ek(fl[3])} · 기관 당일 ${ek(fl[4])}, 누적 ${ek(fl[5])}`,
+    "위치": `20일선 대비 ${s.disparity >= 0 ? "+" : ""}${(s.disparity || 0).toFixed(1)}%, 거래대금 평소 ${(s.turnover_x || 0).toFixed(1)}배, ${s.clv >= 0.6 ? "고가권 마감" : "고가 대비 밀린 마감"}`,
+    up, down: 100 - up,
+    up_scenario: ["거래대금 증가와 함께 상승 흐름 유지", `60일 고가 ${Math.round(s.high60 || 0).toLocaleString("ko-KR")}원 재도전 가능성`],
+    up_invalid: "외국인·기관 매도 전환 시 무효",
+    down_scenario: ["재료 효과 소멸 시 차익 매물", `20일선 ${Math.round(s.ma20 || 0).toLocaleString("ko-KR")}원까지 되돌림 가능성`],
+    down_confirm: "외국인·기관 동반 매도 시 하락 시나리오 확정",
+    summary: "상승 점수는 단타·스윙 기준 중 높은 쪽이에요. 과거 120거래일 검증으로 정한 규칙 점수이며 확률이 아닙니다.",
+    ai: false,
+  };
 }
 function watchItem(t){
   const full = (DATA.watch || []).find(w => w.ticker === t) || DATA.stocks.find(x => x.ticker === t);
@@ -328,6 +377,15 @@ function watchItem(t){
   const s = {ticker: t, name: u.n, market: u.m, sector: u.sec, close: u.c, chg: u.g, value: u.v * 1e8, turnover_x: u.tx,
     disparity: u.d, scores: {"단타": u.s[0], "스윙": u.s[1]}, passed: u.p || "미통과", type: "관심", lite: true,
     spark: u.sp, fcum: u.f, ftoday: u.ft, news: []};
+  if (u.k) {
+    s.scalp_checks = Object.fromEntries(SCALP_KEYS.map((k, n) => [k, u.k[n] === "1"]));
+    s.swing_checks = Object.fromEntries(SWING_KEYS.map((k, n) => [k, u.k[5 + n] === "1"]));
+    s.scalp_score = Object.values(s.scalp_checks).filter(Boolean).length;
+    s.swing_score = Object.values(s.swing_checks).filter(Boolean).length;
+  }
+  if (u.x) [s.ma20, s.high60, s.clv] = u.x;
+  if (u.fl) s.fl = u.fl;
+  if (u.fs?.length) s.flow_series = u.fs.map(v => ({t: "", f: v, i: 0}));
   DATA.stocks.push(s);
   return s;
 }
