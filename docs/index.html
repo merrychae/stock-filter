@@ -261,7 +261,7 @@ function loadShard(k){
 async function loadLiteChart(s){
   // 직접 추가한 종목: 장 마감 때 저장한 일봉(끝자리별 파일) + 장중이면 오늘 봉을 붙인다
   return s._chartP ||= (async () => {
-    const sh = await loadShard(s.ticker.slice(-1));
+    const sh = await loadShard([...s.ticker].reduce((a, ch) => a + ch.charCodeAt(0), 0) % 16);  // 서버 charts.shard_of와 같은 계산
     const bars = sh?.s?.[s.ticker]; if (!bars) return false;
     const fmt = d => `${d.slice(0,4)}-${d.slice(4,6)}-${d.slice(6)}`;
     const rows = [];
