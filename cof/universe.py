@@ -26,9 +26,14 @@ def build(panel, ind, secs, day, out_dir, live=False):
     names = data.names([j["ticker"] for j in judged])
     close = panel["close"]
 
+    both = (fmat.reindex(columns=ind.index).fillna(0) + imat.reindex(columns=ind.index).fillna(0)) / 1e8
+    bits = lambda d: "".join("1" if v else "0" for v in d.values())
+    e1 = lambda x: round((x or 0) / 1e8, 1)
+
     rows = {}
     for j in judged:
         t = j["ticker"]
+        fl = j["flow"]
         sp = pd.to_numeric(close[t].iloc[-20:], errors="coerce").dropna() if t in close.columns else []
         rows[t] = {
             "n": names.get(t, t), "m": j["market"], "sec": j["sector"],
@@ -38,6 +43,12 @@ def build(panel, ind, secs, day, out_dir, live=False):
             "p": "" if j["type"] == "미통과" else j["type"],
             "f": round(j["flow"]["both_cum"] / 1e8), "ft": round(j["flow"]["both_today"] / 1e8),
             "sp": [round(float(x)) for x in sp],
+            # 관심 카드에서 차트 아래 수급 막대·조건 칩·예상 시나리오를 그리기 위한 값
+            "k": bits(j["scalp_checks"]) + bits(j["swing_checks"]),
+            "x": [round(j["ma20"] or 0), round(j["high60"] or 0), round(j["clv"] or 0, 2)],
+            "fl": [fl["days"], fl["foreign_buy_days"], e1(fl["foreign_cum"]), e1(fl["foreign_today"]),
+                   e1(fl["inst_today"]), e1(fl["inst_cum"])],
+            "fs": [round(float(v)) for v in both[t]] if t in both.columns else [],
         }
     out = {"date": day, "live": live, "stocks": rows}
     with open(os.path.join(out_dir, "universe.json"), "w", encoding="utf-8") as f:
