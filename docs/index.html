@@ -244,6 +244,10 @@ const io = new IntersectionObserver(es => es.forEach(e => {
   if (!e.isIntersecting) return;
   io.unobserve(e.target);
   const el = e.target, s = DATA.stocks[+el.dataset.i];
+  if (s.reload && !s._re) {  // 3일 전 종목: 최신 일봉으로 바꿔서 그림 (못 받으면 그날 차트)
+    s._re = true; const old = s.chart; s.chart = null;
+    return loadLiteChart(s).then(ok => { if (!ok) s.chart = old; drawChart(el, s); });
+  }
   if ((s.chart||[]).length) return drawChart(el, s);
   if (s.lite) {
     el.innerHTML = '<div class="empty" style="padding:70px 0;font-size:12px">차트 불러오는 중…</div>';
@@ -296,16 +300,18 @@ function scenario(s){
 }
 function card(s, rank){
   if (s.lite) s.scenario = liteScenario(s);
-  const i = DATA.stocks.indexOf(s), dn = (s.chg||0) < 0, up = s.scenario?.up;
+  const i = DATA.stocks.indexOf(s), up = s.scenario?.up;
+  const chgV = s.s3 ? s.s3.r : (s.chg || 0), priceV = s.s3 ? s.s3.c1 : s.close, dn = chgV < 0;
   return `<div class="card${SEL.has(s.ticker) && EDIT && TAB === "관심" ? " sel" : ""}" id="c${i}">
     <div class="top"><div>
       <div class="name">${EDIT && TAB === "관심" ? `<input type="checkbox" class="wsel" data-t="${esc(s.ticker)}" ${SEL.has(s.ticker) ? "checked" : ""}>` : ""}<span class="rk">${rank}</span>${esc(s.name)}</div>
-      ${s.scores ? `<div class="ups">단타 기준 <b>${s.scores["단타"]}</b> · 스윙 기준 <b>${s.scores["스윙"]}</b> / 70</div>${s.passed ? `<div class="code">오늘 필터: ${s.passed === "미통과" ? "통과 못 함" : esc(s.passed) + " 통과"}</div>` : ""}`
+      ${s.s3 ? `<div class="ups">${+s.s3.date.slice(4,6)}.${+s.s3.date.slice(6)} 스윙 점수 <b>${s.s3.up}</b> / 70 · 그날 종가 ${s.s3.c0.toLocaleString("ko-KR")}원</div>`
+        : s.scores ? `<div class="ups">단타 기준 <b>${s.scores["단타"]}</b> · 스윙 기준 <b>${s.scores["스윙"]}</b> / 70</div>${s.passed ? `<div class="code">오늘 필터: ${s.passed === "미통과" ? "통과 못 함" : esc(s.passed) + " 통과"}</div>` : ""}`
         : up != null ? `<div class="ups">상승 점수 <b>${up}</b> / 70</div>` : ""}
       <div class="code">${esc(s.ticker)} ${esc(s.market)} · ${esc(s.sector||"업종 미분류")}</div>
       ${s.type==="단타+스윙"?'<span class="badge">단타+스윙</span>':""}
-    </div><div class="px"><div class="chg ${dn?'dn':''}">${dn?"":"+"}${(s.chg||0).toFixed(1)}%</div>
-      <div class="price">${s.close ? Math.round(s.close).toLocaleString("ko-KR")+"원" : ""}</div></div></div>
+    </div><div class="px"><div class="chg ${dn?'dn':''}">${dn?"":"+"}${chgV.toFixed(1)}%</div>
+      <div class="price">${priceV ? Math.round(priceV).toLocaleString("ko-KR")+"원" : ""}</div>${s.s3 ? `<div class="code">3일 전 대비</div>` : ""}</div></div>
     <div class="nums"><span>거래대금 <b>${eok(s.value)}</b> x${(s.turnover_x||0).toFixed(1)}</span><span>20일선 <b>${(s.disparity>=0?"+":"")+(s.disparity||0).toFixed(1)}%</b></span></div>
     ${(s.chart||[]).length || s.lite ? `<div class="chart" data-i="${i}"></div>
     <div class="legend"><span><i style="background:var(--ma5)"></i>5일선</span><span><i style="background:var(--ma20)"></i>20일선</span><span>아래 막대: 거래대금</span>${s.lite ? liteLink(s) : ""}</div>` : ""}
@@ -325,27 +331,57 @@ function render(){
   if(!DATA) return;
   $("#crit").textContent = TAB === "관심" ? "필터 통과와 상관없이 점수를 계산하는 내 종목이에요." : (DATA.criteria?.[TAB] || "");
   if (TAB === "관심") return renderWatch();
+  if (TAB === "스윙" && SW_MODE === "3d") return renderSwing3();
   const up = s => s.scores?.[TAB] ?? s.scenario?.up ?? 0;  // 단타 탭은 단타 기준, 스윙 탭은 스윙 기준
   const list = DATA.stocks.filter(s => s.type.includes(TAB)).sort((a,b) => up(b) - up(a) || (b.value||0) - (a.value||0));
-  $("#list").innerHTML = (TAB === "스윙" ? swing3Card() : "") + (list.length ? list.map((s,k) => card(s, k+1)).join("") : `<div class="empty">${TAB === "관심" ? "관심 종목 데이터가 아직 없어요. 다음 분석부터 표시돼요." : `오늘은 ${TAB} 조건을 통과한 종목이 없어요.`}</div>`);
+  $("#list").innerHTML = (TAB === "스윙" ? swModeBar() : "") + (list.length ? list.map((s,k) => card(s, k+1)).join("") : `<div class="empty">${TAB === "관심" ? "관심 종목 데이터가 아직 없어요. 다음 분석부터 표시돼요." : `오늘은 ${TAB} 조건을 통과한 종목이 없어요.`}</div>`);
   document.querySelectorAll(".chart").forEach(el => io.observe(el));
-  if (TAB === "스윙" && S3 === null) loadSwing3();
+  if (TAB === "스윙") bindSwMode();
 }
 /* ── 스윙: 3거래일 전 신호가 지금까지 어땠는지 ───────── */
-let S3 = null;
+let S3 = null, S3P = null, S3LIST = null, SW_MODE = "3d";
 function loadSwing3(){
-  S3 = false;
-  fetch("data/swing3.json?t=" + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null)
-    .then(d => { S3 = d || false; if (d && TAB === "스윙") { const el = $("#s3"); if (el) el.outerHTML = swing3Card(); } });
+  return S3P ||= fetch("data/swing3.json?t=" + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null).then(d => (S3 = d));
+}
+function swModeBar(){
+  const b = (m, t) => `<button data-m="${m}" class="${SW_MODE === m ? "on" : ""}">${t}</button>`;
+  return `<div class="hz" id="swmode">${b("3d", "3일 전 신호")}${b("now", "오늘 신호")}</div>`;
+}
+function bindSwMode(){
+  document.querySelectorAll("#swmode button").forEach(x => x.onclick = () => { SW_MODE = x.dataset.m; render(); });
+}
+async function swing3List(){
+  // 3거래일 전 장 마감에 스윙으로 뽑힌 종목 (그날 점수 그대로) + 지금 가격
+  if (S3LIST) return S3LIST;
+  const meta = await loadSwing3();
+  if (!meta) return S3LIST = [];
+  const d = await fetch(`data/${meta.signal_date}.json?t=${meta.date}`).then(r => r.ok ? r.json() : null).catch(() => null);
+  const list = [];
+  for (const it of meta.items) {
+    const s = (d?.stocks || []).find(x => x.ticker === it.ticker); if (!s) continue;
+    s.type = "S3"; s.reload = true;
+    s.s3 = {date: meta.signal_date, now: meta.date, live: meta.live, up: it.up, c0: it.c0, c1: it.c1, r: it.r};
+    DATA.stocks.push(s); list.push(s);
+  }
+  return S3LIST = list;
+}
+async function renderSwing3(){
+  $("#list").innerHTML = swModeBar() + '<div class="empty">3일 전 스윙 종목 불러오는 중…</div>';
+  bindSwMode();
+  const list = await swing3List();
+  if (TAB !== "스윙" || SW_MODE !== "3d") return;
+  list.sort((a,b) => b.s3.up - a.s3.up || b.s3.r - a.s3.r);
+  $("#list").innerHTML = swModeBar() + swing3Card() + (list.length ? list.map((s,k) => card(s, k+1)).join("")
+    : '<div class="empty">3일 전 스윙 신호가 아직 없어요.<br>다음 분석 뒤에 표시돼요.</div>');
+  bindSwMode();
+  document.querySelectorAll(".chart").forEach(el => io.observe(el));
 }
 function swing3Card(){
-  if (!S3) return '<div id="s3"></div>';
+  if (!S3) return "";
   const md = d => `${+d.slice(4,6)}.${+d.slice(6)}`;
-  const rows = S3.items.map(x => `<div class="sig"><span class="l">${esc(x.name)} <small style="color:var(--sub)">${x.up}점 · ${x.c0.toLocaleString("ko-KR")}→${x.c1.toLocaleString("ko-KR")}원</small></span><span class="r">${pct(x.r)}</span></div>`).join("");
-  return `<div class="card bt" id="s3"><h3>3일 전 스윙 신호 → 지금</h3>
-    <div class="note">${md(S3.signal_date)} 장 마감에 스윙으로 뽑힌 ${S3.items.length}종목을 그날 종가에 샀다면 ${md(S3.date)} ${S3.live ? "현재가(장중)" : "종가"}까지 어땠는지예요. 같은 기간 시장 평균 ${pct(S3.bench)}.</div>
-    ${scTable(S3.groups)}
-    <details style="margin-top:10px"><summary class="note" style="margin:0">종목별 결과 보기 (그때 점수 높은 순)</summary>${rows}</details></div>`;
+  return `<div class="card bt" id="s3"><h3>${md(S3.signal_date)} 스윙 신호 → ${md(S3.date)}${S3.live ? " 현재" : " 종가"}</h3>
+    <div class="note">3거래일 전 장 마감에 스윙으로 뽑힌 ${S3.items.length}종목이에요. 점수는 그날 점수, 수익률은 그날 종가 대비예요. 같은 기간 시장 평균 ${pct(S3.bench)}.</div>
+    ${scTable(S3.groups)}</div>`;
 }
 /* ── 관심 종목: 이 기기에 저장, 검색해서 추가 · 선택해서 삭제 ───────── */
 const WKEY = "merry.watch.v1";
@@ -524,6 +560,7 @@ async function loadData(){
   try {
     const r = await fetch("data/latest.json?t=" + Date.now()); if (!r.ok) throw 0;
     const d = await r.json(); d.stocks = d.stocks.concat(d.watch || []); DATA = d;
+    S3 = null; S3P = null; S3LIST = null;  // 3일 전 스윙 목록도 새 데이터 기준으로 다시
     const dt = d.date.replace(/(\d{4})(\d{2})(\d{2})/, "$1.$2.$3");
     const gen = (d.generated_at || "").slice(5).replace("-", ".");
     $("#meta").innerHTML = (d.live
@@ -559,7 +596,7 @@ async function doRefresh(){
   busy = true; setPtr(48, "<i></i>새로고침 중…", true);
   const b = $("#rld"); b.disabled = true; b.textContent = "불러오는 중…";
   const ok = await loadData();
-  BT = null; UNI = null; S3 = null; for (const k in SHARDS) delete SHARDS[k];
+  BT = null; UNI = null; S3 = null; S3P = null; S3LIST = null; for (const k in SHARDS) delete SHARDS[k];
   if (ok) render();
   setPtr(48, ok ? "업데이트 완료" : "불러오지 못했어요", true);
   b.disabled = false; b.textContent = "↻ 새로고침";
