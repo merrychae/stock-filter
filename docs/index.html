@@ -368,8 +368,9 @@ async function past3List(tab){
   const st = L3[tab + MODE[tab]] ||= {};
   if (st.list) return st.list;
   const meta = await loadPast3(tab);
-  if (!meta) return st.list = [];
+  if (!meta) { st.p = null; return []; }  // 아직 파일이 없으면 기억하지 않고 다음에 다시 받기
   const d = await fetch(`data/${meta.signal_date}.json?t=${meta.date}`).then(r => r.ok ? r.json() : null).catch(() => null);
+  if (!d?.stocks) { st.p = null; return []; }
   const list = [];
   for (const it of meta.items) {
     const s = (d?.stocks || []).find(x => x.ticker === it.ticker); if (!s) continue;
@@ -435,6 +436,7 @@ async function renderFlows(){
     if (TAB !== "수급" || FMODE !== mode) return;
   }
   FLW = FCACHE[mode];
+  if (!FLW.sectors.length) delete FCACHE[mode];  // 비어 있으면 다음에 다시 받기
   const mine = new Set(myWatch());
   const gen = (FLW.generated_at || "").slice(11);
   const dayLbl = FLW.live ? "전일" : mode === "0" ? "오늘" : "당일";
