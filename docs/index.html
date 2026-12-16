@@ -113,7 +113,7 @@ table.bt tr.tot td{font-weight:700}
 .frow{display:grid;grid-template-columns:1fr auto auto 30px;gap:10px;align-items:center;font-size:13px;padding:9px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
 .frow:last-child{border-bottom:0}
 .frow .nm{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:inherit;text-decoration:none}
-.frow .nm small{color:var(--sub)}
+.frow .nm small{color:var(--sub);display:block;font-size:11px;margin-top:1px}
 .frow .f5{font-size:12px;text-align:right;min-width:72px}
 .wadd{border:1px solid var(--line);background:var(--muted);color:var(--ink);border-radius:8px;padding:4px 0;font:inherit;font-size:13px;font-weight:700}
 .wadd.on{color:var(--green);border-color:var(--chipline)}
@@ -402,7 +402,7 @@ function render(){
   if (TAB === "검증") return renderBT();
   if(!DATA) return;
   $("#crit").textContent = TAB === "관심" ? "필터 통과와 상관없이 점수를 계산하는 내 종목이에요."
-    : TAB === "수급" ? "평소보다 돈이 많이 몰린 업종 순 · 종목은 외국인+기관 최근 5일 순매수 순"
+    : TAB === "수급" ? "외국인+기관 순매수가 많은 업종 순 · 종목도 순매수 순"
     : (DATA.criteria?.[TAB] || "");
   if (TAB === "수급") return renderFlows();
   if (TAB === "관심") return renderWatch();
@@ -478,8 +478,8 @@ function flowsFromUni(U){
     const val = js.reduce((a, j) => a + j.v, 0), base = js.reduce((a, j) => a + j.base, 0);
     return {sector: sec, n: js.length, value: val, extra: Math.round(val - base), x: base ? val / base : null,
       chg: js.reduce((a, j) => a + j.g * j.v, 0) / val, f5: js.reduce((a, j) => a + j.f5, 0), ft: js.reduce((a, j) => a + (j.ft || 0), 0),
-      stocks: js.sort((a, b) => b.f5 - a.f5).slice(0, 5).map(j => ({t: j.t, n: j.n, c: j.c, g: j.g, v: j.v, x: j.tx || null, f5: j.f5, ft: j.ft}))};
-  }).sort((a, b) => b.extra - a.extra).slice(0, 8);
+      stocks: js.sort((a, b) => (b.ft || 0) - (a.ft || 0)).slice(0, 5).map(j => ({t: j.t, n: j.n, c: j.c, g: j.g, v: j.v, f5: j.f5, ft: j.ft || 0}))};
+  }).sort((a, b) => b.ft - a.ft).slice(0, 8);
   return {date: U.date, live: U.live, generated_at: "", sectors: out};
 }
 const FCACHE = {};
@@ -502,20 +502,18 @@ async function renderFlows(){
   FLW = FCACHE[mode];
   if (!FLW.sectors.length) delete FCACHE[mode];  // 비어 있으면 다음에 다시 받기
   const mine = new Set(myWatch());
-  const gen = (FLW.generated_at || "").slice(11);
-  const dayLbl = FLW.live ? "전일" : mode === "0" ? "오늘" : "당일";
-  $("#list").innerHTML = fModeBar() + (FLW.sectors.length ? `<div class="note" style="margin:0 4px 10px;font-size:12px;color:var(--sub)">${FLW.live ? `<b style="color:var(--red)">● 장중</b> ${esc(gen)} 기준 · 외국인+기관은 전일까지` : `${esc(FLW.date.replace(/(\d{4})(\d{2})(\d{2})/, "$1.$2.$3"))} 종가 기준 · 외국인+기관 그날까지`}</div>` : "")
+  const fd = (FLW.flow_date || FLW.date || "").replace(/(\d{4})(\d{2})(\d{2})/, "$2.$3").replace(/^0/, "");
+  $("#list").innerHTML = fModeBar() + (FLW.sectors.length ? `<div class="note" style="margin:0 4px 10px;font-size:12px;color:var(--sub)">외국인+기관 <b>${esc(fd)}</b> 순매수 기준${FLW.live ? " (장중에는 전일 확정분)" : ""}</div>` : "")
     + (FLW.sectors.map((r, k) => `<div class="card">
       <div class="top"><div style="min-width:0">
         <div class="name"><span class="rk">${k + 1}</span>${esc(r.sector)}</div>
-        <div class="code">${r.n}종목 · 거래대금 ${won(r.value)}${r.x ? ` (평소의 ${r.x.toFixed(1)}배)` : ""}</div>
-        <div class="code">외국인+기관 5일 <b class="${r.f5 >= 0 ? "pos" : "neg"}">${sgn(r.f5)}</b> · ${dayLbl} ${sgn(r.ft)}</div>
-      </div><div class="px"><div class="chg ${r.extra < 0 ? "dn" : ""}">${sgn(r.extra)}</div><div class="code">평소보다 더 들어온 돈</div>
-        <div class="code">평균 <span class="${r.chg >= 0 ? "pos" : "neg"}">${r.chg >= 0 ? "+" : ""}${r.chg.toFixed(1)}%</span></div></div></div>
+        ${r.fo != null ? `<div class="code">외국인 <span class="${r.fo >= 0 ? "pos" : "neg"}">${sgn(r.fo)}</span> · 기관 <span class="${r.in >= 0 ? "pos" : "neg"}">${sgn(r.in)}</span></div>` : ""}
+        <div class="code">최근 5일 <span class="${r.f5 >= 0 ? "pos" : "neg"}">${sgn(r.f5)}</span> · 평균 <span class="${r.chg >= 0 ? "pos" : "neg"}">${r.chg >= 0 ? "+" : ""}${r.chg.toFixed(1)}%</span></div>
+      </div><div class="px"><div class="chg ${r.ft < 0 ? "dn" : ""}">${sgn(r.ft)}</div><div class="code">외국인+기관 순매수</div></div></div>
       <div style="margin-top:8px">${r.stocks.map(x => `<div class="frow">
-        <a class="nm" href="https://m.stock.naver.com/domestic/stock/${esc(x.t)}/total" target="_blank" rel="noopener">${esc(x.n)} <small>${x.x ? `x${x.x}` : ""}</small></a>
+        <a class="nm" href="https://m.stock.naver.com/domestic/stock/${esc(x.t)}/total" target="_blank" rel="noopener">${esc(x.n)}${x.fo != null ? ` <small>외 ${sgn(x.fo)} · 기 ${sgn(x.in)}</small>` : ""}</a>
         <span class="${x.g >= 0 ? "pos" : "neg"}">${x.g >= 0 ? "+" : ""}${x.g.toFixed(1)}%</span>
-        <span class="f5 ${x.f5 >= 0 ? "pos" : "neg"}">5일 ${sgn(x.f5)}</span>
+        <span class="f5 ${x.ft >= 0 ? "pos" : "neg"}">${sgn(x.ft)}</span>
         <button class="wadd ${mine.has(x.t) ? "on" : ""}" data-t="${esc(x.t)}" title="관심 추가">${mine.has(x.t) ? "✓" : "+"}</button></div>`).join("")}</div>
     </div>`).join("") || `<div class="empty">${mode === "0" ? "수급" : mode + "일 전 수급"} 데이터가 아직 없어요.<br>다음 분석 뒤에 표시돼요.</div>`);
   bindFMode();
