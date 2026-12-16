@@ -127,6 +127,8 @@ table.bt tr.tot td{font-weight:700}
 .card.row .badge{margin:0 0 0 4px;vertical-align:3px;font-size:10px}
 .pxrow{display:flex;align-items:center;justify-content:flex-end;gap:6px}
 .sc{font-size:12px;font-weight:800;color:var(--green);background:var(--chip);border:1px solid var(--chipline);border-radius:6px;padding:2px 6px;white-space:nowrap}
+.sect{color:var(--sub);font-weight:600}
+.sect.hot{color:var(--red);font-weight:800}
 .chev{color:var(--sub);font-size:22px;transition:transform .15s;flex:none;width:16px;text-align:center}
 .card.open .chev{transform:rotate(90deg)}
 .det{display:none;margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
@@ -337,7 +339,7 @@ function card(s, rank){
     <div class="top hd" onclick="togCard(this)">
       <div class="hl">
         <div class="name">${editing ? `<input type="checkbox" class="wsel" data-t="${esc(s.ticker)}" ${SEL.has(s.ticker) ? "checked" : ""} onclick="event.stopPropagation()">` : ""}<span class="rk">${rank}</span>${esc(s.name)}${s.type === "단타+스윙" ? ' <span class="badge">단타+스윙</span>' : ""}</div>
-        <div class="ups">${scoreLine}</div>
+        <div class="ups">${secTag(s)}${scoreLine}</div>
       </div>
       <div class="px"><div class="pxrow">${mainScore != null ? `<span class="sc">${mainScore}점</span>` : ""}<span class="chg ${dn ? "dn" : ""}">${dn ? "" : "+"}${chgV.toFixed(1)}%</span></div>
         <div class="price">${priceV ? Math.round(priceV).toLocaleString("ko-KR") + "원" : ""}${s.s3 ? ` · ${s.s3.n || 3}일 전 대비` : ""}</div></div>
@@ -358,6 +360,21 @@ function card(s, rank){
       <div class="scn">${scenario(s)}</div>` : ""}
     </div>
   </div>`;
+}
+// 수급 카테고리(업종): 지금 수급 랭킹에 있으면 빨간색
+let HOTS = {};  // n일 전(0=현재) 수급 랭킹: 업종 → 순위
+function secTag(s){
+  if (!s.sector) return "";
+  const r = HOTS[s.s3 ? String(s.s3.n || 3) : "0"]?.get(s.sector);  // 지난 신호는 그날 수급 랭킹으로
+  return `<span class="sect${r ? " hot" : ""}">${esc(s.sector)}${r ? ` ${r}위` : ""}</span> · `;
+}
+async function loadHot(){
+  const get = f => fetch(`data/${f}?t=${Date.now()}`).then(r => r.ok ? r.json() : null).catch(() => null);
+  const ds = await Promise.all(["flows0.json", "flows1.json", "flows2.json", "flows3.json"].map(get));
+  if (!ds[0]?.sectors?.length) ds[0] = await get("flows.json");
+  HOTS = {};
+  ds.forEach((d, n) => { HOTS[String(n)] = new Map((d?.sectors || []).map((x, k) => [x.sector, k + 1])); });
+  if (["단타", "스윙", "관심"].includes(TAB) && !(TAB === "관심" && (EDIT || WQ))) render();
 }
 // 목록 한 줄을 누르면 펼치기/접기 (펼친 종목은 다시 그려도 펼친 채로)
 const OPEN = new Set();
@@ -468,7 +485,7 @@ function flowsFromUni(U){
 const FCACHE = {};
 function fModeBar(){
   const b = (m, t) => `<button data-m="${m}" class="${FMODE === m ? "on" : ""}">${t}</button>`;
-  return `<div class="hz" id="fmode">${b("2", "2일 전")}${b("1", "1일 전")}${b("0", "현재")}</div>`;
+  return `<div class="hz" id="fmode">${b("3", "3일 전")}${b("2", "2일 전")}${b("1", "1일 전")}${b("0", "현재")}</div>`;
 }
 function bindFMode(){ document.querySelectorAll("#fmode button").forEach(x => x.onclick = () => { FMODE = x.dataset.m; renderFlows(); }); }
 async function renderFlows(){
@@ -697,7 +714,7 @@ async function loadData(){
     return false;
   }
 }
-loadData().then(ok => ok && render());
+loadData().then(ok => { if (ok) { render(); loadHot(); } });
 // 장중에는 페이지를 열어 두면 3분마다 새 결과를 확인 (바뀌었을 때만 다시 그림)
 setInterval(async () => {
   const now = new Date(), kst = new Date(now.getTime() + (now.getTimezoneOffset() + 540) * 60000);
@@ -721,6 +738,7 @@ async function doRefresh(){
   busy = true; setPtr(48, "<i></i>새로고침 중…", true);
   const b = $("#rld"); b.disabled = true; b.textContent = "불러오는 중…";
   const ok = await loadData();
+  if (ok) loadHot();
   BT = null; UNI = null; L3 = {}; for (const k in SHARDS) delete SHARDS[k];
   if (ok) render();
   setPtr(48, ok ? "업데이트 완료" : "불러오지 못했어요", true);
