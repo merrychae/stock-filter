@@ -117,6 +117,24 @@ table.bt tr.tot td{font-weight:700}
 .frow .f5{font-size:12px;text-align:right;min-width:72px}
 .wadd{border:1px solid var(--line);background:var(--muted);color:var(--ink);border-radius:8px;padding:4px 0;font:inherit;font-size:13px;font-weight:700}
 .wadd.on{color:var(--green);border-color:var(--chipline)}
+.card.row{padding:12px 14px;margin-bottom:8px}
+.card.row .hd{cursor:pointer;align-items:center;-webkit-tap-highlight-color:transparent}
+.card.row .hl{min-width:0;flex:1}
+.card.row .name{font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card.row .ups{font-size:12px}
+.card.row .chg{font-size:17px}
+.card.row .price{font-size:12px}
+.card.row .badge{margin:0 0 0 4px;vertical-align:3px;font-size:10px}
+.pxrow{display:flex;align-items:center;justify-content:flex-end;gap:6px}
+.sc{font-size:12px;font-weight:800;color:var(--green);background:var(--chip);border:1px solid var(--chipline);border-radius:6px;padding:2px 6px;white-space:nowrap}
+.chev{color:var(--sub);font-size:22px;transition:transform .15s;flex:none;width:16px;text-align:center}
+.card.open .chev{transform:rotate(90deg)}
+.det{display:none;margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
+.card.open .det{display:block}
+.wx{flex:none;width:30px;height:30px;border-radius:8px;border:1px solid var(--line);background:var(--muted);color:var(--sub);font:inherit;font-size:14px}
+#toast{position:fixed;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;background:var(--ink);color:var(--bg);border-radius:12px;padding:12px 14px;font-size:14px;display:none;justify-content:space-between;align-items:center}
+#toast.show{display:flex}
+#toast button{border:0;background:none;color:var(--bg);font:inherit;font-weight:800;text-decoration:underline}
 footer{font-size:11px;color:var(--sub);text-align:center;padding:0 24px 30px;line-height:1.6}
 </style>
 </head>
@@ -310,27 +328,56 @@ function card(s, rank){
   if (s.lite) s.scenario = liteScenario(s);
   const i = DATA.stocks.indexOf(s), up = s.scenario?.up;
   const chgV = s.s3 ? s.s3.r : (s.chg || 0), priceV = s.s3 ? s.s3.c1 : s.close, dn = chgV < 0;
-  return `<div class="card${SEL.has(s.ticker) && EDIT && TAB === "관심" ? " sel" : ""}" id="c${i}">
-    <div class="top"><div>
-      <div class="name">${EDIT && TAB === "관심" ? `<input type="checkbox" class="wsel" data-t="${esc(s.ticker)}" ${SEL.has(s.ticker) ? "checked" : ""}>` : ""}<span class="rk">${rank}</span>${esc(s.name)}</div>
-      ${s.s3 ? `<div class="ups">${+s.s3.date.slice(4,6)}.${+s.s3.date.slice(6)} ${s.s3.tab} 점수 <b>${s.s3.up}</b> / 70 · 그날 종가 ${s.s3.c0.toLocaleString("ko-KR")}원</div>`
-        : s.scores ? `<div class="ups">단타 기준 <b>${s.scores["단타"]}</b> · 스윙 기준 <b>${s.scores["스윙"]}</b> / 70</div>${s.passed ? `<div class="code">오늘 필터: ${s.passed === "미통과" ? "통과 못 함" : esc(s.passed) + " 통과"}</div>` : ""}`
-        : up != null ? `<div class="ups">상승 점수 <b>${up}</b> / 70</div>` : ""}
-      <div class="code">${esc(s.ticker)} ${esc(s.market)} · ${esc(s.sector||"업종 미분류")}</div>
-      ${s.type==="단타+스윙"?'<span class="badge">단타+스윙</span>':""}
-    </div><div class="px"><div class="chg ${dn?'dn':''}">${dn?"":"+"}${chgV.toFixed(1)}%</div>
-      <div class="price">${priceV ? Math.round(priceV).toLocaleString("ko-KR")+"원" : ""}</div>${s.s3 ? `<div class="code">${s.s3.n || 3}일 전 대비</div>` : ""}</div></div>
-    <div class="nums"><span>거래대금 <b>${eok(s.value)}</b> x${(s.turnover_x||0).toFixed(1)}</span><span>20일선 <b>${(s.disparity>=0?"+":"")+(s.disparity||0).toFixed(1)}%</b></span></div>
-    ${(s.chart||[]).length || s.lite ? `<div class="chart" data-i="${i}"></div>
-    <div class="legend"><span><i style="background:var(--ma5)"></i>5일선</span><span><i style="background:var(--ma20)"></i>20일선</span><span>아래 막대: 거래대금</span>${s.lite ? liteLink(s) : ""}</div>` : ""}
-    ${flowSvg(s)}
-    ${s.scalp_checks ? chips("단타 "+s.scalp_score+"/5", s.scalp_checks) : ""}
-    ${s.swing_checks ? chips("스윙 "+s.swing_score+"/4", s.swing_checks) : ""}
-    <div class="nh"><span>뉴스<small class="nt"></small></span><button class="rf" onclick="refreshNews(${i})">↻ 새로고침</button></div>
-    <ul class="news">${newsHtml(s.news)}</ul>
-    ${s.scenario ? `<button class="btn" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'시나리오 닫기':'예상 시나리오 분석'">예상 시나리오 분석</button>
-    <div class="scn">${scenario(s)}</div>` : ""}
+  const editing = EDIT && TAB === "관심", isOpen = OPEN.has(s.ticker + (s.s3 ? s.s3.date : "")) && !editing;
+  const mainScore = s.s3 ? s.s3.up : s.scores ? (TAB === "단타" || TAB === "스윙" ? s.scores[TAB] : Math.max(s.scores["단타"], s.scores["스윙"])) : up;
+  const scoreLine = s.s3 ? `${+s.s3.date.slice(4,6)}.${+s.s3.date.slice(6)} ${s.s3.tab} <b>${s.s3.up}</b>점 · 그날 ${s.s3.c0.toLocaleString("ko-KR")}원`
+    : s.scores ? `단타 <b>${s.scores["단타"]}</b> · 스윙 <b>${s.scores["스윙"]}</b>`
+    : up != null ? `상승 점수 <b>${up}</b>` : "";
+  return `<div class="card row${isOpen ? " open" : ""}${SEL.has(s.ticker) && editing ? " sel" : ""}" id="c${i}" data-k="${esc(s.ticker + (s.s3 ? s.s3.date : ""))}">
+    <div class="top hd" onclick="togCard(this)">
+      <div class="hl">
+        <div class="name">${editing ? `<input type="checkbox" class="wsel" data-t="${esc(s.ticker)}" ${SEL.has(s.ticker) ? "checked" : ""} onclick="event.stopPropagation()">` : ""}<span class="rk">${rank}</span>${esc(s.name)}${s.type === "단타+스윙" ? ' <span class="badge">단타+스윙</span>' : ""}</div>
+        <div class="ups">${scoreLine}</div>
+      </div>
+      <div class="px"><div class="pxrow">${mainScore != null ? `<span class="sc">${mainScore}점</span>` : ""}<span class="chg ${dn ? "dn" : ""}">${dn ? "" : "+"}${chgV.toFixed(1)}%</span></div>
+        <div class="price">${priceV ? Math.round(priceV).toLocaleString("ko-KR") + "원" : ""}${s.s3 ? ` · ${s.s3.n || 3}일 전 대비` : ""}</div></div>
+      ${TAB === "관심" && !editing ? `<button class="wx" title="관심에서 삭제" onclick="event.stopPropagation();delWatch('${esc(s.ticker)}')">✕</button>` : `<span class="chev">›</span>`}
+    </div>
+    <div class="det">
+      ${s.passed ? `<div class="code">오늘 필터: ${s.passed === "미통과" ? "통과 못 함" : esc(s.passed) + " 통과"}</div>` : ""}
+      <div class="code">${esc(s.ticker)} ${esc(s.market)} · ${esc(s.sector || "업종 미분류")}</div>
+      <div class="nums"><span>거래대금 <b>${eok(s.value)}</b> x${(s.turnover_x || 0).toFixed(1)}</span><span>20일선 <b>${(s.disparity >= 0 ? "+" : "") + (s.disparity || 0).toFixed(1)}%</b></span></div>
+      ${(s.chart || []).length || s.lite || s.reload ? `<div class="chart" data-i="${i}"></div>
+      <div class="legend"><span><i style="background:var(--ma5)"></i>5일선</span><span><i style="background:var(--ma20)"></i>20일선</span><span>아래 막대: 거래대금</span>${s.lite ? liteLink(s) : ""}</div>` : ""}
+      ${flowSvg(s)}
+      ${s.scalp_checks ? chips("단타 " + s.scalp_score + "/5", s.scalp_checks) : ""}
+      ${s.swing_checks ? chips("스윙 " + s.swing_score + "/4", s.swing_checks) : ""}
+      <div class="nh"><span>뉴스<small class="nt"></small></span><button class="rf" onclick="refreshNews(${i})">↻ 새로고침</button></div>
+      <ul class="news">${newsHtml(s.news)}</ul>
+      ${s.scenario ? `<button class="btn" onclick="this.nextElementSibling.classList.toggle('open');this.textContent=this.nextElementSibling.classList.contains('open')?'시나리오 닫기':'예상 시나리오 분석'">예상 시나리오 분석</button>
+      <div class="scn">${scenario(s)}</div>` : ""}
+    </div>
   </div>`;
+}
+// 목록 한 줄을 누르면 펼치기/접기 (펼친 종목은 다시 그려도 펼친 채로)
+const OPEN = new Set();
+function togCard(hd){
+  const c = hd.closest(".card");
+  if (EDIT && TAB === "관심") { const cb = c.querySelector(".wsel"); if (cb) { cb.checked = !cb.checked; cb.onchange?.(); } return; }
+  c.classList.toggle("open");
+  c.classList.contains("open") ? OPEN.add(c.dataset.k) : OPEN.delete(c.dataset.k);
+}
+let undoT = null;
+function delWatch(t){
+  const before = myWatch();
+  saveWatch(before.filter(x => x !== t));
+  renderWatch();
+  const name = DATA.stocks.find(x => x.ticker === t)?.name || t;
+  let bar = $("#toast"); if (!bar) { bar = document.createElement("div"); bar.id = "toast"; document.body.appendChild(bar); }
+  bar.innerHTML = `${esc(name)} 삭제했어요 <button>되돌리기</button>`;
+  bar.className = "show";
+  bar.querySelector("button").onclick = () => { saveWatch(before); bar.className = ""; renderWatch(); };
+  clearTimeout(undoT); undoT = setTimeout(() => { bar.className = ""; }, 4000);
 }
 function render(){
   document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("on", b.dataset.t===TAB));
