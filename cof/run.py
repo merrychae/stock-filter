@@ -64,10 +64,13 @@ def main():
     panel = data.market_panel(days)
     ind = engine.indicators(panel)
     nm = data.names(list(ind[ind["value"] >= C.MIN_VALUE_WON].index))
-    cands = engine.prefilter(ind, nm)
-    log("engine", f"후보 {len(cands)}종목")
-
     secs = data.sectors(day)
+    mk = getattr(C, "MARKETS", None)
+    mask = [secs.get(t, {}).get("market") in mk for t in ind.index] if mk and secs else None
+    pool = ind.loc[mask] if mask is not None and any(mask) else ind  # 정한 시장만 후보로 (업종 정보를 못 받으면 전체)
+    cands = engine.prefilter(pool, nm)
+    log("engine", f"후보 {len(cands)}종목" + (f" ({'·'.join(mk)})" if mk else ""))
+
     flows, raw = {}, {}
     start = days[-C.SWING_FLOW_DAYS]
     for t in cands:
