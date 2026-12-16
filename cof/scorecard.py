@@ -90,7 +90,7 @@ def grade(panel, out_dir, today, live=False):
 
 
 def lookback(panel, out_dir, today, live=False, n=3, tab="스윙"):
-    """n거래일 전 장 마감에 고른 스윙 종목이 지금(오늘 종가·장중이면 현재가)까지 어땠는지 → swing3.json"""
+    """n거래일 전 장 마감에 고른 스윙(또는 단타) 종목이 지금(오늘 종가·장중이면 현재가)까지 어땠는지 → swing{n}.json / scalp{n}.json"""
     days = list(panel["close"].index)
     if len(days) <= n or days[-1] != today:
         return None
@@ -123,6 +123,6 @@ def lookback(panel, out_dir, today, live=False, n=3, tab="스윙"):
     out = {"tab": tab, "n": n, "signal_date": sig_day, "date": today, "live": live, "bench": round(bench, 2),
            "groups": {b: _stats(v, bench) for b, v in _ordered(groups)} | {"전체": _stats(sum(groups.values(), []), bench)},
            "items": sorted(items, key=lambda x: (-x["up"], -x["r"]))}
-    with open(os.path.join(out_dir, "swing3.json"), "w", encoding="utf-8") as f:
+    with open(os.path.join(out_dir, f"{'swing' if tab == '스윙' else 'scalp'}{n}.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
     return out
