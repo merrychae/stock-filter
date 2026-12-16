@@ -87,3 +87,40 @@ def grade(panel, out_dir, today, live=False):
     with open(sp, "w", encoding="utf-8") as f:
         json.dump({"days": hist, "total": total}, f, ensure_ascii=False, indent=1)
     return day
+
+
+def lookback(panel, out_dir, today, live=False, n=3, tab="스윙"):
+    """n거래일 전 장 마감에 고른 스윙 종목이 지금(오늘 종가·장중이면 현재가)까지 어땠는지 → swing3.json"""
+    days = list(panel["close"].index)
+    if len(days) <= n or days[-1] != today:
+        return None
+    sig_day = days[-1 - n]
+    path = os.path.join(out_dir, f"{sig_day}.json")
+    if not os.path.exists(path):
+        return None
+    with open(path, encoding="utf-8") as f:
+        sig = json.load(f)
+    c0, c1 = panel["close"].loc[sig_day], panel["close"].loc[today]
+    v0 = panel["value"].loc[sig_day]
+    ret = (c1 / c0 - 1) * 100
+    uni = ret[(v0 >= 30e8) & c0.gt(0) & c1.gt(0)].replace([np.inf, -np.inf], np.nan).dropna()
+    bench = float(uni.mean()) if len(uni) else 0.0
+    items, groups = [], {}
+    for s in sig.get("stocks", []):
+        if tab not in s.get("type", ""):
+            continue
+        r = ret.get(s["ticker"])
+        if r is None or r != r:
+            continue
+        pts = (s.get("scores") or {}).get(tab, (s.get("scenario") or {}).get("up", 0))
+        items.append({"ticker": s["ticker"], "name": s.get("name", s["ticker"]), "up": pts,
+                      "c0": round(float(c0[s["ticker"]])), "c1": round(float(c1[s["ticker"]])), "r": round(float(r), 2)})
+        groups.setdefault(_bucket(pts), []).append(float(r))
+    if not items:
+        return None
+    out = {"tab": tab, "n": n, "signal_date": sig_day, "date": today, "live": live, "bench": round(bench, 2),
+           "groups": {b: _stats(v, bench) for b, v in _ordered(groups)} | {"전체": _stats(sum(groups.values(), []), bench)},
+           "items": sorted(items, key=lambda x: (-x["up"], -x["r"]))}
+    with open(os.path.join(out_dir, "swing3.json"), "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, indent=1)
+    return out
