@@ -106,8 +106,10 @@ def lookback(panel, out_dir, today, live=False, n=3, tab="스윙"):
     uni = ret[(v0 >= 30e8) & c0.gt(0) & c1.gt(0)].replace([np.inf, -np.inf], np.nan).dropna()
     bench = float(uni.mean()) if len(uni) else 0.0
     items, groups = [], {}
+    from . import config as C
+    mk = getattr(C, "MARKETS", None)
     for s in sig.get("stocks", []):
-        if tab not in s.get("type", ""):
+        if tab not in s.get("type", "") or (mk and s.get("market") not in mk):
             continue
         r = ret.get(s["ticker"])
         if r is None or r != r:
