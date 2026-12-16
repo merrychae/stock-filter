@@ -327,8 +327,25 @@ function render(){
   if (TAB === "관심") return renderWatch();
   const up = s => s.scores?.[TAB] ?? s.scenario?.up ?? 0;  // 단타 탭은 단타 기준, 스윙 탭은 스윙 기준
   const list = DATA.stocks.filter(s => s.type.includes(TAB)).sort((a,b) => up(b) - up(a) || (b.value||0) - (a.value||0));
-  $("#list").innerHTML = list.length ? list.map((s,k) => card(s, k+1)).join("") : `<div class="empty">${TAB === "관심" ? "관심 종목 데이터가 아직 없어요. 다음 분석부터 표시돼요." : `오늘은 ${TAB} 조건을 통과한 종목이 없어요.`}</div>`;
+  $("#list").innerHTML = (TAB === "스윙" ? swing3Card() : "") + (list.length ? list.map((s,k) => card(s, k+1)).join("") : `<div class="empty">${TAB === "관심" ? "관심 종목 데이터가 아직 없어요. 다음 분석부터 표시돼요." : `오늘은 ${TAB} 조건을 통과한 종목이 없어요.`}</div>`);
   document.querySelectorAll(".chart").forEach(el => io.observe(el));
+  if (TAB === "스윙" && S3 === null) loadSwing3();
+}
+/* ── 스윙: 3거래일 전 신호가 지금까지 어땠는지 ───────── */
+let S3 = null;
+function loadSwing3(){
+  S3 = false;
+  fetch("data/swing3.json?t=" + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null)
+    .then(d => { S3 = d || false; if (d && TAB === "스윙") { const el = $("#s3"); if (el) el.outerHTML = swing3Card(); } });
+}
+function swing3Card(){
+  if (!S3) return '<div id="s3"></div>';
+  const md = d => `${+d.slice(4,6)}.${+d.slice(6)}`;
+  const rows = S3.items.map(x => `<div class="sig"><span class="l">${esc(x.name)} <small style="color:var(--sub)">${x.up}점 · ${x.c0.toLocaleString("ko-KR")}→${x.c1.toLocaleString("ko-KR")}원</small></span><span class="r">${pct(x.r)}</span></div>`).join("");
+  return `<div class="card bt" id="s3"><h3>3일 전 스윙 신호 → 지금</h3>
+    <div class="note">${md(S3.signal_date)} 장 마감에 스윙으로 뽑힌 ${S3.items.length}종목을 그날 종가에 샀다면 ${md(S3.date)} ${S3.live ? "현재가(장중)" : "종가"}까지 어땠는지예요. 같은 기간 시장 평균 ${pct(S3.bench)}.</div>
+    ${scTable(S3.groups)}
+    <details style="margin-top:10px"><summary class="note" style="margin:0">종목별 결과 보기 (그때 점수 높은 순)</summary>${rows}</details></div>`;
 }
 /* ── 관심 종목: 이 기기에 저장, 검색해서 추가 · 선택해서 삭제 ───────── */
 const WKEY = "merry.watch.v1";
@@ -542,7 +559,7 @@ async function doRefresh(){
   busy = true; setPtr(48, "<i></i>새로고침 중…", true);
   const b = $("#rld"); b.disabled = true; b.textContent = "불러오는 중…";
   const ok = await loadData();
-  BT = null; UNI = null; for (const k in SHARDS) delete SHARDS[k];
+  BT = null; UNI = null; S3 = null; for (const k in SHARDS) delete SHARDS[k];
   if (ok) render();
   setPtr(48, ok ? "업데이트 완료" : "불러오지 못했어요", true);
   b.disabled = false; b.textContent = "↻ 새로고침";
