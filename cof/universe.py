@@ -61,7 +61,8 @@ def build(panel, ind, secs, day, out_dir, live=False):
         }
     for back in (0, 1, 2, 3):
         try:
-            sector_flows(judged, rows, both, panel, day, out_dir, live, back=back)
+            sector_flows(judged, rows, both, panel, day, out_dir, live, back=back,
+                         fo=fmat.reindex(columns=ind.index).fillna(0) / 1e8, io=imat.reindex(columns=ind.index).fillna(0) / 1e8)
         except Exception as e:
             log("flows", f"{back}일 전 수급 실패: {e}")
     out = {"date": day, "live": live, "stocks": rows}
@@ -71,57 +72,53 @@ def build(panel, ind, secs, day, out_dir, live=False):
     return out
 
 
-def sector_flows(judged, rows, both, panel, day, out_dir, live=False, back=0, top_sectors=8, per_sector=5):
-    """수급 탭: 돈이 몰린 업종(평소보다 늘어난 거래대금)과 업종별 외국인+기관 수급 상위 종목.
+def sector_flows(judged, rows, both, panel, day, out_dir, live=False, back=0, top_sectors=8, per_sector=5, fo=None, io=None):
+    """수급 탭: 외국인+기관 순매수가 많이 들어온 업종과 업종별 순매수 상위 종목.
 
-    back=0 오늘(장중이면 지금까지) → flows0.json(=flows.json), back=1·2·3 → 그 거래일 전 장 마감 기준 flows1/2/3.json
+    back=0 오늘(장중이면 전일까지 확정분) → flows0.json(=flows.json), back=1·2·3 → 그 거래일 기준 flows1/2/3.json
     """
     from datetime import datetime
     from .data import KST
     days = list(panel["close"].index)
-    if len(days) < 22 + back:
+    if len(days) <= back:
         return None
     d = days[-1 - back]
     is_live = live and back == 0
-    frac = 1.0
-    if is_live:  # 장중에는 지나간 시간만큼만 평소 거래대금과 비교 (9:00~15:30, 390분)
-        n = datetime.now(KST)
-        frac = min(1.0, max(0.05, ((n.hour - 9) * 60 + n.minute) / 390))
-    val = panel["value"].loc[d]
-    avg = panel["value"].iloc[-21 - back:-1 - back].mean()          # 그날 전 20일 평균 거래대금
-    chg, close = panel["chg"].loc[d], panel["close"].loc[d]
-    fb = both.loc[[x for x in both.index if str(x)[:10].replace("-", "") <= d]] if len(both) else both
-    f5 = fb.tail(5).sum() if len(fb) else pd.Series(dtype=float)   # 그날까지 최근 5거래일 외국인+기관 (억)
-    ft = fb.iloc[-1] if len(fb) else pd.Series(dtype=float)        # 그날(장중이면 전일) 외국인+기관 (억)
-    num = lambda ser, t: float(ser.get(t, 0) or 0) if ser.get(t, 0) == ser.get(t, 0) else 0.0
+    upto = lambda frame: frame.loc[[x for x in frame.index if str(x)[:10].replace("-", "") <= d]] if frame is not None and len(frame) else frame
+    fb, fob, iob = upto(both), upto(fo), upto(io)
+    if fb is None or not len(fb):
+        return None
+    flow_day = str(fb.index[-1])[:10].replace("-", "")                 # 실제 수급 날짜 (장중이면 전일)
+    ft, f5 = fb.iloc[-1], fb.tail(5).sum()
+    fd = fob.iloc[-1] if fob is not None and len(fob) else ft * 0
+    idd = iob.iloc[-1] if iob is not None and len(iob) else ft * 0
+    chg, close, val = panel["chg"].loc[d], panel["close"].loc[d], panel["value"].loc[d]
+    num = lambda ser, t: float(ser.get(t, 0)) if ser.get(t, 0) == ser.get(t, 0) else 0.0
     groups = {}
     for j in judged:
         t, sec = j["ticker"], j.get("sector") or ""
-        v = num(val, t)
-        if not sec or v < 10e8:
+        if not sec:
             continue
-        groups.setdefault(sec, []).append({"t": t, "v": v, "a": num(avg, t) * frac, "g": num(chg, t), "c": num(close, t),
-                                           "f5": num(f5, t), "ft": num(ft, t)})
+        groups.setdefault(sec, []).append({"t": t, "ft": num(ft, t), "f5": num(f5, t), "fo": num(fd, t), "in": num(idd, t),
+                                           "g": num(chg, t), "c": num(close, t), "v": num(val, t)})
     out = []
     for sec, js in groups.items():
         if len(js) < 3:
             continue
-        tv, base = sum(x["v"] for x in js), sum(x["a"] for x in js)
+        tv = sum(x["v"] for x in js) or 1
         out.append({
-            "sector": sec, "n": len(js), "value": round(tv / 1e8), "extra": round((tv - base) / 1e8),
-            "x": round(tv / base, 2) if base else None, "chg": round(sum(x["g"] * x["v"] for x in js) / tv, 2),
-            "f5": round(sum(x["f5"] for x in js)), "ft": round(sum(x["ft"] for x in js)),
+            "sector": sec, "n": len(js), "ft": round(sum(x["ft"] for x in js)), "f5": round(sum(x["f5"] for x in js)),
+            "fo": round(sum(x["fo"] for x in js)), "in": round(sum(x["in"] for x in js)),
+            "chg": round(sum(x["g"] * x["v"] for x in js) / tv, 2), "value": round(tv / 1e8),
             "stocks": [{"t": x["t"], "n": rows.get(x["t"], {}).get("n", x["t"]), "c": round(x["c"]), "g": round(x["g"], 2),
-                        "v": round(x["v"] / 1e8), "x": round(x["v"] / x["a"], 1) if x["a"] else None,
-                        "f5": round(x["f5"]), "ft": round(x["ft"])}
-                       for x in sorted(js, key=lambda x: -x["f5"])[:per_sector]],
+                        "ft": round(x["ft"]), "fo": round(x["fo"]), "in": round(x["in"]), "f5": round(x["f5"])}
+                       for x in sorted(js, key=lambda x: -x["ft"])[:per_sector]],
         })
-    out.sort(key=lambda r: -r["extra"])  # 평소보다 더 들어온 돈(억)이 많은 업종 순
-    res = {"date": d, "back": back, "live": is_live, "generated_at": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
-           "sectors": out[:top_sectors]}
-    names_ = [f"flows{back}.json"] + (["flows.json"] if back == 0 else [])
-    for name in names_:
+    out.sort(key=lambda r: -r["ft"])  # 그날 외국인+기관 순매수가 많은 업종 순
+    res = {"date": d, "flow_date": flow_day, "back": back, "live": is_live,
+           "generated_at": datetime.now(KST).strftime("%Y-%m-%d %H:%M"), "sectors": out[:top_sectors]}
+    for name in [f"flows{back}.json"] + (["flows.json"] if back == 0 else []):
         with open(os.path.join(out_dir, name), "w", encoding="utf-8") as f:
             json.dump(res, f, ensure_ascii=False, indent=1)
-    log("flows", f"{d} 업종 " + ", ".join(f"{r['sector']}({r['extra']:+}억)" for r in out[:3]))
+    log("flows", f"{flow_day} 수급 업종 " + ", ".join(f"{r['sector']}({r['ft']:+}억)" for r in out[:3]))
     return res
