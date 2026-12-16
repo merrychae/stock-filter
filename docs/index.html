@@ -17,7 +17,7 @@ h1{margin:0;font-size:28px;letter-spacing:-.5px;font-weight:800}
 .tag{font-size:11px;letter-spacing:4px;color:var(--sub);margin-top:6px}
 .meta{font-size:13px;color:var(--sub);margin-top:10px}
 .tabs{position:sticky;top:0;z-index:5;display:flex;gap:8px;padding:10px 16px;background:var(--bg)}
-.tabs button{flex:1;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:11px 0;border-radius:12px;font:inherit;font-weight:700;font-size:15px}
+.tabs button{flex:1;min-width:0;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:11px 0;border-radius:12px;font:inherit;font-weight:700;font-size:15px}
 .tabs button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .bar0{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 16px 10px}
 .crit{font-size:12px;color:var(--sub);line-height:1.5}
@@ -110,6 +110,13 @@ table.bt tr.tot td{font-weight:700}
 .rb-n{font-size:13px;margin:6px 0;line-height:1.5}
 .rb-s{font-size:12px;color:var(--sub);line-height:1.55}
 .rb-go{display:block;text-align:center;margin-top:10px;padding:11px;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:700;font-size:14px;text-decoration:none}
+.frow{display:grid;grid-template-columns:1fr auto auto 30px;gap:10px;align-items:center;font-size:13px;padding:9px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.frow:last-child{border-bottom:0}
+.frow .nm{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:inherit;text-decoration:none}
+.frow .nm small{color:var(--sub)}
+.frow .f5{font-size:12px;text-align:right;min-width:72px}
+.wadd{border:1px solid var(--line);background:var(--muted);color:var(--ink);border-radius:8px;padding:4px 0;font:inherit;font-size:13px;font-weight:700}
+.wadd.on{color:var(--green);border-color:var(--chipline)}
 footer{font-size:11px;color:var(--sub);text-align:center;padding:0 24px 30px;line-height:1.6}
 </style>
 </head>
@@ -124,6 +131,7 @@ footer{font-size:11px;color:var(--sub);text-align:center;padding:0 24px 30px;lin
   <button data-t="단타" class="on">단타</button>
   <button data-t="스윙">스윙</button>
   <button data-t="관심">관심</button>
+  <button data-t="수급">수급</button>
   <button data-t="검증">검증</button>
 </div>
 <div class="bar0"><div class="crit" id="crit"></div><div class="bbtn"><button class="rall" id="ran">⚡ 재분석</button><button class="rall" id="rld">↻ 새로고침</button><button class="rall" id="rall">↻ 전체 뉴스</button></div></div>
@@ -329,7 +337,10 @@ function render(){
   $(".bar0").style.display = TAB === "검증" ? "none" : "";
   if (TAB === "검증") return renderBT();
   if(!DATA) return;
-  $("#crit").textContent = TAB === "관심" ? "필터 통과와 상관없이 점수를 계산하는 내 종목이에요." : (DATA.criteria?.[TAB] || "");
+  $("#crit").textContent = TAB === "관심" ? "필터 통과와 상관없이 점수를 계산하는 내 종목이에요."
+    : TAB === "수급" ? "평소보다 돈이 많이 몰린 업종 순 · 종목은 외국인+기관 최근 5일 순매수 순"
+    : (DATA.criteria?.[TAB] || "");
+  if (TAB === "수급") return renderFlows();
   if (TAB === "관심") return renderWatch();
   if (TAB === "스윙" && SW_MODE === "3d") return renderSwing3();
   const up = s => s.scores?.[TAB] ?? s.scenario?.up ?? 0;  // 단타 탭은 단타 기준, 스윙 탭은 스윙 기준
@@ -382,6 +393,38 @@ function swing3Card(){
   return `<div class="card bt" id="s3"><h3>${md(S3.signal_date)} 스윙 신호 → ${md(S3.date)}${S3.live ? " 현재" : " 종가"}</h3>
     <div class="note">3거래일 전 장 마감에 스윙으로 뽑힌 ${S3.items.length}종목이에요. 점수는 그날 점수, 수익률은 그날 종가 대비예요. 같은 기간 시장 평균 ${pct(S3.bench)}.</div>
     ${scTable(S3.groups)}</div>`;
+}
+/* ── 수급: 돈이 몰리는 업종과 업종별 수급 상위 종목 ───────── */
+let FLW = null;
+const won = v => Math.abs(v) >= 10000 ? `${(v / 10000).toFixed(1)}조` : `${Math.round(v).toLocaleString("ko-KR")}억`;
+const sgn = v => (v > 0 ? "+" : v < 0 ? "−" : "") + won(Math.abs(v));
+async function renderFlows(){
+  if (!FLW) {
+    $("#list").innerHTML = '<div class="empty">수급 불러오는 중…</div>';
+    FLW = await fetch("data/flows.json?t=" + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null) || {sectors: []};
+    if (TAB !== "수급") return;
+  }
+  const mine = new Set(myWatch());
+  const gen = (FLW.generated_at || "").slice(11);
+  $("#list").innerHTML = (FLW.sectors.length ? `<div class="note" style="margin:0 4px 10px;font-size:12px;color:var(--sub)">${FLW.live ? `<b style="color:var(--red)">● 장중</b> ${esc(gen)} 기준 · 외국인+기관은 전일까지` : `${esc(FLW.date.replace(/(\d{4})(\d{2})(\d{2})/, "$1.$2.$3"))} 장 마감 기준`}</div>` : "")
+    + (FLW.sectors.map((r, k) => `<div class="card">
+      <div class="top"><div style="min-width:0">
+        <div class="name"><span class="rk">${k + 1}</span>${esc(r.sector)}</div>
+        <div class="code">${r.n}종목 · 거래대금 ${won(r.value)}${r.x ? ` (평소의 ${r.x.toFixed(1)}배)` : ""}</div>
+        <div class="code">외국인+기관 5일 <b class="${r.f5 >= 0 ? "pos" : "neg"}">${sgn(r.f5)}</b> · 전일 ${sgn(r.ft)}</div>
+      </div><div class="px"><div class="chg ${r.extra < 0 ? "dn" : ""}">${sgn(r.extra)}</div><div class="code">평소보다 더 들어온 돈</div>
+        <div class="code">평균 <span class="${r.chg >= 0 ? "pos" : "neg"}">${r.chg >= 0 ? "+" : ""}${r.chg.toFixed(1)}%</span></div></div></div>
+      <div style="margin-top:8px">${r.stocks.map(x => `<div class="frow">
+        <a class="nm" href="https://m.stock.naver.com/domestic/stock/${esc(x.t)}/total" target="_blank" rel="noopener">${esc(x.n)} <small>${x.x ? `x${x.x}` : ""}</small></a>
+        <span class="${x.g >= 0 ? "pos" : "neg"}">${x.g >= 0 ? "+" : ""}${x.g.toFixed(1)}%</span>
+        <span class="f5 ${x.f5 >= 0 ? "pos" : "neg"}">5일 ${sgn(x.f5)}</span>
+        <button class="wadd ${mine.has(x.t) ? "on" : ""}" data-t="${esc(x.t)}" title="관심 추가">${mine.has(x.t) ? "✓" : "+"}</button></div>`).join("")}</div>
+    </div>`).join("") || '<div class="empty">수급 데이터가 아직 없어요.<br>다음 분석 뒤에 표시돼요.</div>');
+  document.querySelectorAll(".wadd").forEach(b => b.onclick = () => {
+    const list = myWatch(), t = b.dataset.t;
+    saveWatch(list.includes(t) ? list.filter(x => x !== t) : [...list, t]);
+    b.classList.toggle("on"); b.textContent = b.classList.contains("on") ? "✓" : "+";
+  });
 }
 /* ── 관심 종목: 이 기기에 저장, 검색해서 추가 · 선택해서 삭제 ───────── */
 const WKEY = "merry.watch.v1";
@@ -560,7 +603,7 @@ async function loadData(){
   try {
     const r = await fetch("data/latest.json?t=" + Date.now()); if (!r.ok) throw 0;
     const d = await r.json(); d.stocks = d.stocks.concat(d.watch || []); DATA = d;
-    S3 = null; S3P = null; S3LIST = null;  // 3일 전 스윙 목록도 새 데이터 기준으로 다시
+    S3 = null; S3P = null; S3LIST = null; FLW = null;  // 3일 전 스윙·수급도 새 데이터 기준으로 다시
     const dt = d.date.replace(/(\d{4})(\d{2})(\d{2})/, "$1.$2.$3");
     const gen = (d.generated_at || "").slice(5).replace("-", ".");
     $("#meta").innerHTML = (d.live
