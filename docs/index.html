@@ -313,13 +313,13 @@ function card(s, rank){
   return `<div class="card${SEL.has(s.ticker) && EDIT && TAB === "관심" ? " sel" : ""}" id="c${i}">
     <div class="top"><div>
       <div class="name">${EDIT && TAB === "관심" ? `<input type="checkbox" class="wsel" data-t="${esc(s.ticker)}" ${SEL.has(s.ticker) ? "checked" : ""}>` : ""}<span class="rk">${rank}</span>${esc(s.name)}</div>
-      ${s.s3 ? `<div class="ups">${+s.s3.date.slice(4,6)}.${+s.s3.date.slice(6)} 스윙 점수 <b>${s.s3.up}</b> / 70 · 그날 종가 ${s.s3.c0.toLocaleString("ko-KR")}원</div>`
+      ${s.s3 ? `<div class="ups">${+s.s3.date.slice(4,6)}.${+s.s3.date.slice(6)} ${s.s3.tab} 점수 <b>${s.s3.up}</b> / 70 · 그날 종가 ${s.s3.c0.toLocaleString("ko-KR")}원</div>`
         : s.scores ? `<div class="ups">단타 기준 <b>${s.scores["단타"]}</b> · 스윙 기준 <b>${s.scores["스윙"]}</b> / 70</div>${s.passed ? `<div class="code">오늘 필터: ${s.passed === "미통과" ? "통과 못 함" : esc(s.passed) + " 통과"}</div>` : ""}`
         : up != null ? `<div class="ups">상승 점수 <b>${up}</b> / 70</div>` : ""}
       <div class="code">${esc(s.ticker)} ${esc(s.market)} · ${esc(s.sector||"업종 미분류")}</div>
       ${s.type==="단타+스윙"?'<span class="badge">단타+스윙</span>':""}
     </div><div class="px"><div class="chg ${dn?'dn':''}">${dn?"":"+"}${chgV.toFixed(1)}%</div>
-      <div class="price">${priceV ? Math.round(priceV).toLocaleString("ko-KR")+"원" : ""}</div>${s.s3 ? `<div class="code">3일 전 대비</div>` : ""}</div></div>
+      <div class="price">${priceV ? Math.round(priceV).toLocaleString("ko-KR")+"원" : ""}</div>${s.s3 ? `<div class="code">${s.s3.n || 3}일 전 대비</div>` : ""}</div></div>
     <div class="nums"><span>거래대금 <b>${eok(s.value)}</b> x${(s.turnover_x||0).toFixed(1)}</span><span>20일선 <b>${(s.disparity>=0?"+":"")+(s.disparity||0).toFixed(1)}%</b></span></div>
     ${(s.chart||[]).length || s.lite ? `<div class="chart" data-i="${i}"></div>
     <div class="legend"><span><i style="background:var(--ma5)"></i>5일선</span><span><i style="background:var(--ma20)"></i>20일선</span><span>아래 막대: 거래대금</span>${s.lite ? liteLink(s) : ""}</div>` : ""}
@@ -342,76 +342,96 @@ function render(){
     : (DATA.criteria?.[TAB] || "");
   if (TAB === "수급") return renderFlows();
   if (TAB === "관심") return renderWatch();
-  if (TAB === "스윙" && SW_MODE === "3d") return renderSwing3();
+  if ((TAB === "스윙" || TAB === "단타") && MODE[TAB] !== "now") return renderPast3();
   const up = s => s.scores?.[TAB] ?? s.scenario?.up ?? 0;  // 단타 탭은 단타 기준, 스윙 탭은 스윙 기준
   const list = DATA.stocks.filter(s => s.type.includes(TAB)).sort((a,b) => up(b) - up(a) || (b.value||0) - (a.value||0));
-  $("#list").innerHTML = (TAB === "스윙" ? swModeBar() : "") + (list.length ? list.map((s,k) => card(s, k+1)).join("") : `<div class="empty">${TAB === "관심" ? "관심 종목 데이터가 아직 없어요. 다음 분석부터 표시돼요." : `오늘은 ${TAB} 조건을 통과한 종목이 없어요.`}</div>`);
+  $("#list").innerHTML = (MODE[TAB] ? swModeBar() : "") + (list.length ? list.map((s,k) => card(s, k+1)).join("") : `<div class="empty">${TAB === "관심" ? "관심 종목 데이터가 아직 없어요. 다음 분석부터 표시돼요." : `오늘은 ${TAB} 조건을 통과한 종목이 없어요.`}</div>`);
   document.querySelectorAll(".chart").forEach(el => io.observe(el));
-  if (TAB === "스윙") bindSwMode();
+  if (MODE[TAB]) bindSwMode();
 }
 /* ── 스윙: 3거래일 전 신호가 지금까지 어땠는지 ───────── */
-let S3 = null, S3P = null, S3LIST = null, SW_MODE = "3d";
-function loadSwing3(){
-  return S3P ||= fetch("data/swing3.json?t=" + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null).then(d => (S3 = d));
+let L3 = {}, MODE = {"단타": "3", "스윙": "3"};  // 탭별 n일 전 신호 (meta: 결과 요약, list: 종목 카드)
+const L3FILE = {"단타": "scalp", "스윙": "swing"};
+function loadPast3(tab){
+  const st = L3[tab + MODE[tab]] ||= {};
+  return st.p ||= fetch(`data/${L3FILE[tab]}${MODE[tab]}.json?t=${Date.now()}`).then(r => r.ok ? r.json() : null).catch(() => null).then(d => (st.meta = d));
 }
 function swModeBar(){
-  const b = (m, t) => `<button data-m="${m}" class="${SW_MODE === m ? "on" : ""}">${t}</button>`;
-  return `<div class="hz" id="swmode">${b("3d", "3일 전 신호")}${b("now", "오늘 신호")}</div>`;
+  const b = (m, t) => `<button data-m="${m}" class="${MODE[TAB] === m ? "on" : ""}">${t}</button>`;
+  return `<div class="hz" id="swmode">${b("3", "3일 전")}${b("2", "2일 전")}${b("1", "1일 전")}${b("now", "오늘")}</div>`;
 }
 function bindSwMode(){
-  document.querySelectorAll("#swmode button").forEach(x => x.onclick = () => { SW_MODE = x.dataset.m; render(); });
+  document.querySelectorAll("#swmode button").forEach(x => x.onclick = () => { MODE[TAB] = x.dataset.m; render(); });
 }
-async function swing3List(){
-  // 3거래일 전 장 마감에 스윙으로 뽑힌 종목 (그날 점수 그대로) + 지금 가격
-  if (S3LIST) return S3LIST;
-  const meta = await loadSwing3();
-  if (!meta) return S3LIST = [];
+async function past3List(tab){
+  // 3거래일 전 장 마감에 뽑힌 종목 (그날 점수 그대로) + 지금 가격
+  const st = L3[tab + MODE[tab]] ||= {};
+  if (st.list) return st.list;
+  const meta = await loadPast3(tab);
+  if (!meta) return st.list = [];
   const d = await fetch(`data/${meta.signal_date}.json?t=${meta.date}`).then(r => r.ok ? r.json() : null).catch(() => null);
   const list = [];
   for (const it of meta.items) {
     const s = (d?.stocks || []).find(x => x.ticker === it.ticker); if (!s) continue;
     s.type = "S3"; s.reload = true;
-    s.s3 = {date: meta.signal_date, now: meta.date, live: meta.live, up: it.up, c0: it.c0, c1: it.c1, r: it.r};
+    s.s3 = {tab, n: meta.n, date: meta.signal_date, now: meta.date, live: meta.live, up: it.up, c0: it.c0, c1: it.c1, r: it.r};
     DATA.stocks.push(s); list.push(s);
   }
-  return S3LIST = list;
+  return st.list = list;
 }
-async function renderSwing3(){
-  $("#list").innerHTML = swModeBar() + '<div class="empty">3일 전 스윙 종목 불러오는 중…</div>';
+async function renderPast3(){
+  const tab = TAB, n = MODE[tab];
+  $("#list").innerHTML = swModeBar() + `<div class="empty">${n}일 전 ${tab} 종목 불러오는 중…</div>`;
   bindSwMode();
-  const list = await swing3List();
-  if (TAB !== "스윙" || SW_MODE !== "3d") return;
+  const list = await past3List(tab);
+  if (TAB !== tab || MODE[tab] !== n) return;
   list.sort((a,b) => b.s3.up - a.s3.up || b.s3.r - a.s3.r);
-  $("#list").innerHTML = swModeBar() + swing3Card() + (list.length ? list.map((s,k) => card(s, k+1)).join("")
-    : '<div class="empty">3일 전 스윙 신호가 아직 없어요.<br>다음 분석 뒤에 표시돼요.</div>');
+  $("#list").innerHTML = swModeBar() + past3Card(tab) + (list.length ? list.map((s,k) => card(s, k+1)).join("")
+    : `<div class="empty">${n}일 전 ${tab} 신호가 아직 없어요.<br>다음 분석 뒤에 표시돼요.</div>`);
   bindSwMode();
   document.querySelectorAll(".chart").forEach(el => io.observe(el));
 }
-function swing3Card(){
-  if (!S3) return "";
+function past3Card(tab){
+  const m = L3[tab + MODE[tab]]?.meta; if (!m) return "";
   const md = d => `${+d.slice(4,6)}.${+d.slice(6)}`;
-  return `<div class="card bt" id="s3"><h3>${md(S3.signal_date)} 스윙 신호 → ${md(S3.date)}${S3.live ? " 현재" : " 종가"}</h3>
-    <div class="note">3거래일 전 장 마감에 스윙으로 뽑힌 ${S3.items.length}종목이에요. 점수는 그날 점수, 수익률은 그날 종가 대비예요. 같은 기간 시장 평균 ${pct(S3.bench)}.</div>
-    ${scTable(S3.groups)}</div>`;
+  return `<div class="card bt"><h3>${md(m.signal_date)} ${tab} 신호 → ${md(m.date)}${m.live ? " 현재" : " 종가"}</h3>
+    <div class="note">${m.n || MODE[tab]}거래일 전 장 마감에 ${tab}으로 뽑힌 ${m.items.length}종목이에요. 점수는 그날 점수, 수익률은 그날 종가 대비예요. 같은 기간 시장 평균 ${pct(m.bench)}.</div>
+    ${scTable(m.groups)}</div>`;
 }
 /* ── 수급: 돈이 몰리는 업종과 업종별 수급 상위 종목 ───────── */
 let FLW = null;
 const won = v => Math.abs(v) >= 10000 ? `${(v / 10000).toFixed(1)}조` : `${Math.round(v).toLocaleString("ko-KR")}억`;
 const sgn = v => (v > 0 ? "+" : v < 0 ? "−" : "") + won(Math.abs(v));
+function flowsFromUni(U){
+  if (!U?.stocks) return {sectors: []};
+  const g = {};
+  for (const [t, u] of Object.entries(U.stocks)) {
+    if (!u.sec || (u.v || 0) < 10) continue;
+    (g[u.sec] ||= []).push({t, ...u, f5: (u.fs || []).slice(-5).reduce((a, b) => a + b, 0), base: u.tx > 0 ? u.v / u.tx : u.v});
+  }
+  const out = Object.entries(g).filter(([, js]) => js.length >= 3).map(([sec, js]) => {
+    const val = js.reduce((a, j) => a + j.v, 0), base = js.reduce((a, j) => a + j.base, 0);
+    return {sector: sec, n: js.length, value: val, extra: Math.round(val - base), x: base ? val / base : null,
+      chg: js.reduce((a, j) => a + j.g * j.v, 0) / val, f5: js.reduce((a, j) => a + j.f5, 0), ft: js.reduce((a, j) => a + (j.ft || 0), 0),
+      stocks: js.sort((a, b) => b.f5 - a.f5).slice(0, 5).map(j => ({t: j.t, n: j.n, c: j.c, g: j.g, v: j.v, x: j.tx || null, f5: j.f5, ft: j.ft}))};
+  }).sort((a, b) => b.extra - a.extra).slice(0, 8);
+  return {date: U.date, live: U.live, generated_at: "", sectors: out};
+}
 async function renderFlows(){
   if (!FLW) {
     $("#list").innerHTML = '<div class="empty">수급 불러오는 중…</div>';
-    FLW = await fetch("data/flows.json?t=" + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null) || {sectors: []};
+    FLW = await fetch("data/flows.json?t=" + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null);
+    if (!FLW?.sectors?.length) FLW = flowsFromUni(await loadUni());  // 수급 파일이 아직 없으면 전 종목 요약(마지막 분석 기준)으로 계산
     if (TAB !== "수급") return;
   }
   const mine = new Set(myWatch());
   const gen = (FLW.generated_at || "").slice(11);
-  $("#list").innerHTML = (FLW.sectors.length ? `<div class="note" style="margin:0 4px 10px;font-size:12px;color:var(--sub)">${FLW.live ? `<b style="color:var(--red)">● 장중</b> ${esc(gen)} 기준 · 외국인+기관은 전일까지` : `${esc(FLW.date.replace(/(\d{4})(\d{2})(\d{2})/, "$1.$2.$3"))} 장 마감 기준`}</div>` : "")
+  $("#list").innerHTML = (FLW.sectors.length ? `<div class="note" style="margin:0 4px 10px;font-size:12px;color:var(--sub)">${FLW.live ? `<b style="color:var(--red)">● 장중</b> ${esc(gen)} 기준 · 외국인+기관은 전일까지` : `${esc(FLW.date.replace(/(\d{4})(\d{2})(\d{2})/, "$1.$2.$3"))} 종가 기준 · 외국인+기관 그날까지`}</div>` : "")
     + (FLW.sectors.map((r, k) => `<div class="card">
       <div class="top"><div style="min-width:0">
         <div class="name"><span class="rk">${k + 1}</span>${esc(r.sector)}</div>
         <div class="code">${r.n}종목 · 거래대금 ${won(r.value)}${r.x ? ` (평소의 ${r.x.toFixed(1)}배)` : ""}</div>
-        <div class="code">외국인+기관 5일 <b class="${r.f5 >= 0 ? "pos" : "neg"}">${sgn(r.f5)}</b> · 전일 ${sgn(r.ft)}</div>
+        <div class="code">외국인+기관 5일 <b class="${r.f5 >= 0 ? "pos" : "neg"}">${sgn(r.f5)}</b> · ${FLW.live ? "전일" : "오늘"} ${sgn(r.ft)}</div>
       </div><div class="px"><div class="chg ${r.extra < 0 ? "dn" : ""}">${sgn(r.extra)}</div><div class="code">평소보다 더 들어온 돈</div>
         <div class="code">평균 <span class="${r.chg >= 0 ? "pos" : "neg"}">${r.chg >= 0 ? "+" : ""}${r.chg.toFixed(1)}%</span></div></div></div>
       <div style="margin-top:8px">${r.stocks.map(x => `<div class="frow">
@@ -603,7 +623,7 @@ async function loadData(){
   try {
     const r = await fetch("data/latest.json?t=" + Date.now()); if (!r.ok) throw 0;
     const d = await r.json(); d.stocks = d.stocks.concat(d.watch || []); DATA = d;
-    S3 = null; S3P = null; S3LIST = null; FLW = null;  // 3일 전 스윙·수급도 새 데이터 기준으로 다시
+    L3 = {}; FLW = null;  // 3일 전 스윙·수급도 새 데이터 기준으로 다시
     const dt = d.date.replace(/(\d{4})(\d{2})(\d{2})/, "$1.$2.$3");
     const gen = (d.generated_at || "").slice(5).replace("-", ".");
     $("#meta").innerHTML = (d.live
@@ -639,7 +659,7 @@ async function doRefresh(){
   busy = true; setPtr(48, "<i></i>새로고침 중…", true);
   const b = $("#rld"); b.disabled = true; b.textContent = "불러오는 중…";
   const ok = await loadData();
-  BT = null; UNI = null; S3 = null; S3P = null; S3LIST = null; for (const k in SHARDS) delete SHARDS[k];
+  BT = null; UNI = null; L3 = {}; for (const k in SHARDS) delete SHARDS[k];
   if (ok) render();
   setPtr(48, ok ? "업데이트 완료" : "불러오지 못했어요", true);
   b.disabled = false; b.textContent = "↻ 새로고침";
