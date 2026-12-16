@@ -5,7 +5,7 @@ LOOKBACK_DAYS = 61          # 이동평균(60일) 계산용 영업일 수
 MIN_VALUE_WON = 30e8        # 당일 거래대금 하한 (30억)
 EXCLUDE_NAME_KEYWORDS = ["스팩", "리츠"]
 MAX_FLOW_CANDIDATES = 60    # 수급(외국인·기관)을 조회할 최대 종목 수
-MARKETS = ["KOSPI"]         # 단타·스윙 종목을 고를 시장 (코스닥까지 보려면 "KOSDAQ" 추가)
+MARKETS = ["KOSPI", "KOSDAQ"]  # 단타·스윙 종목을 고를 시장 (코스피만 보려면 "KOSDAQ" 삭제)
 
 # ── 단타 ─────────────────────────────────────────
 SCALP_TURNOVER_X = 3.0      # 거래대금이 20일 평균의 몇 배 이상
