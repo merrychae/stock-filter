@@ -1,6 +1,6 @@
 {
  "date": "20261216",
- "generated_at": "2026-12-16 21:47",
+ "generated_at": "2026-12-16 21:50",
  "live": false,
  "criteria": {
   "단타": "거래대금 x3 · +5~25% · CLV 0.6 · 당일+전일 수급 · 테마 동반 (4/5 이상)",
@@ -669,15 +669,15 @@
     },
     {
      "date": "12-16",
-     "title": "올릭스, 로레알·와이스서 약 450억원 추가 투자 유치",
-     "source": "더파마뉴스",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DQnl4TzdHVk9TTWtuUGlDT1dHakpQTS1qLXlJc0ROd3gyWl9Fc0RkRG9xS000QzhRNG5hdDBqemZFX19ZdVQ0U3hBWG5abkQyQnNjeU1QRTNqMGUxVk9Yald0VmxTNE5ReHhYQWxfUWsyTUU1cFFSdEVNdUk?oc=5"
+     "title": "올릭스, 글로벌 투자 신뢰 재확인…신약개발에 450억 추가 수혈",
+     "source": "한스경제",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhOU9Hal80Q19NMFJxc0huYk1hRUZRd2lNMmEyeGZDOW1lelhCd0pJNDQyRFhQYnhYSjZrd19wUVl3c05OVE9iNnhVcDczM2tXSG9EVWltVFk1X3ltdE4ybE9nSGZ3Y09aYm040gFvQVVfeXFMT1JQZTBSVFpJTm8zVVZtOFlvcGxGd1VjOU52d3lVeHZtTjFmMURNTjB5akxZVFZ5QVBnVWtnM0hkd3dCTE1hakMxcHpUbndWQzk5QjIwbWVWUkdIZGNwVlNqR3BQZ1ZONzQ1UnZHTzJF?oc=5"
     },
     {
      "date": "12-16",
-     "title": "올릭스, 글로벌 투자 신뢰 재확인…신약개발에 450억 추가 수혈",
-     "source": "한스경제",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51Z1BsNmRvVFZPdnZ1Nm1kajItRWdFdk1mRUtxQkdDeTNMSGsyYUZPQU9IaFV2bDZtOUE2OVNSdlg3Uy12QTZfRFRXS0JFZzI4SktZNnJFeHJkck5LUTlqTi1ucUUtVi1FdXFCSA?oc=5"
+     "title": "올릭스, 로레알·와이스서 약 450억원 추가 투자 유치",
+     "source": "더파마뉴스",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DQnl4TzdHVk9TTWtuUGlDT1dHakpQTS1qLXlJc0ROd3gyWl9Fc0RkRG9xS000QzhRNG5hdDBqemZFX19ZdVQ0U3hBWG5abkQyQnNjeU1QRTNqMGUxVk9Yald0VmxTNE5ReHhYQWxfUWsyTUU1cFFSdEVNdUk?oc=5"
     }
    ],
    "scenario": {
@@ -1360,15 +1360,15 @@
     },
     {
      "date": "12-15",
-     "title": "‘모두의 AI’ 프로젝트 실시…루닛·굿닥 참여",
-     "source": "데일리메디",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rVTJmb04teHlBYXo1ejQzU1pnRm5BempKUjhHZ0hfYklIZHFyVnlLeVZzbXpEX1V5UnFxbGkxd2x2WVM4WEFiSWxfSGlNdUduakhFNExXbnU4M1VRZzF4bDE5VQ?oc=5"
-    },
-    {
-     "date": "12-15",
      "title": "英 여성 70만명 유방암 AI 실증…루닛 국가검진 도전",
      "source": "메디칼타임즈",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EM3Z1WGF0MUY4ODE4V3JwanFBbi0xbTNlSzhrSnhZbjVtWDRhYVIwVUxzUlFDa20yTDM4dW4tcVdQMlF3RlJVanBMV185WjFiTEVzeGsxbVhyNk5rVXVJblhUT0xDaWk3YnptY2Z2LWQ?oc=5"
+    },
+    {
+     "date": "12-15",
+     "title": "‘모두의 AI’ 프로젝트 실시…루닛·굿닥 참여",
+     "source": "데일리메디",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rVTJmb04teHlBYXo1ejQzU1pnRm5BempKUjhHZ0hfYklIZHFyVnlLeVZzbXpEX1V5UnFxbGkxd2x2WVM4WEFiSWxfSGlNdUduakhFNExXbnU4M1VRZzF4bDE5VQ?oc=5"
     }
    ],
    "scenario": {
@@ -4100,15 +4100,15 @@
    "news": [
     {
      "date": "12-16",
-     "title": "에어부산·진에어·에어서울 임직원 '사랑의 연탄 나눔 봉사'",
-     "source": "국제뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ONDBFVE5YTlp0Xy1PRnV0QV80bzE4NmlFTmFDNkhIXzlCNzlwZUpTRmU5LUhVVmhhQ3V6ZWZ1LVhZY1FKamZfM0xhTDVpTk9EeWRaVkhiR0dwRUtrMUlTOFhWX3lweFdsdDQ2UTd3?oc=5"
+     "title": "‘통합 진에어’에 맞서 생존전략 다시 짜는 LCC…간판 바꾸고 체질 개선 [韓 항공산업 새판]",
+     "source": "이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvd0hWemNYTUdOLWRSNklZcU1rdW4wUDA0dDQ5QS11UVVqRWNBbElMbDE3dDhmTWttemltcFVmMDh6enB0R1VjamVzdkZXdzQ0QjdUbQ?oc=5"
     },
     {
      "date": "12-16",
-     "title": "에어부산·진에어·에어서울 연탄 나눔 봉사활동",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yMUg3WWlReFladUFHNjNZQ1RDekRhaU9LSzIxQlRiSmVoWWtJMWFtMmxmRmRFNWprQnNvbFJGODFjcWQ1VDRlR004Y3NjTGREd2ROUHB3TXBhOGRKYzBBMHl6R0xVdks4cmfSAW9BVV95cUxPbVBIVXBDZ3I4dXhtUjByZkh1WHpzaVNVcmxCUDVxX0RyVGxNbHJZd3o5OU5zQ0d5SWI3RXg4c29zVU1BdVQ4M0dPWnpXcXBmYVBqSVo4RzF1UUNqZ0JJTVI1MlJacHZuWV9lS2tHYTQ?oc=5"
+     "title": "에어부산·진에어·에어서울 임직원 '사랑의 연탄 나눔 봉사'",
+     "source": "국제뉴스",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ONDBFVE5YTlp0Xy1PRnV0QV80bzE4NmlFTmFDNkhIXzlCNzlwZUpTRmU5LUhVVmhhQ3V6ZWZ1LVhZY1FKamZfM0xhTDVpTk9EeWRaVkhiR0dwRUtrMUlTOFhWX3lweFdsdDQ2UTd3?oc=5"
     },
     {
      "date": "12-16",
@@ -4118,9 +4118,9 @@
     },
     {
      "date": "12-16",
-     "title": "‘통합 진에어’에 맞서 생존전략 다시 짜는 LCC…간판 바꾸고 체질 개선 [韓 항공산업 새판]",
-     "source": "이투데이",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvd0hWemNYTUdOLWRSNklZcU1rdW4wUDA0dDQ5QS11UVVqRWNBbElMbDE3dDhmTWttemltcFVmMDh6enB0R1VjamVzdkZXdzQ0QjdUbQ?oc=5"
+     "title": "에어부산·진에어·에어서울 연탄 나눔 봉사활동",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yMUg3WWlReFladUFHNjNZQ1RDekRhaU9LSzIxQlRiSmVoWWtJMWFtMmxmRmRFNWprQnNvbFJGODFjcWQ1VDRlR004Y3NjTGREd2ROUHB3TXBhOGRKYzBBMHl6R0xVdks4cmfSAW9BVV95cUxPbVBIVXBDZ3I4dXhtUjByZkh1WHpzaVNVcmxCUDVxX0RyVGxNbHJZd3o5OU5zQ0d5SWI3RXg4c29zVU1BdVQ4M0dPWnpXcXBmYVBqSVo4RzF1UUNqZ0JJTVI1MlJacHZuWV9lS2tHYTQ?oc=5"
     },
     {
      "date": "12-16",
@@ -4130,7 +4130,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-16 에어부산·진에어·에어서울 임직원 '사랑의 연탄 나눔 봉사' / 12-16 에어부산·진에어·에어서울 연탄 나눔 봉사활동 / 12-16 에어부산·진에어·에어서울 연탄 봉사",
+    "재료": "12-16 ‘통합 진에어’에 맞서 생존전략 다시 짜는 LCC…간판 바꾸고 체질 개선 [韓 항공산업 새판] / 12-16 에어부산·진에어·에어서울 임직원 '사랑의 연탄 나눔 봉사' / 12-16 에어부산·진에어·에어서울 연탄 봉사",
     "자금": "외국인 20일 중 13일 순매수, 누적 +59.5억, 당일 -5.3억 · 기관 당일 +9.3억, 누적 +97.9억",
     "위치": "20일선 대비 +10.2%, 거래대금 평소 1.3배, 고가 대비 밀린 마감",
     "up": 70,
@@ -4803,12 +4803,6 @@
     },
     {
      "date": "12-16",
-     "title": "“HK이노엔, ‘케이캡’ 일본 뚫고 세계 3대 시장 퍼즐 완성…내년 1월 美 FDA 주목”",
-     "source": "뉴스퀘스트",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuX1lZQTUyM2I1SWZZSllyaVcwU25tOTVhQlR5bmNNWEs1WWlXMGJvcFV5Y1BtMFRoNk01LVN3aG1sVF85WXZMeVZQbEhUWl9ZVTVFa0hqejNOZ25mSU9iYmpBdkF6SGRoSEdBMnNTVQ?oc=5"
-    },
-    {
-     "date": "12-16",
      "title": "HK이노엔 ‘케이캡’ “일본 P-CAB 시장 정면승부 나선다",
      "source": "사이언스엠디뉴스",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrRUtJelMyT1VsRTBqd1c3ZkdFbm1SSTRXZmU5ZWZhSGNRbmdiclBMU1pPOEI4eW42dlprWFFCMGcteDlVbkg3RE5QdDlMU0VtRlpEVTFLZEFpRlU?oc=5"
@@ -4818,10 +4812,16 @@
      "title": "[헬로스톡] 12/16 주목할 종목 : HK이노엔·이마트·고려아연·제주항공",
      "source": "헬로티",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TdTJ1d0F6aWR5SFNfODNXX0VJUUhZTF9ZNmk0ZUZxUFpuSEhXc3RZenZXbVBONlRtUnFBUGxTNm1neVQ0eU9kSGJ5WkJGWlNsVDg5ZWVNNnduZVYyTUdF?oc=5"
+    },
+    {
+     "date": "12-16",
+     "title": "“HK이노엔, ‘케이캡’ 일본 뚫고 세계 3대 시장 퍼즐 완성…내년 1월 美 FDA 주목”",
+     "source": "뉴스퀘스트",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuX1lZQTUyM2I1SWZZSllyaVcwU25tOTVhQlR5bmNNWEs1WWlXMGJvcFV5Y1BtMFRoNk01LVN3aG1sVF85WXZMeVZQbEhUWl9ZVTVFa0hqejNOZ25mSU9iYmpBdkF6SGRoSEdBMnNTVQ?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-16 HK이노엔 케이캡, 美 허가 임박에 상업화 기대감 '확대' / 12-15 HK이노엔, 케이캡 완제품 수출ㆍ기술료로 해외 수익원 확대 / 12-16 “HK이노엔, ‘케이캡’ 일본 뚫고 세계 3대 시장 퍼즐 완성…내년 1월 美 FDA 주목”",
+    "재료": "12-16 HK이노엔 케이캡, 美 허가 임박에 상업화 기대감 '확대' / 12-15 HK이노엔, 케이캡 완제품 수출ㆍ기술료로 해외 수익원 확대 / 12-16 HK이노엔 ‘케이캡’ “일본 P-CAB 시장 정면승부 나선다",
     "자금": "외국인 20일 중 7일 순매수, 누적 -18.4억, 당일 -13.0억 · 기관 당일 +7.9억, 누적 +137.6억",
     "위치": "20일선 대비 +4.8%, 거래대금 평소 0.9배, 고가 대비 밀린 마감",
     "up": 70,
@@ -8225,9 +8225,34 @@
      "i": 25.4
     }
    ],
-   "news": [],
+   "news": [
+    {
+     "date": "12-14",
+     "title": "[장중수급포착] 지투지바이오, 외국인/기관 동시 순매수… 주가 +14.96%",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fQ3ZwdDJqV3NWMFh0VC1TbFZhT0x4bHFyQVRyU3I5WmdpdXFWR2xjcEFjUjJQcjctLVg5TXI2Z0NvVHh1V00xN3BTUy1oRHNsUDBSMUVYNEozN0tL?oc=5"
+    },
+    {
+     "date": "12-14",
+     "title": "신약 개발주 왜 강하게 뛰었나…지투지바이오 무슨 호재?",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCQWVDcjVrREFxcmFnT3VFVGQ4TDRrcFkxVG5UQ1o1dEtDZ0tISmRoakhqaVNZdGg5ZC1PMFZxSkRueUZXdGVUN2hiR2NvbFlkTkJEQ1AyM1hOU1JmRXA1TzRldnYtN05UUWNfNWM5bm9lWlHSAXdBVV95cUxNdzByaTNkM3VoSF9VMjVqMjdSY0JDck9Cc0RHZy0tdE9hdjgwdVFrWHFfVG45Q2V4TFBMLU9JNFZDWUlJUnMtT2tNWTVTQXFyUmk5S3Fqb05EY0doTm1obngxdlBobWNZV0l3UGVIaHVVYk50UWgyQQ?oc=5"
+    },
+    {
+     "date": "12-14",
+     "title": "[종목 브리핑] 지투지바이오, 14일 외국인·기관 113억원 순매수",
+     "source": "비건뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XaS1iLVM4aTlWSklEYjY3Q1dqd0RCa0xHTkdTSlU5QjZNTkF4RUdvUGRjZDZvYm96V0JpUlE5eUhjUEVoMkhIcjlibFRMTmFyMVM4LWNJTGZpTU5SeHRYd1l5OHA1Zw?oc=5"
+    },
+    {
+     "date": "12-14",
+     "title": "지투지바이오 5만5,100원…대사질환 장기지속 제형 기술이전 옵션 행사",
+     "source": "잡포스트",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIRWRWZ0d0X0J3ZkdEWkFXNmJ5c0ZOVWFlZkd2bzd2RGtpVG1heXJDRUY3b01fNklQNldEbW9HRWNrdEpEVXlqYVZ3QU9kZDhXT0theVRaWU42YnVRUnNRTEo5UkxYWE00eXFHdTRwVlMyd9IBckFVX3lxTFBIRWRWZ0d0X0J3ZkdEWkFXNmJ5c0ZOVWFlZkd2bzd2RGtpVG1heXJDRUY3b01fNklQNldEbW9HRWNrdEpEVXlqYVZ3QU9kZDhXT0theVRaWU42YnVRUnNRTEo5UkxYWE00eXFHdTRwVlMydw?oc=5"
+    }
+   ],
    "scenario": {
-    "재료": "직접 재료 기사 없음",
+    "재료": "12-14 [장중수급포착] 지투지바이오, 외국인/기관 동시 순매수… 주가 +14.96% / 12-14 신약 개발주 왜 강하게 뛰었나…지투지바이오 무슨 호재? / 12-14 [종목 브리핑] 지투지바이오, 14일 외국인·기관 113억원 순매수",
     "자금": "외국인 20일 중 7일 순매수, 누적 -72.7억, 당일 -33.3억 · 기관 당일 +25.4억, 누적 +629.0억",
     "위치": "20일선 대비 +11.8%, 거래대금 평소 0.7배, 고가 대비 밀린 마감",
     "up": 60,
@@ -10940,9 +10965,22 @@
      "i": -0.3
     }
    ],
-   "news": [],
+   "news": [
+    {
+     "date": "12-16",
+     "title": "[특징주] 세미티에스, 반도체 장비 테마 매수세 유입에 강세...물류자동화 시스템 전문기업 부각",
+     "source": "와이드경제",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJaEF6RUR4Q2xNT0t2aUc3bHNSM2k1aU83eHVpU1JCeUJObkpQM011SHUtSUpEZ1d1Y3J3aVlOb2x6d2VXMkEtd1hTcmJreG5xNW1yQWFEckJKQjRNdE9HUG1vZk83aklBeEhwRQ?oc=5"
+    },
+    {
+     "date": "12-15",
+     "title": "HB인베스트, 올해 누적 회수 1100억 돌파…세미티에스도 원금 회수",
+     "source": "뉴스톱",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3OEJDcENCZzhkNkNGaW9XdDJ2MmRwdU9fNG1nMkQzV0NqY2dVRVo2bWtHQ01fSDljWEZvNTNMTzZNamxVeFBuT1lvRFZVWm9GR1BmaUZkZXQ1c3FZTVE?oc=5"
+    }
+   ],
    "scenario": {
-    "재료": "직접 재료 기사 없음",
+    "재료": "12-16 [특징주] 세미티에스, 반도체 장비 테마 매수세 유입에 강세...물류자동화 시스템 전문기업 부각 / 12-15 HB인베스트, 올해 누적 회수 1100억 돌파…세미티에스도 원금 회수",
     "자금": "외국인 20일 중 14일 순매수, 누적 +0.5억, 당일 -3.7억 · 기관 당일 -0.3억, 누적 +1.6억",
     "위치": "20일선 대비 +17.8%, 거래대금 평소 9.4배, 고가권 마감",
     "up": 60,
@@ -11615,25 +11653,25 @@
     },
     {
      "date": "12-16",
-     "title": "AI·HBM 투자 확대에 반도체 장비주 요동… SFA반도체 매수 유입 봇물",
-     "source": "핀포인트뉴스",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FZTNuVWZlZkwtVTljT3IyNmFOclFFZDZuVHBPaHdVZXNBdHJ5VExKNVpadGZhc1VReVQwRzVCMk1zQl9wa0lvTTNmLVozOXpmSXpZVmtIQUpvVUVoZ0xGWGwzY1JKSkRmSzktcWx3LXlXbEHSAXdBVV95cUxQWDVuRGJvcjFGVVpJdjJLR1A3eEQyUjd0VHZscmFwb19tdV9ELVJCM3VfNGdNVlVkY3NLcDdLT1NyUThkQ0lKOVRqTUxOSG9UWE5fcEpRU0pxel92U2p3dU5rNkNGUW85TjlRd0VwSTRWZHJUWnlJRQ?oc=5"
-    },
-    {
-     "date": "12-16",
      "title": "[특징주] SFA반도체, AI·HBM 후공정 수요 확대 기대감에 19%대 급등",
      "source": "와이드경제",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDUkdEeExtbnQ5bS1JbklmSkhQVkcwZmxDMzNDQVBCbFY1cjlMUU1FNXlsWGxiTlNoNGVMcWZJVW14T2gtX0o0VFV4TlFrNG96WDRHUTJvNHY4Y0ZFTC03SnFtalNFR0pqWVdNRQ?oc=5"
     },
     {
      "date": "12-16",
-     "title": "[마감분석] SFA반도체 15.57% 급등 9650원 마감",
-     "source": "재경일보",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnZHgzWktBS1U4SWxpNDRLaWs1Szg3aTNndlhDWVpHRzJLYnZNeGlGSHBWSmxfc1BzRzhLVWJUVUVfYzAzZ0tfUGtfVQ?oc=5"
+     "title": "AI·HBM 투자 확대에 반도체 장비주 요동… SFA반도체 매수 유입 봇물",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FZTNuVWZlZkwtVTljT3IyNmFOclFFZDZuVHBPaHdVZXNBdHJ5VExKNVpadGZhc1VReVQwRzVCMk1zQl9wa0lvTTNmLVozOXpmSXpZVmtIQUpvVUVoZ0xGWGwzY1JKSkRmSzktcWx3LXlXbEHSAXdBVV95cUxQWDVuRGJvcjFGVVpJdjJLR1A3eEQyUjd0VHZscmFwb19tdV9ELVJCM3VfNGdNVlVkY3NLcDdLT1NyUThkQ0lKOVRqTUxOSG9UWE5fcEpRU0pxel92U2p3dU5rNkNGUW85TjlRd0VwSTRWZHJUWnlJRQ?oc=5"
+    },
+    {
+     "date": "12-16",
+     "title": "SFA반도체 주가 17% 급등…기관 315만주 순매수 이후 외국인 가세",
+     "source": "톱스타뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tOWlpOFZuMlVJNFZqQ0FTQzItU1VrUi1zeXZXV2FOejl5OVNLSFhKeHI5YzhXOE00cTZidkNmNndDNlVGdExPVjFQS0VaRXVsOE0tM0xtM19mRkEtaHdwUzVtd25IYXczT0R3V1g3cjIzZw?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-16 [장중수급포착] SFA반도체, 외국인/기관 동시 순매수… 주가 +4.19% / 12-16 코스닥 '하락'...심텍·SFA반도체·미래에셋벤처투자는 '껑충' / 12-16 AI·HBM 투자 확대에 반도체 장비주 요동… SFA반도체 매수 유입 봇물",
+    "재료": "12-16 [장중수급포착] SFA반도체, 외국인/기관 동시 순매수… 주가 +4.19% / 12-16 코스닥 '하락'...심텍·SFA반도체·미래에셋벤처투자는 '껑충' / 12-16 [특징주] SFA반도체, AI·HBM 후공정 수요 확대 기대감에 19%대 급등",
     "자금": "외국인 20일 중 8일 순매수, 누적 -286.6억, 당일 +46.6억 · 기관 당일 +25.8억, 누적 +437.7억",
     "위치": "20일선 대비 +12.4%, 거래대금 평소 4.7배, 고가권 마감",
     "up": 50,
@@ -12306,15 +12344,15 @@
     },
     {
      "date": "12-16",
-     "title": "조명현 세미파이브 대표 \"K반도체 생태계 하나로 묶어 경쟁력 키울 것\"",
-     "source": "아이뉴스24",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rTGloWFp3UnhPaHFxcUhDcjRKV1A4Ykk0Zm4yLTVMRWVtZEUtMV9QLUM3VGE0dWhOUDM0NGdEb3hnUXMtZ2huLW5aWQ?oc=5"
-    },
-    {
-     "date": "12-16",
      "title": "세미파이브, K-반도체 밸류체인 허브 도약…IP부터 양산까지 연결",
      "source": "테크월드",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtUUZPWHhjZlhsSk01NDJFdWZMS0xLZGVRenNOTDFQLUNhVFNIMU5TM1RKdHBuZGZHTjM0bk9NdHpTZHEwVEJGLWUtRDZTUzZFdmRMaWlGYllhUFFLWVpmUU1pXzQ4RWtk?oc=5"
+    },
+    {
+     "date": "12-16",
+     "title": "조명현 세미파이브 대표 \"K반도체 생태계 하나로 묶어 경쟁력 키울 것\"",
+     "source": "아이뉴스24",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rTGloWFp3UnhPaHFxcUhDcjRKV1A4Ykk0Zm4yLTVMRWVtZEUtMV9QLUM3VGE0dWhOUDM0NGdEb3hnUXMtZ2huLW5aWQ?oc=5"
     },
     {
      "date": "12-16",
@@ -12324,7 +12362,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-16 세미파이브 \"ASIC 설계 플랫폼으로 K-반도체 밸류체인 연결\" / 12-16 세미파이브, 양자컴퓨터·AI 해킹 동시 방어 '동형암호' 핵심 기업…'맞춤형 필수 하드웨어' 주목 / 12-16 조명현 세미파이브 대표 \"K반도체 생태계 하나로 묶어 경쟁력 키울 것\"",
+    "재료": "12-16 세미파이브 \"ASIC 설계 플랫폼으로 K-반도체 밸류체인 연결\" / 12-16 세미파이브, 양자컴퓨터·AI 해킹 동시 방어 '동형암호' 핵심 기업…'맞춤형 필수 하드웨어' 주목 / 12-16 세미파이브, K-반도체 밸류체인 허브 도약…IP부터 양산까지 연결",
     "자금": "외국인 20일 중 11일 순매수, 누적 +37.0억, 당일 -40.4억 · 기관 당일 +29.8억, 누적 +27.7억",
     "위치": "20일선 대비 +27.7%, 거래대금 평소 6.9배, 고가권 마감",
     "up": 50,
@@ -17505,9 +17543,28 @@
      "i": 1.2
     }
    ],
-   "news": [],
+   "news": [
+    {
+     "date": "12-16",
+     "title": "전장·소재 경쟁력이 가른 승부…아모그린텍·LG화학 강세 눈길",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkSGNXUXFMSFNOU0txbkhsSDJCUEF5Zi00UWVMTUV2NDdVbFNsTzRoaWpxWWtJM29qVW1KSndVMHVDMC13dmxDX3J3N2hGYkM3TXF6X0ktXzF2b21KMGV1Z2JBRHlxQ3J2dlFYQ0hPR1FGeDDSAXdBVV95cUxQczNHblJhdHowZXFDdFVaZzRLNVcxaFBRaTRUU1BKNUo2aW9mODN4YkRXMHpFNTFWczlucXhONTYxcnpaUFRoZXJtek5EcGJXR2MwUGZzWENDbEUyX25aeE9lQTBwNUdwQ0FwaHZEX0J4aUpZcjNSZw?oc=5"
+    },
+    {
+     "date": "12-16",
+     "title": "전력망 고도화가 돈 부른다… 일진전기·아모그린텍 수급 유입 주목",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QOFBnak5XelNGcVZVdFdheWgxN1JGdVJmWUcxTDJyeHdKSWd6dko5eHN4VnpPMmN3aU1KR0YtRVBxZ1o2OXIyb1llSW9OQWFMc2pOWmZhcUR6WGtnWlU2RzJJbkRjelRwTHR0QUlWX2J0UW_SAXdBVV95cUxPN2xucXBENU1vZnVGT3F5UEI0U25NTTg1ZUN6M1FjMFg1TWhmSGtIVWh5Q0YxTnoyTGN2em5Ka3BtUWpGUW8yRklzSU9Mem5WVFBScmpUSTBVWVVkMjV0eUpyVlpMdEFZbkh5RWNPVzlYbFVYbk1CWQ?oc=5"
+    },
+    {
+     "date": "12-16",
+     "title": "가격 경쟁력 앞세운 LFP 확산… LG엔솔·아모그린텍 기회와 변수",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aZ3VpanlwcC13RlFfM3ptZzE3Z014cG8xVTdXYWVBNHhEdUlldGV4UjlycjRaVloxRENtWXowRmxiQ1N2cEUwUlE1TEpYalF0cG93TTB5YjNJam9aWm1lOF9Qb1huemFDdTZoYnlWTklmQknSAXdBVV95cUxQYlZ4RWJ0ZExBNi1vMjdwSUNpcW8tTGVXWF9CMjkwLUV5cHU1N0gxd29EemlZRVVUUGRac0tIbzVTenRhZzdOMFJGVHNiZWVhNUQ5ejNoN0FfczN6ZXNjakVmTkdGR2YtdloxSGpwY24waUZXYjU4OA?oc=5"
+    }
+   ],
    "scenario": {
-    "재료": "직접 재료 기사 없음",
+    "재료": "12-16 전장·소재 경쟁력이 가른 승부…아모그린텍·LG화학 강세 눈길 / 12-16 전력망 고도화가 돈 부른다… 일진전기·아모그린텍 수급 유입 주목 / 12-16 가격 경쟁력 앞세운 LFP 확산… LG엔솔·아모그린텍 기회와 변수",
     "자금": "외국인 20일 중 11일 순매수, 누적 -1.5억, 당일 -3.7억 · 기관 당일 +1.2억, 누적 +4.9억",
     "위치": "20일선 대비 +19.8%, 거래대금 평소 7.0배, 고가권 마감",
     "up": 50,
@@ -18188,7 +18245,7 @@
      "date": "12-16",
      "title": "한국피아이엠, 로봇 사업 확대 속 무상증자 추진",
      "source": "한스경제",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5OVVqWkozeTZuUnR3OENzZ3pLZklZWGFxcXdEZ203OF9lWjVfb0RYdEhRSWNsUHFPR0hBNGVVZDBkT2RRcUlSTElYaTV2S00tdVZGNEJNZ0FiRWQ1c25ELUtUZ1QtVnNWM19mWtIBb0FVX3lxTE01MzJzelJXM1VCVFpFd2todnRaVEJhMTRGSE9mLVVhUzVsZDB3RFQ2QlhkTVR4cmhGMnVQdy1rNG1Fem5YTkhtUnM2bmlHN0xVLThWcUUyNEVxWVFFWUoxZ1pBSVZYTkxpazBncUlnUQ?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBobkluMG0zSnRUU2NFdlVDbFc0YUcwNEUxQTFfMlNwS2kzQnFwNmFTdF9zcW5QckotU2NIWkdSRHZtSU93X3p3UTh1cUx1X2tQaUZDMXJOMmRWeTNaOUk4eE44M29GZzRGUjZV0gFvQVVfeXFMTTUzMnN6UlczVUJUWkV3a2h2dFpUQmExNEZIT2YtVWFTNWxkMHdEVDZCWGRNVHhyaEYydVB3LWs0bUV6blhOSG1SczZuaUc3TFUtOFZxRTI0RXFZUUVZSjFnWkFJVlhOTGlrMGdxSWdR?oc=5"
     },
     {
      "date": "12-16",
@@ -22799,15 +22856,15 @@
     },
     {
      "date": "12-16",
-     "title": "넥스트칩 주가, 급등세... 무슨 회사길래?",
-     "source": "금강일보",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vaEY0R3M1QmJ4NUNOcHlyZ2dUdTZnN3NBSEV0cE5fMk84SEF0SzNLYnpLNnhOWGNuWjdJZDJtZTY5RWM5cXFSMmdKclJKelp5Y0FUVnBhdkt6T1ZUTVlreGpNMm5XaXdx?oc=5"
-    },
-    {
-     "date": "12-16",
      "title": "[특징주] 넥스트칩, 자율주행 테마 수급 집중에 급등...차량용 영상인식 반도체 전문기업 부각",
      "source": "와이드경제",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wczQ4N2ZuWV82UXc4cGtpdERZMTJNMVZSMWd4N2JGRldwSGpUSFQ1SGtadTQwRDA3dXNLWGNpT1FDeFJLaTBzdVFwa1pOU1V0S2Z4UU9LWWl0aGF6TUtocS13S3VLT0hSYTMwaQ?oc=5"
+    },
+    {
+     "date": "12-16",
+     "title": "넥스트칩 주가, 급등세... 무슨 회사길래?",
+     "source": "금강일보",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vaEY0R3M1QmJ4NUNOcHlyZ2dUdTZnN3NBSEV0cE5fMk84SEF0SzNLYnpLNnhOWGNuWjdJZDJtZTY5RWM5cXFSMmdKclJKelp5Y0FUVnBhdkt6T1ZUTVlreGpNMm5XaXdx?oc=5"
     },
     {
      "date": "12-16",
@@ -22823,7 +22880,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-16 넥스트칩·퓨런티어 주가 덩실덩실… ADAS 밸류체인 상승탄력 이어질까 / 12-16 넥스트칩 주가, 급등세... 무슨 회사길래? / 12-16 [특징주] 넥스트칩, 자율주행 테마 수급 집중에 급등...차량용 영상인식 반도체 전문기업 부각",
+    "재료": "12-16 넥스트칩·퓨런티어 주가 덩실덩실… ADAS 밸류체인 상승탄력 이어질까 / 12-16 [특징주] 넥스트칩, 자율주행 테마 수급 집중에 급등...차량용 영상인식 반도체 전문기업 부각 / 12-16 넥스트칩 주가, 급등세... 무슨 회사길래?",
     "자금": "외국인 20일 중 9일 순매수, 누적 -0.1억, 당일 +0.8억 · 기관 당일 -0.0억, 누적 -0.0억",
     "위치": "20일선 대비 +25.4%, 거래대금 평소 64.5배, 고가권 마감",
     "up": 40,
@@ -25558,25 +25615,25 @@
     },
     {
      "date": "12-16",
-     "title": "삼성전자 DX부문 임원 600명 전원 내년 연봉 동결…“실적 부진 책임 통감”",
-     "source": "경향신문",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Cc0FKT2hSY0Q4YjdzY1hDNHh4TmJnWmFaSmdWTnFjVmpFWjBGQmdyN2RIMlhBV1k3VWZrNnhaSkN4bGxXZHBhZUJqUHUyQkU2aUoxMFVvY2pCd9IBX0FVX3lxTE5MbHBqSXp1UTM1MXBmNGs2U2FxbDhWUjlsUzQ3VG95YU5wWmhTVFBzSm1HQWVwVWZsdXNLdS1EN3dZWTdHUG5QX29ZQXJodVg1dmtnV0Raa3VfdmEyeVZB?oc=5"
+     "title": "삼성전자, 생활가전 B2B 전략 결실…美 기업 고객 늘린다",
+     "source": "블로터",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkd0lVZVRLRE85VjNaSGxjWUJHY1ZiT2VZWU5Bb3h4WnJRZjdpcTdPRHc0bllKVW1oWm50ZzEybXo5MDVRaVFucm5KLVFwMDF4YjNYa0tFY2o0ZnBWZml0NUhSTTRyQWww0gFsQVVfeXFMTlhvQWJ3UDlKMTBfdnpJdFlVMWJUTmZ5RWVyZW9lYUtGbVR6ZlJnMmZZZENGc2REaDFlQnl4dTd4RTZ2b2pfOXJ5Y1RMWXdyUkc5UC1OS0N2bjlyOUFZaTE5elBiUWdsd1V3QW5j?oc=5"
     },
     {
      "date": "12-16",
-     "title": "삼성전자 “4F² D램 상용화 열어둬”···SK하이닉스·마이크론과 다른 길",
-     "source": "시사저널e",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FamRxajFfcXlBRGZDYWs2ZjdfcTRCT0Y0Nm4tT21WOXZMNFR5MFI4NDk3RFEwcHg4cTVxaDdhdnUtall0Q3Y1Q0puMzIwby1kNHNYVHRnbGFrcDAtN1V2eHp2SVN3OUF1SWNtRk15MzdLZ9IBdkFVX3lxTE1JZmRNdGl3M0ttQkl1dGpWNE9penRmbWdqYUhxbFR5RzZBdm1LZGlxaDNuSmRKOTlMUy04TUFtMGVvUjkxOThUTWxlRGkwRXpfTENuMV95enRFaWpRQ2RGSzc0WW1YN2RRMmtYTXhUX3JRZEtsdEE?oc=5"
+     "title": "삼성전자 DX부문 임원 600여명 연봉 동결…노태문 \"흑자 전환 최우선",
+     "source": "디지털데일리",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vanliMnAwNUM5Z0JfUFc3Rk43MUs5dHdQLUlUMjVYejBPb2VRVDYyT2FwelRiNmlNNDEzVWZzTXpCamh3S1p5N1JscjVnM042U0dYdnVzUHRLdUViMEI3dUtpeFo?oc=5"
     },
     {
      "date": "12-16",
-     "title": "가전·스마트폰 부진 탈출 전략 모색...삼성전자, 글로벌 전략협의회",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFeVhiT2pUcEM4czVFUkktRnVOSmN3d0huSmpTZTlUTnFIWk5EMFdsYUlRamlKWmJCQkJFVWlMRXhTUVdYNHlLbDhhbkR5cnNjNzVWSndtOEs0OWRT?oc=5"
+     "title": "삼성전자 글로벌 전략회의…완제품 부진 돌파구 찾을까",
+     "source": "매일경제 마켓",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MZkRBekJCTlJRejFUN3pON1hTV2FqZXg0YjVGWWJBQmNsa2pRMFVzOV9acjNMb2JoeXhUVU54R3pxd3l0T3ZTZzJobkZtYjNtbmc?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-16 '연봉 0%' 초강수…삼성전자 임원 600명 결국 결단 내렸다 / 12-16 삼성SDI, 삼성전자 휴머노이드 배터리 '투트랙' 전략 / 12-16 삼성전자 DX부문 임원 600명 전원 내년 연봉 동결…“실적 부진 책임 통감”",
+    "재료": "12-16 '연봉 0%' 초강수…삼성전자 임원 600명 결국 결단 내렸다 / 12-16 삼성SDI, 삼성전자 휴머노이드 배터리 '투트랙' 전략 / 12-16 삼성전자, 생활가전 B2B 전략 결실…美 기업 고객 늘린다",
     "자금": "외국인 20일 중 7일 순매수, 누적 -21,275.5억, 당일 -2,072.8억 · 기관 당일 +1,253.3억, 누적 +6,905.4억",
     "위치": "20일선 대비 -5.4%, 거래대금 평소 0.9배, 고가권 마감",
     "up": 70,
@@ -26947,10 +27004,10 @@
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb3o0c2J1Y1NoTW14a25oZ3FILUQ4OTgtbG12LUwxVWxwTjBLdEp0T1ZNaXJkOGF6STVSaGJRb0EzZlc5bmJKYzJrNFE5VHBFc21tN1JfUEg0UnFwa3E0ZXZnVzZUMmM3cFRRcUltQlJZNl9NbkhLcGNNSlhkYVNpSlFJRQ?oc=5"
     },
     {
-     "date": "12-16",
-     "title": "[마감 시황] 코스피, 상승 마감…SK스퀘어·삼성전기 강세",
-     "source": "필드뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FOHo0QXl5QWl2SWYyQTl3NXlwNVhkaWthXzFqRTlpX2xqRmFyTDFjRHpfYnRMTlZncWR6dG1LNDVYS0ZSWFRHTlJqY1p4QzJXcDgzc2EzU2VzdklSVnUtM2hqd2xLN3Vl0gFsQVVfeXFMTXZjTnMtMjdyOC04RE1kUWI0bTA0d3ppcjdQdUQtR1RuOVR2bENRaTY5VUJ3Ql9fYnZMSWJDZDZQQlREc3FrNFkzYWY3b0thdDdFeWhVRDhLSDdIMlR4MEtEWkZvS2dtbWsycXBj?oc=5"
+     "date": "12-15",
+     "title": "삼성전기, 역대급 실적에 임직원 격려금 300% 쏜다",
+     "source": "아이뉴스24",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13aVE2VlZfS2g0N3FQUWM1OWFPd210Tlh3TWJWby1QZG1paXM3NzBBQ08wckR5dGZUNUZiM19EeEtoaGpNRktPbWhUQQ?oc=5"
     },
     {
      "date": "12-15",
