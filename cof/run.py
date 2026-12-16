@@ -156,6 +156,14 @@ def main():
     except Exception as e:
         log("score", f"채점 실패: {e}")
 
+    # 3거래일 전 스윙 신호 → 지금까지 결과 (스윙 탭 맨 위에 표시)
+    try:
+        lb = scorecard.lookback(panel, OUT, day, live)
+        if lb:
+            log("score", f"3일 전({lb['signal_date']}) 스윙 {lb['groups']['전체']['n']}종목 평균 {lb['groups']['전체']['avg']}% (시장 {lb['bench']}%)")
+    except Exception as e:
+        log("score", f"3일 전 스윙 결과 실패: {e}")
+
     # 과거 검증은 일주일에 한 번만 다시 계산 (실패해도 오늘 결과에는 영향 없음)
     if not live and backtest.needs_update():
         try:
