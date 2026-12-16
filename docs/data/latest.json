@@ -1,6 +1,6 @@
 {
  "date": "20261216",
- "generated_at": "2026-12-16 22:08",
+ "generated_at": "2026-12-16 22:13",
  "live": false,
  "criteria": {
   "단타": "거래대금 x3 · +5~25% · CLV 0.6 · 당일+전일 수급 · 테마 동반 (4/5 이상)",
@@ -3420,12 +3420,6 @@
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XY1NHUGtOc2M3R1VoRjFnOWgzeVBjVTVHVXM1Q3dIRmFsOG5pSDA2OE9SbHA4M2FURHFNUHhZR0FTNjVJTzJ2WHFUM1U2RE0zMFE?oc=5"
     },
     {
-     "date": "12-14",
-     "title": "프로티나, ‘AET 2026’서 AI 바이오파운드리 북미 시장 공략",
-     "source": "더바이오",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pT0lpREJGeTJqeXJzazVtdlh6b0lVZkdZLWxqZ0N1b1lnN2FPR080MjAwRFJfTXJ1cURpUFJrellpbVUyQWs3aHdJbFpNR1kzV042QkNIVkp2eXF4NEx6ZEFJc004cUVVaC1ZdNIBcEFVX3lxTE1fajFScWduYzdOWThheF9qNk5DVUF6TWxldjZsb3lSRVFxdktCamktVTVuTEV4SlRQQ19PQ0VyblpGNlBwNnhhc1ZqOEVnSjQyV0JrNDBVOVRTUlJscW5OaDFhUWIzQlNiZzljMk1QRjM?oc=5"
-    },
-    {
      "date": "12-15",
      "title": "프로티나, 美 ‘AET 2026’서 AI 바이오파운드리 서비스 소개",
      "source": "팜뉴스",
@@ -3436,10 +3430,16 @@
      "title": "프로티나, 美 항체학회서 AI 바이오파운드리 북미 시장 공략",
      "source": "뉴스핌",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzNnNmaGUyTW1CQ0RoYUduZFljUEhBejNFTTZNVVBXZ2JTYUNJTDlBNzk4RWVqcjRpYTNUMzlOcmlXT3pMZVdLQ19DbnI3aTc3LU5wUHNVdENpMFpm?oc=5"
+    },
+    {
+     "date": "12-14",
+     "title": "프로티나, ‘AET 2026’서 AI 바이오파운드리 북미 시장 공략",
+     "source": "더바이오",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pT0lpREJGeTJqeXJzazVtdlh6b0lVZkdZLWxqZ0N1b1lnN2FPR080MjAwRFJfTXJ1cURpUFJrellpbVUyQWs3aHdJbFpNR1kzV042QkNIVkp2eXF4NEx6ZEFJc004cUVVaC1ZdNIBcEFVX3lxTE1fajFScWduYzdOWThheF9qNk5DVUF6TWxldjZsb3lSRVFxdktCamktVTVuTEV4SlRQQ19PQ0VyblpGNlBwNnhhc1ZqOEVnSjQyV0JrNDBVOVRTUlJscW5OaDFhUWIzQlNiZzljMk1QRjM?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-15 프로티나, AET 2026서 북미 공략…제약사·바이오텍 6곳 미팅 / 12-15 프로티나, ‘AET 2026’서 AI 바이오파운드리 북미 공략…트위스트와 PoC 첫 공개 / 12-14 프로티나, ‘AET 2026’서 AI 바이오파운드리 북미 시장 공략",
+    "재료": "12-15 프로티나, AET 2026서 북미 공략…제약사·바이오텍 6곳 미팅 / 12-15 프로티나, ‘AET 2026’서 AI 바이오파운드리 북미 공략…트위스트와 PoC 첫 공개 / 12-15 프로티나, 美 ‘AET 2026’서 AI 바이오파운드리 서비스 소개",
     "자금": "외국인 20일 중 8일 순매수, 누적 -115.6억, 당일 -16.0억 · 기관 당일 +15.9억, 누적 +300.7억",
     "위치": "20일선 대비 +9.1%, 거래대금 평소 0.6배, 고가 대비 밀린 마감",
     "up": 70,
@@ -4106,9 +4106,9 @@
     },
     {
      "date": "12-16",
-     "title": "에어부산·진에어·에어서울 연탄 나눔 봉사활동",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yMUg3WWlReFladUFHNjNZQ1RDekRhaU9LSzIxQlRiSmVoWWtJMWFtMmxmRmRFNWprQnNvbFJGODFjcWQ1VDRlR004Y3NjTGREd2ROUHB3TXBhOGRKYzBBMHl6R0xVdks4cmfSAW9BVV95cUxPbVBIVXBDZ3I4dXhtUjByZkh1WHpzaVNVcmxCUDVxX0RyVGxNbHJZd3o5OU5zQ0d5SWI3RXg4c29zVU1BdVQ4M0dPWnpXcXBmYVBqSVo4RzF1UUNqZ0JJTVI1MlJacHZuWV9lS2tHYTQ?oc=5"
+     "title": "‘통합 진에어’에 맞서 생존전략 다시 짜는 LCC…간판 바꾸고 체질 개선 [韓 항공산업 새판]",
+     "source": "이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvd0hWemNYTUdOLWRSNklZcU1rdW4wUDA0dDQ5QS11UVVqRWNBbElMbDE3dDhmTWttemltcFVmMDh6enB0R1VjamVzdkZXdzQ0QjdUbQ?oc=5"
     },
     {
      "date": "12-16",
@@ -4118,19 +4118,19 @@
     },
     {
      "date": "12-16",
-     "title": "‘통합 진에어’에 맞서 생존전략 다시 짜는 LCC…간판 바꾸고 체질 개선 [韓 항공산업 새판]",
-     "source": "이투데이",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvd0hWemNYTUdOLWRSNklZcU1rdW4wUDA0dDQ5QS11UVVqRWNBbElMbDE3dDhmTWttemltcFVmMDh6enB0R1VjamVzdkZXdzQ0QjdUbQ?oc=5"
+     "title": "에어부산·진에어·에어서울 연탄 나눔 봉사활동",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yMUg3WWlReFladUFHNjNZQ1RDekRhaU9LSzIxQlRiSmVoWWtJMWFtMmxmRmRFNWprQnNvbFJGODFjcWQ1VDRlR004Y3NjTGREd2ROUHB3TXBhOGRKYzBBMHl6R0xVdks4cmfSAW9BVV95cUxPbVBIVXBDZ3I4dXhtUjByZkh1WHpzaVNVcmxCUDVxX0RyVGxNbHJZd3o5OU5zQ0d5SWI3RXg4c29zVU1BdVQ4M0dPWnpXcXBmYVBqSVo4RzF1UUNqZ0JJTVI1MlJacHZuWV9lS2tHYTQ?oc=5"
     },
     {
      "date": "12-16",
-     "title": "에어부산·진에어·에어서울 임직원, 부산 범일동서 연탄 나눔",
-     "source": "매일일보",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85V3NaNEhNRVdDWmxHdThZSGZuSFBubGV2V0VFTHhmTUQ5TFZUTUVtRUg5VEtJTUlLQnNMWXZNcEFnMGU4UUlOaWFodjBrSGYwLUVjWnBvTEU5dW1uMEhjeG5UcWY?oc=5"
+     "title": "통합 앞둔 진에어, 리스 부채 늘고 이행강제금까지 재무 부담 커져",
+     "source": "뉴데일리 경제",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12R2c4MS1iNGlIcENJMXl5OXF2ek9FNUdKTGJ0TGpQb29pQkhsSUE5Q25GYVBvZ2ZVc05fcWhuaWNxeTI5c0dzZklJTmtobExtMExzV21mVTk1aWtRbi1nZlV1VkRkVFhxYVM0ZGdzbHN4OVV5Z2xaVFZoTdIBgAFBVV95cUxQTkVQTmtyWU5pakJEWWNjQTN2bGdsdVBZdVd3R1BDNGx2TmtOYWdJTWJiVENhb3VMZGd0WjBvbWRnaFZhR0wtZ3NYMllQYTZYc0ZXTGc4aEl6WFp4TkIzNUlycFg1LVdscmNiTThURjdLYVhwRm1HTjhjUGFmU0hkZw?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-16 에어부산·진에어·에어서울 임직원 '사랑의 연탄 나눔 봉사' / 12-16 에어부산·진에어·에어서울 연탄 나눔 봉사활동 / 12-16 에어부산·진에어·에어서울 연탄 봉사",
+    "재료": "12-16 에어부산·진에어·에어서울 임직원 '사랑의 연탄 나눔 봉사' / 12-16 ‘통합 진에어’에 맞서 생존전략 다시 짜는 LCC…간판 바꾸고 체질 개선 [韓 항공산업 새판] / 12-16 에어부산·진에어·에어서울 연탄 봉사",
     "자금": "외국인 20일 중 13일 순매수, 누적 +59.5억, 당일 -5.3억 · 기관 당일 +9.3억, 누적 +97.9억",
     "위치": "20일선 대비 +10.2%, 거래대금 평소 1.3배, 고가 대비 밀린 마감",
     "up": 70,
@@ -4803,12 +4803,6 @@
     },
     {
      "date": "12-16",
-     "title": "“HK이노엔, ‘케이캡’ 일본 뚫고 세계 3대 시장 퍼즐 완성…내년 1월 美 FDA 주목”",
-     "source": "뉴스퀘스트",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuX1lZQTUyM2I1SWZZSllyaVcwU25tOTVhQlR5bmNNWEs1WWlXMGJvcFV5Y1BtMFRoNk01LVN3aG1sVF85WXZMeVZQbEhUWl9ZVTVFa0hqejNOZ25mSU9iYmpBdkF6SGRoSEdBMnNTVQ?oc=5"
-    },
-    {
-     "date": "12-16",
      "title": "HK이노엔 ‘케이캡’ “일본 P-CAB 시장 정면승부 나선다",
      "source": "사이언스엠디뉴스",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrRUtJelMyT1VsRTBqd1c3ZkdFbm1SSTRXZmU5ZWZhSGNRbmdiclBMU1pPOEI4eW42dlprWFFCMGcteDlVbkg3RE5QdDlMU0VtRlpEVTFLZEFpRlU?oc=5"
@@ -4818,10 +4812,16 @@
      "title": "[헬로스톡] 12/16 주목할 종목 : HK이노엔·이마트·고려아연·제주항공",
      "source": "헬로티",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TdTJ1d0F6aWR5SFNfODNXX0VJUUhZTF9ZNmk0ZUZxUFpuSEhXc3RZenZXbVBONlRtUnFBUGxTNm1neVQ0eU9kSGJ5WkJGWlNsVDg5ZWVNNnduZVYyTUdF?oc=5"
+    },
+    {
+     "date": "12-16",
+     "title": "“HK이노엔, ‘케이캡’ 일본 뚫고 세계 3대 시장 퍼즐 완성…내년 1월 美 FDA 주목”",
+     "source": "뉴스퀘스트",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuX1lZQTUyM2I1SWZZSllyaVcwU25tOTVhQlR5bmNNWEs1WWlXMGJvcFV5Y1BtMFRoNk01LVN3aG1sVF85WXZMeVZQbEhUWl9ZVTVFa0hqejNOZ25mSU9iYmpBdkF6SGRoSEdBMnNTVQ?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-16 HK이노엔 케이캡, 美 허가 임박에 상업화 기대감 '확대' / 12-15 HK이노엔, 케이캡 완제품 수출ㆍ기술료로 해외 수익원 확대 / 12-16 “HK이노엔, ‘케이캡’ 일본 뚫고 세계 3대 시장 퍼즐 완성…내년 1월 美 FDA 주목”",
+    "재료": "12-16 HK이노엔 케이캡, 美 허가 임박에 상업화 기대감 '확대' / 12-15 HK이노엔, 케이캡 완제품 수출ㆍ기술료로 해외 수익원 확대 / 12-16 HK이노엔 ‘케이캡’ “일본 P-CAB 시장 정면승부 나선다",
     "자금": "외국인 20일 중 7일 순매수, 누적 -18.4억, 당일 -13.0억 · 기관 당일 +7.9억, 누적 +137.6억",
     "위치": "20일선 대비 +4.8%, 거래대금 평소 0.9배, 고가 대비 밀린 마감",
     "up": 70,
@@ -8234,15 +8234,15 @@
     },
     {
      "date": "12-14",
-     "title": "신약 개발주 왜 강하게 뛰었나…지투지바이오 무슨 호재?",
-     "source": "핀포인트뉴스",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCQWVDcjVrREFxcmFnT3VFVGQ4TDRrcFkxVG5UQ1o1dEtDZ0tISmRoakhqaVNZdGg5ZC1PMFZxSkRueUZXdGVUN2hiR2NvbFlkTkJEQ1AyM1hOU1JmRXA1TzRldnYtN05UUWNfNWM5bm9lWlHSAXdBVV95cUxNdzByaTNkM3VoSF9VMjVqMjdSY0JDck9Cc0RHZy0tdE9hdjgwdVFrWHFfVG45Q2V4TFBMLU9JNFZDWUlJUnMtT2tNWTVTQXFyUmk5S3Fqb05EY0doTm1obngxdlBobWNZV0l3UGVIaHVVYk50UWgyQQ?oc=5"
-    },
-    {
-     "date": "12-14",
      "title": "[종목 브리핑] 지투지바이오, 14일 외국인·기관 113억원 순매수",
      "source": "비건뉴스",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XaS1iLVM4aTlWSklEYjY3Q1dqd0RCa0xHTkdTSlU5QjZNTkF4RUdvUGRjZDZvYm96V0JpUlE5eUhjUEVoMkhIcjlibFRMTmFyMVM4LWNJTGZpTU5SeHRYd1l5OHA1Zw?oc=5"
+    },
+    {
+     "date": "12-14",
+     "title": "신약 개발주 왜 강하게 뛰었나…지투지바이오 무슨 호재?",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCQWVDcjVrREFxcmFnT3VFVGQ4TDRrcFkxVG5UQ1o1dEtDZ0tISmRoakhqaVNZdGg5ZC1PMFZxSkRueUZXdGVUN2hiR2NvbFlkTkJEQ1AyM1hOU1JmRXA1TzRldnYtN05UUWNfNWM5bm9lWlHSAXdBVV95cUxNdzByaTNkM3VoSF9VMjVqMjdSY0JDck9Cc0RHZy0tdE9hdjgwdVFrWHFfVG45Q2V4TFBMLU9JNFZDWUlJUnMtT2tNWTVTQXFyUmk5S3Fqb05EY0doTm1obngxdlBobWNZV0l3UGVIaHVVYk50UWgyQQ?oc=5"
     },
     {
      "date": "12-14",
@@ -8252,7 +8252,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-14 [장중수급포착] 지투지바이오, 외국인/기관 동시 순매수… 주가 +14.96% / 12-14 신약 개발주 왜 강하게 뛰었나…지투지바이오 무슨 호재? / 12-14 [종목 브리핑] 지투지바이오, 14일 외국인·기관 113억원 순매수",
+    "재료": "12-14 [장중수급포착] 지투지바이오, 외국인/기관 동시 순매수… 주가 +14.96% / 12-14 [종목 브리핑] 지투지바이오, 14일 외국인·기관 113억원 순매수 / 12-14 신약 개발주 왜 강하게 뛰었나…지투지바이오 무슨 호재?",
     "자금": "외국인 20일 중 7일 순매수, 누적 -72.7억, 당일 -33.3억 · 기관 당일 +25.4억, 누적 +629.0억",
     "위치": "20일선 대비 +11.8%, 거래대금 평소 0.7배, 고가 대비 밀린 마감",
     "up": 60,
@@ -12332,15 +12332,15 @@
    "news": [
     {
      "date": "12-16",
-     "title": "세미파이브, 양자컴퓨터·AI 해킹 동시 방어 '동형암호' 핵심 기업…'맞춤형 필수 하드웨어' 주목",
-     "source": "프라임경제",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XcEdET2FNVm02OUFSWXlHWGtHdVp2ckhHeXNrZ091WmJmRW5hbVVYNmlndFZkYTBXVEQ2LXVSRHJWUXk4ci1IZ0tfN1ZGRmYwaURuaGxaVmZtQ1dWT2RjWVVMa0RTNU1TTXFvVw?oc=5"
-    },
-    {
-     "date": "12-16",
      "title": "세미파이브 \"ASIC 설계 플랫폼으로 K-반도체 밸류체인 연결\"",
      "source": "디일렉",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JbFduNmRmaXRDWlJKcE1BenNMT1U4dHZXWGdHZ0N0OXZSX05Rc3BtRTFQVlU3a2E0V2lndC0xNWVNZ2xSMng5cnRiUG9NQkY3Q250eWhFd0RFR0tOQmFuOW80aUxNQQ?oc=5"
+    },
+    {
+     "date": "12-16",
+     "title": "세미파이브, 양자컴퓨터·AI 해킹 동시 방어 '동형암호' 핵심 기업…'맞춤형 필수 하드웨어' 주목",
+     "source": "프라임경제",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XcEdET2FNVm02OUFSWXlHWGtHdVp2ckhHeXNrZ091WmJmRW5hbVVYNmlndFZkYTBXVEQ2LXVSRHJWUXk4ci1IZ0tfN1ZGRmYwaURuaGxaVmZtQ1dWT2RjWVVMa0RTNU1TTXFvVw?oc=5"
     },
     {
      "date": "12-16",
@@ -12362,7 +12362,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-16 세미파이브, 양자컴퓨터·AI 해킹 동시 방어 '동형암호' 핵심 기업…'맞춤형 필수 하드웨어' 주목 / 12-16 세미파이브 \"ASIC 설계 플랫폼으로 K-반도체 밸류체인 연결\" / 12-16 세미파이브, K-반도체 밸류체인 허브 도약…IP부터 양산까지 연결",
+    "재료": "12-16 세미파이브 \"ASIC 설계 플랫폼으로 K-반도체 밸류체인 연결\" / 12-16 세미파이브, 양자컴퓨터·AI 해킹 동시 방어 '동형암호' 핵심 기업…'맞춤형 필수 하드웨어' 주목 / 12-16 세미파이브, K-반도체 밸류체인 허브 도약…IP부터 양산까지 연결",
     "자금": "외국인 20일 중 11일 순매수, 누적 +37.0억, 당일 -40.4억 · 기관 당일 +29.8억, 누적 +27.7억",
     "위치": "20일선 대비 +27.7%, 거래대금 평소 6.9배, 고가권 마감",
     "up": 50,
@@ -14381,15 +14381,15 @@
    "news": [
     {
      "date": "12-14",
-     "title": "[리포트 브리핑]나노신소재, 'CNT 도전재 성장에 더해지는 태양전지 소재' NR - 상상인증권",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5keTFVNzFwZHpRS2dLUDg2aE96Zng4Q2NJZmNZXzk3TzcwUnhhazRPRTVFaFZZY1g4MnJkdVhiZDRWY0p6NzdIRlRPbGZlaWI0NkdMQmRXQ0NQeHFG?oc=5"
-    },
-    {
-     "date": "12-14",
      "title": "특징주, 나노신소재-태양광에너지 테마 상승세에 4.93% ↑",
      "source": "매일경제 마켓",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VUjNUaHd2Nno4Smt2a3lGdjlWNmJ4cmNVRFRMRFV0bkMyQWFYSFl5N3hoUldsRUpFa2VQUGdkb3o1aU1qQ2RCXzFmRWl6TjRubFE?oc=5"
+    },
+    {
+     "date": "12-14",
+     "title": "[리포트 브리핑]나노신소재, 'CNT 도전재 성장에 더해지는 태양전지 소재' NR - 상상인증권",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5keTFVNzFwZHpRS2dLUDg2aE96Zng4Q2NJZmNZXzk3TzcwUnhhazRPRTVFaFZZY1g4MnJkdVhiZDRWY0p6NzdIRlRPbGZlaWI0NkdMQmRXQ0NQeHFG?oc=5"
     },
     {
      "date": "12-14",
@@ -14411,7 +14411,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-14 [리포트 브리핑]나노신소재, 'CNT 도전재 성장에 더해지는 태양전지 소재' NR - 상상인증권 / 12-14 특징주, 나노신소재-태양광에너지 테마 상승세에 4.93% ↑ / 12-14 나노신소재 : CNT 도전재 + 태양전지 TCO + 반도체 CMP",
+    "재료": "12-14 특징주, 나노신소재-태양광에너지 테마 상승세에 4.93% ↑ / 12-14 [리포트 브리핑]나노신소재, 'CNT 도전재 성장에 더해지는 태양전지 소재' NR - 상상인증권 / 12-14 나노신소재 : CNT 도전재 + 태양전지 TCO + 반도체 CMP",
     "자금": "외국인 20일 중 10일 순매수, 누적 -31.7억, 당일 -30.7억 · 기관 당일 +58.6억, 누적 +517.5억",
     "위치": "20일선 대비 +15.4%, 거래대금 평소 1.5배, 고가 대비 밀린 마감",
     "up": 50,
@@ -15769,31 +15769,31 @@
     },
     {
      "date": "12-16",
+     "title": "한미사이언스, 2026년 결산 배당기준일 이사회서 결정…2027년 중 공시 예정",
+     "source": "파이낸스투데이",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnU3h5RG0wNDZPaWkzTURmT2pOYUlOLWJ6R2d3Si1fNDJvWGJYM0tIRWVFM3c2dUZmZ3ZXMFBkYWFKemRGU3hzckVMOGFBLVVJQ2RzZ2tLcFAyNWR3SG5fQk9oNkRMNFczSUpybA?oc=5"
+    },
+    {
+     "date": "12-16",
      "title": "한미사이언스 온라인팜, RFID로 의료기기 물류관리 전산화…재고조사 3시간→30분",
      "source": "한국면세뉴스",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6dGE4QmtHRHJQZnoxS2lwYnpZSHJXczU5YnFoazdYY1pKTjA3ZGtlYVFNODJSNnNIRTB0c0hZRXk4Q1lHZ3k1WUN0dFVJQnp6U0xrcnY0RHhUcEZKWEpPY0RqYjdUSHZKRGc?oc=5"
     },
     {
-     "date": "12-16",
-     "title": "한미사이언스, 2026년 결산 배당기준일 이사회서 결정…2027년 중 공시 예정",
-     "source": "파이낸스투데이",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnU3h5RG0wNDZPaWkzTURmT2pOYUlOLWJ6R2d3Si1fNDJvWGJYM0tIRWVFM3c2dUZmZ3ZXMFBkYWFKemRGU3hzckVMOGFBLVVJQ2RzZ2tLcFAyNWR3SG5fQk9oNkRMNFczSUpybA?oc=5"
+     "date": "12-14",
+     "title": "한미사이언스·온라인팜, 한미 자회사 동시 개인정보 유출",
+     "source": "약사공론",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kQ3U2T1ozSUF6VWZSQWxjeEpJUlhYNi1fNFVLT1dOVi1fd3FWZVh1Vlh4SmlCYmRJS0VjVlVqdm0zUUVLVXFEVklteW1zNk5hTmhrZFBqa19vejFicnJHcXJaenBlZGIwc1BUcw?oc=5"
     },
     {
      "date": "12-15",
      "title": "한미약품·한미사이언스, 사이버 공격에 개인정보 유출…주민번호·의료정보까지",
      "source": "메디컬투데이",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRMkZOakRSOXVERXBTa0xsdnFpRThsQm5nNU1uVEZCblZLUl9nVEZoRjRaa1JWSmFWbHVqalVMRjBMc1R6R1E3dVI2c0NRakxTekNGWVR5MDMtUmFlS1phb3ZEM0g4eVBxMlZNUA?oc=5"
-    },
-    {
-     "date": "12-14",
-     "title": "한미사이언스 고객 개인정보 유출…연락처·의사면허번호까지",
-     "source": "서울경제",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjclBUbF83WnZMN2ZrOS1XbG5uSlVjU2haSGt6aHpocThIMUFsMW9PLU9WVVF0dGZmNTFycXViU0NjMHYweDNocVROM2VLLUpGUWfSAVNBVV95cUxONklYUFhGblZvZWtTNi1YUEhCOXZDc3ZBQmlGUXJweXFGamhRdFFDTHU5OW12OVhJRl9EWWE1SWNLMVA0TGhFZlhXQ2wySzMwbnpqbw?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-15 온라인팜도 개인정보 유출…한미사이언스 동일 시스템 / 12-16 한미사이언스 온라인팜, RFID로 의료기기 물류관리 전산화…재고조사 3시간→30분 / 12-16 한미사이언스, 2026년 결산 배당기준일 이사회서 결정…2027년 중 공시 예정",
+    "재료": "12-15 온라인팜도 개인정보 유출…한미사이언스 동일 시스템 / 12-16 한미사이언스, 2026년 결산 배당기준일 이사회서 결정…2027년 중 공시 예정 / 12-16 한미사이언스 온라인팜, RFID로 의료기기 물류관리 전산화…재고조사 3시간→30분",
     "자금": "외국인 20일 중 17일 순매수, 누적 +423.0억, 당일 +15.9억 · 기관 당일 -1.4억, 누적 -165.0억",
     "위치": "20일선 대비 +3.2%, 거래대금 평소 0.6배, 고가 대비 밀린 마감",
     "up": 50,
@@ -17151,15 +17151,15 @@
     },
     {
      "date": "12-16",
-     "title": "한국피아이엠 주가 20% 급등 이유는? 200% 무상증자…신주 받으려면",
-     "source": "톱스타뉴스",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BSkpZTVYyRmpkb2JtUExsNTlvSF9zeXQzQktYQ2lrNWZXR251eU1md0RrOWNPNDRNZ3BSNWE1LXlDN3JkN1lWMkhyWnZOMjlQZ05rbHBJR2JpYnNoM3F0UUptX2ozWTZVYld1eHFaYndvZw?oc=5"
+     "title": "한국피아이엠, 로봇 사업 확대 속 무상증자 추진",
+     "source": "한스경제",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBobkluMG0zSnRUU2NFdlVDbFc0YUcwNEUxQTFfMlNwS2kzQnFwNmFTdF9zcW5QckotU2NIWkdSRHZtSU93X3p3UTh1cUx1X2tQaUZDMXJOMmRWeTNaOUk4eE44M29GZzRGUjZV0gFvQVVfeXFMTTUzMnN6UlczVUJUWkV3a2h2dFpUQmExNEZIT2YtVWFTNWxkMHdEVDZCWGRNVHhyaEYydVB3LWs0bUV6blhOSG1SczZuaUc3TFUtOFZxRTI0RXFZUUVZSjFnWkFJVlhOTGlrMGdxSWdR?oc=5"
     },
     {
      "date": "12-16",
-     "title": "한국피아이엠, 로봇 사업 확대 속 무상증자 추진",
-     "source": "한스경제",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5OVVqWkozeTZuUnR3OENzZ3pLZklZWGFxcXdEZ203OF9lWjVfb0RYdEhRSWNsUHFPR0hBNGVVZDBkT2RRcUlSTElYaTV2S00tdVZGNEJNZ0FiRWQ1c25ELUtUZ1QtVnNWM19mWtIBb0FVX3lxTE01MzJzelJXM1VCVFpFd2todnRaVEJhMTRGSE9mLVVhUzVsZDB3RFQ2QlhkTVR4cmhGMnVQdy1rNG1Fem5YTkhtUnM2bmlHN0xVLThWcUUyNEVxWVFFWUoxZ1pBSVZYTkxpazBncUlnUQ?oc=5"
+     "title": "한국피아이엠, 1주당 2주 배정 200% 무상증자 결정…주주가치 제고",
+     "source": "이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRWEZEVHJaSzNrMmktZXBKNzFKY01lYXp2bDlaZFlvLUx2LTJXYmRmMjQyVW5jLVlaT1VueXh2NGJLSVFwMVpxaGJNLTdLc29Hb2RWZw?oc=5"
     }
    ],
    "scenario": {
@@ -22467,15 +22467,15 @@
     },
     {
      "date": "12-15",
-     "title": "[고래사냥] '웹케시·더즌·한컴'! 내일장 고래 종목은?!",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VUE9VaXpkWFRrdmRoU0pfOUNvUk42M1B1bEx5WHFTT0t0Q3pVaG5adm1zeDZEY2c0UnpLNnpTWTdCRWVHRTRhQ2RFQnk5bHEtdW5xeUdSbHpRSmluYTFNS0JoYkl6a0l30gFuQVVfeXFMTXBCTWo3Nl90bEVERzlJZWhROHRqSXJ1N2E1S24ydlhDOVJRYnNtaXdVS1lzR0RnbmlsWjhZVVRtbl9ZUmF0MXFWTGpEaVhEbjRiSjY1MUFCQl9GWXlRcVpSM3dRNFRSblJaVDhMWFE?oc=5"
-    },
-    {
-     "date": "12-15",
      "title": "한컴, AI 플랫폼 ‘노마디안’ 미국 베타 출시",
      "source": "중앙일보",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6MjV5VVR2YU9qazVYM1ktdjZQQUwzX1hwc1JQbnMtbmMyanQ4X1gxVDZ1YmFZbFBVbnpQeW1MREQzODJQS1o4alkxcEtxUGl1TWVFdjRB?oc=5"
+    },
+    {
+     "date": "12-15",
+     "title": "[고래사냥] '웹케시·더즌·한컴'! 내일장 고래 종목은?!",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VUE9VaXpkWFRrdmRoU0pfOUNvUk42M1B1bEx5WHFTT0t0Q3pVaG5adm1zeDZEY2c0UnpLNnpTWTdCRWVHRTRhQ2RFQnk5bHEtdW5xeUdSbHpRSmluYTFNS0JoYkl6a0l30gFuQVVfeXFMTXBCTWo3Nl90bEVERzlJZWhROHRqSXJ1N2E1S24ydlhDOVJRYnNtaXdVS1lzR0RnbmlsWjhZVVRtbl9ZUmF0MXFWTGpEaVhEbjRiSjY1MUFCQl9GWXlRcVpSM3dRNFRSblJaVDhMWFE?oc=5"
     }
    ],
    "scenario": {
@@ -23159,25 +23159,25 @@
     },
     {
      "date": "12-16",
-     "title": "삼성전자, 생활가전 B2B 전략 결실…美 기업 고객 늘린다",
-     "source": "블로터",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkd0lVZVRLRE85VjNaSGxjWUJHY1ZiT2VZWU5Bb3h4WnJRZjdpcTdPRHc0bllKVW1oWm50ZzEybXo5MDVRaVFucm5KLVFwMDF4YjNYa0tFY2o0ZnBWZml0NUhSTTRyQWww0gFsQVVfeXFMTlhvQWJ3UDlKMTBfdnpJdFlVMWJUTmZ5RWVyZW9lYUtGbVR6ZlJnMmZZZENGc2REaDFlQnl4dTd4RTZ2b2pfOXJ5Y1RMWXdyUkc5UC1OS0N2bjlyOUFZaTE5elBiUWdsd1V3QW5j?oc=5"
+     "title": "삼성전자 DX부문 임원 600명 전원 내년 연봉 동결…“실적 부진 책임 통감”",
+     "source": "경향신문",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Cc0FKT2hSY0Q4YjdzY1hDNHh4TmJnWmFaSmdWTnFjVmpFWjBGQmdyN2RIMlhBV1k3VWZrNnhaSkN4bGxXZHBhZUJqUHUyQkU2aUoxMFVvY2pCd9IBX0FVX3lxTE5MbHBqSXp1UTM1MXBmNGs2U2FxbDhWUjlsUzQ3VG95YU5wWmhTVFBzSm1HQWVwVWZsdXNLdS1EN3dZWTdHUG5QX29ZQXJodVg1dmtnV0Raa3VfdmEyeVZB?oc=5"
     },
     {
      "date": "12-16",
-     "title": "삼성전자 DX부문 임원 600여명 연봉 동결…노태문 \"흑자 전환 최우선",
-     "source": "디지털데일리",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vanliMnAwNUM5Z0JfUFc3Rk43MUs5dHdQLUlUMjVYejBPb2VRVDYyT2FwelRiNmlNNDEzVWZzTXpCamh3S1p5N1JscjVnM042U0dYdnVzUHRLdUViMEI3dUtpeFo?oc=5"
+     "title": "삼성전자 “4F² D램 상용화 열어둬”···SK하이닉스·마이크론과 다른 길",
+     "source": "시사저널e",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FamRxajFfcXlBRGZDYWs2ZjdfcTRCT0Y0Nm4tT21WOXZMNFR5MFI4NDk3RFEwcHg4cTVxaDdhdnUtall0Q3Y1Q0puMzIwby1kNHNYVHRnbGFrcDAtN1V2eHp2SVN3OUF1SWNtRk15MzdLZ9IBdkFVX3lxTE1JZmRNdGl3M0ttQkl1dGpWNE9penRmbWdqYUhxbFR5RzZBdm1LZGlxaDNuSmRKOTlMUy04TUFtMGVvUjkxOThUTWxlRGkwRXpfTENuMV95enRFaWpRQ2RGSzc0WW1YN2RRMmtYTXhUX3JRZEtsdEE?oc=5"
     },
     {
      "date": "12-16",
-     "title": "삼성전자 글로벌 전략회의…완제품 부진 돌파구 찾을까",
-     "source": "매일경제 마켓",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MZkRBekJCTlJRejFUN3pON1hTV2FqZXg0YjVGWWJBQmNsa2pRMFVzOV9acjNMb2JoeXhUVU54R3pxd3l0T3ZTZzJobkZtYjNtbmc?oc=5"
+     "title": "가전·스마트폰 부진 탈출 전략 모색...삼성전자, 글로벌 전략협의회",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFeVhiT2pUcEM4czVFUkktRnVOSmN3d0huSmpTZTlUTnFIWk5EMFdsYUlRamlKWmJCQkJFVWlMRXhTUVdYNHlLbDhhbkR5cnNjNzVWSndtOEs0OWRT?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-16 '연봉 0%' 초강수…삼성전자 임원 600명 결국 결단 내렸다 / 12-16 삼성SDI, 삼성전자 휴머노이드 배터리 '투트랙' 전략 / 12-16 삼성전자, 생활가전 B2B 전략 결실…美 기업 고객 늘린다",
+    "재료": "12-16 '연봉 0%' 초강수…삼성전자 임원 600명 결국 결단 내렸다 / 12-16 삼성SDI, 삼성전자 휴머노이드 배터리 '투트랙' 전략 / 12-16 삼성전자 DX부문 임원 600명 전원 내년 연봉 동결…“실적 부진 책임 통감”",
     "자금": "외국인 20일 중 7일 순매수, 누적 -21,275.5억, 당일 -2,072.8억 · 기관 당일 +1,253.3억, 누적 +6,905.4억",
     "위치": "20일선 대비 -5.4%, 거래대금 평소 0.9배, 고가권 마감",
     "up": 70,
