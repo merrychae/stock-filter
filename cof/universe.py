@@ -59,7 +59,7 @@ def build(panel, ind, secs, day, out_dir, live=False):
                    e1(fl["inst_today"]), e1(fl["inst_cum"])],
             "fs": [round(float(v)) for v in both[t]] if t in both.columns else [],
         }
-    for back in (0, 1, 2):
+    for back in (0, 1, 2, 3):
         try:
             sector_flows(judged, rows, both, panel, day, out_dir, live, back=back)
         except Exception as e:
@@ -74,7 +74,7 @@ def build(panel, ind, secs, day, out_dir, live=False):
 def sector_flows(judged, rows, both, panel, day, out_dir, live=False, back=0, top_sectors=8, per_sector=5):
     """수급 탭: 돈이 몰린 업종(평소보다 늘어난 거래대금)과 업종별 외국인+기관 수급 상위 종목.
 
-    back=0 오늘(장중이면 지금까지) → flows0.json(=flows.json), back=1·2 → 1·2거래일 전 장 마감 기준 flows1/2.json
+    back=0 오늘(장중이면 지금까지) → flows0.json(=flows.json), back=1·2·3 → 그 거래일 전 장 마감 기준 flows1/2/3.json
     """
     from datetime import datetime
     from .data import KST
