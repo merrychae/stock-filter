@@ -399,7 +399,7 @@ function past3Card(tab){
     ${scTable(m.groups)}</div>`;
 }
 /* ── 수급: 돈이 몰리는 업종과 업종별 수급 상위 종목 ───────── */
-let FLW = null;
+let FLW = null, FMODE = "0";  // 수급: 0=현재, 1·2=그 거래일 전
 const won = v => Math.abs(v) >= 10000 ? `${(v / 10000).toFixed(1)}조` : `${Math.round(v).toLocaleString("ko-KR")}억`;
 const sgn = v => (v > 0 ? "+" : v < 0 ? "−" : "") + won(Math.abs(v));
 function flowsFromUni(U){
@@ -417,21 +417,33 @@ function flowsFromUni(U){
   }).sort((a, b) => b.extra - a.extra).slice(0, 8);
   return {date: U.date, live: U.live, generated_at: "", sectors: out};
 }
+const FCACHE = {};
+function fModeBar(){
+  const b = (m, t) => `<button data-m="${m}" class="${FMODE === m ? "on" : ""}">${t}</button>`;
+  return `<div class="hz" id="fmode">${b("2", "2일 전")}${b("1", "1일 전")}${b("0", "현재")}</div>`;
+}
+function bindFMode(){ document.querySelectorAll("#fmode button").forEach(x => x.onclick = () => { FMODE = x.dataset.m; renderFlows(); }); }
 async function renderFlows(){
-  if (!FLW) {
-    $("#list").innerHTML = '<div class="empty">수급 불러오는 중…</div>';
-    FLW = await fetch("data/flows.json?t=" + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null);
-    if (!FLW?.sectors?.length) FLW = flowsFromUni(await loadUni());  // 수급 파일이 아직 없으면 전 종목 요약(마지막 분석 기준)으로 계산
-    if (TAB !== "수급") return;
+  const mode = FMODE;
+  if (!FCACHE[mode]) {
+    $("#list").innerHTML = fModeBar() + '<div class="empty">수급 불러오는 중…</div>';
+    bindFMode();
+    let d = await fetch(`data/flows${mode}.json?t=${Date.now()}`).then(r => r.ok ? r.json() : null).catch(() => null);
+    if (!d?.sectors?.length && mode === "0") d = await fetch("data/flows.json?t=" + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null);
+    if (!d?.sectors?.length && mode === "0") d = flowsFromUni(await loadUni());  // 수급 파일이 아직 없으면 전 종목 요약(마지막 분석 기준)으로 계산
+    FCACHE[mode] = d || {sectors: []};
+    if (TAB !== "수급" || FMODE !== mode) return;
   }
+  FLW = FCACHE[mode];
   const mine = new Set(myWatch());
   const gen = (FLW.generated_at || "").slice(11);
-  $("#list").innerHTML = (FLW.sectors.length ? `<div class="note" style="margin:0 4px 10px;font-size:12px;color:var(--sub)">${FLW.live ? `<b style="color:var(--red)">● 장중</b> ${esc(gen)} 기준 · 외국인+기관은 전일까지` : `${esc(FLW.date.replace(/(\d{4})(\d{2})(\d{2})/, "$1.$2.$3"))} 종가 기준 · 외국인+기관 그날까지`}</div>` : "")
+  const dayLbl = FLW.live ? "전일" : mode === "0" ? "오늘" : "당일";
+  $("#list").innerHTML = fModeBar() + (FLW.sectors.length ? `<div class="note" style="margin:0 4px 10px;font-size:12px;color:var(--sub)">${FLW.live ? `<b style="color:var(--red)">● 장중</b> ${esc(gen)} 기준 · 외국인+기관은 전일까지` : `${esc(FLW.date.replace(/(\d{4})(\d{2})(\d{2})/, "$1.$2.$3"))} 종가 기준 · 외국인+기관 그날까지`}</div>` : "")
     + (FLW.sectors.map((r, k) => `<div class="card">
       <div class="top"><div style="min-width:0">
         <div class="name"><span class="rk">${k + 1}</span>${esc(r.sector)}</div>
         <div class="code">${r.n}종목 · 거래대금 ${won(r.value)}${r.x ? ` (평소의 ${r.x.toFixed(1)}배)` : ""}</div>
-        <div class="code">외국인+기관 5일 <b class="${r.f5 >= 0 ? "pos" : "neg"}">${sgn(r.f5)}</b> · ${FLW.live ? "전일" : "오늘"} ${sgn(r.ft)}</div>
+        <div class="code">외국인+기관 5일 <b class="${r.f5 >= 0 ? "pos" : "neg"}">${sgn(r.f5)}</b> · ${dayLbl} ${sgn(r.ft)}</div>
       </div><div class="px"><div class="chg ${r.extra < 0 ? "dn" : ""}">${sgn(r.extra)}</div><div class="code">평소보다 더 들어온 돈</div>
         <div class="code">평균 <span class="${r.chg >= 0 ? "pos" : "neg"}">${r.chg >= 0 ? "+" : ""}${r.chg.toFixed(1)}%</span></div></div></div>
       <div style="margin-top:8px">${r.stocks.map(x => `<div class="frow">
@@ -439,7 +451,8 @@ async function renderFlows(){
         <span class="${x.g >= 0 ? "pos" : "neg"}">${x.g >= 0 ? "+" : ""}${x.g.toFixed(1)}%</span>
         <span class="f5 ${x.f5 >= 0 ? "pos" : "neg"}">5일 ${sgn(x.f5)}</span>
         <button class="wadd ${mine.has(x.t) ? "on" : ""}" data-t="${esc(x.t)}" title="관심 추가">${mine.has(x.t) ? "✓" : "+"}</button></div>`).join("")}</div>
-    </div>`).join("") || '<div class="empty">수급 데이터가 아직 없어요.<br>다음 분석 뒤에 표시돼요.</div>');
+    </div>`).join("") || `<div class="empty">${mode === "0" ? "수급" : mode + "일 전 수급"} 데이터가 아직 없어요.<br>다음 분석 뒤에 표시돼요.</div>`);
+  bindFMode();
   document.querySelectorAll(".wadd").forEach(b => b.onclick = () => {
     const list = myWatch(), t = b.dataset.t;
     saveWatch(list.includes(t) ? list.filter(x => x !== t) : [...list, t]);
@@ -623,7 +636,7 @@ async function loadData(){
   try {
     const r = await fetch("data/latest.json?t=" + Date.now()); if (!r.ok) throw 0;
     const d = await r.json(); d.stocks = d.stocks.concat(d.watch || []); DATA = d;
-    L3 = {}; FLW = null;  // 3일 전 스윙·수급도 새 데이터 기준으로 다시
+    L3 = {}; FLW = null; for (const k in FCACHE) delete FCACHE[k];  // 3일 전 스윙·수급도 새 데이터 기준으로 다시
     const dt = d.date.replace(/(\d{4})(\d{2})(\d{2})/, "$1.$2.$3");
     const gen = (d.generated_at || "").slice(5).replace("-", ".");
     $("#meta").innerHTML = (d.live
