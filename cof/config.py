@@ -7,12 +7,15 @@ EXCLUDE_NAME_KEYWORDS = ["스팩", "리츠"]
 MAX_FLOW_CANDIDATES = 60    # 수급(외국인·기관)을 조회할 최대 종목 수
 MARKETS = ["KOSPI", "KOSDAQ"]  # 단타·스윙 종목을 고를 시장 (코스피만 보려면 "KOSDAQ" 삭제)
 
-# ── 단타 ─────────────────────────────────────────
-SCALP_TURNOVER_X = 3.0      # 거래대금이 20일 평균의 몇 배 이상
-SCALP_CHG_MIN = 5.0         # 당일 등락률 하한(%)
-SCALP_CHG_MAX = 25.0        # 당일 등락률 상한(%)
+# ── 단타 (피노형: 눌림 뒤 거래대금 실린 반등 양봉) ──────────────
+SCALP_TURNOVER_X = 2.5      # 거래대금이 20일 평균의 몇 배 이상
+SCALP_CHG_MIN = 3.0         # 당일 등락률 하한(%)
+SCALP_CHG_MAX = 15.0        # 당일 등락률 상한(%) — 상한가급 추격은 제외
 SCALP_CLV_MIN = 0.6         # 고가권 마감: (종가-저가)/(고가-저가)
-SCALP_MIN_SCORE = 4         # 5개 조건 중 몇 개 이상이면 단타 후보
+SCALP_PULLBACK = 10.0       # 전날까지 최근 10일 고점보다 몇 % 이상 눌려 있었나
+SCALP_MAX_DISPARITY = 3.0   # 20일선 대비 이 % 이하 (아직 20일선 아래·근처)
+SCALP_HIGH60_GAP = 20.0     # 60일 고점보다 몇 % 이상 아래
+SCALP_MIN_SCORE = 4         # 6개 조건 중 몇 개 이상이면 단타 후보
 
 # ── 스윙 ─────────────────────────────────────────
 SWING_FLOW_DAYS = 20        # 수급 확인 기간(영업일)
