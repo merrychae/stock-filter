@@ -19,7 +19,7 @@ from .data import KST, log
 from .scenario import rule_score
 
 TEST_DAYS = 120
-VERSION = 5
+VERSION = 6
 HORIZONS = (1, 3, 5)
 OUT = os.path.join(os.path.dirname(__file__), "..", "docs", "data", "backtest.json")
 OUT_SIG = os.path.join(os.path.dirname(__file__), "..", "docs", "data", "backtest_signals.json")
@@ -96,7 +96,7 @@ def main():
     signals = []
     for d in test_days:
         k = days.index(d)
-        sub = {key: panel[key].iloc[: k + 1] for key in ("close", "high", "low", "value", "chg")}
+        sub = {key: panel[key].iloc[: k + 1] for key in ("open", "close", "high", "low", "value", "chg") if key in panel}
         ind = engine.indicators(sub)
         cands = engine.prefilter(ind, {})
         flows = {t: stats_from(fmat, imat, t, d) for t in cands}
