@@ -352,7 +352,7 @@ function card(s, rank){
       ${(s.chart || []).length || s.lite || s.reload ? `<div class="chart" data-i="${i}"></div>
       <div class="legend"><span><i style="background:var(--ma5)"></i>5일선</span><span><i style="background:var(--ma20)"></i>20일선</span><span>아래 막대: 거래대금</span>${s.lite ? liteLink(s) : ""}</div>` : ""}
       ${flowSvg(s)}
-      ${s.scalp_checks ? chips("단타 " + s.scalp_score + "/5", s.scalp_checks) : ""}
+      ${s.scalp_checks ? chips("단타 " + s.scalp_score + "/" + Object.keys(s.scalp_checks).length, s.scalp_checks) : ""}
       ${s.swing_checks ? chips("스윙 " + s.swing_score + "/4", s.swing_checks) : ""}
       <div class="nh"><span>뉴스<small class="nt"></small></span><button class="rf" onclick="refreshNews(${i})">↻ 새로고침</button></div>
       <ul class="news">${newsHtml(s.news)}</ul>
@@ -546,7 +546,7 @@ function sparkSvg(sp){
 function liteLink(s){
   return `<a class="lnk" style="margin-left:auto" href="https://m.stock.naver.com/domestic/stock/${esc(s.ticker)}/total" target="_blank" rel="noopener">네이버 ›</a>`;
 }
-const SCALP_KEYS = ["Turnover", "등락률", "고가권 마감", "당일+전일 수급", "테마 동반"], SWING_KEYS = ["순매수일", "누적 양수", "정배열", "이격"];
+const SCALP_KEYS = ["거래대금 급증", "반등 등락률", "양봉 고가권", "눌림 후", "20일선 아래", "고점 대비 낙폭"], SWING_KEYS = ["순매수일", "누적 양수", "정배열", "이격"];
 function liteScenario(s){
   // 서버의 규칙 기반 시나리오(scenario.rule_based)와 같은 문장 (AI 분석은 서버에서 고른 종목만)
   const fl = s.fl; if (!fl) return null;
@@ -573,8 +573,10 @@ function watchItem(t){
     disparity: u.d, scores: {"단타": u.s[0], "스윙": u.s[1]}, passed: u.p || "미통과", type: "관심", lite: true,
     spark: u.sp, fcum: u.f, ftoday: u.ft, news: []};
   if (u.k) {
-    s.scalp_checks = Object.fromEntries(SCALP_KEYS.map((k, n) => [k, u.k[n] === "1"]));
-    s.swing_checks = Object.fromEntries(SWING_KEYS.map((k, n) => [k, u.k[5 + n] === "1"]));
+    const off = u.k.length - SWING_KEYS.length;  // 단타 조건 수 (예전 5개 / 피노형 6개)
+    const sk = off === SCALP_KEYS.length ? SCALP_KEYS : ["Turnover", "등락률", "고가권 마감", "당일+전일 수급", "테마 동반"];
+    s.scalp_checks = Object.fromEntries(sk.map((k, n) => [k, u.k[n] === "1"]));
+    s.swing_checks = Object.fromEntries(SWING_KEYS.map((k, n) => [k, u.k[off + n] === "1"]));
     s.scalp_score = Object.values(s.scalp_checks).filter(Boolean).length;
     s.swing_score = Object.values(s.swing_checks).filter(Boolean).length;
   }
@@ -683,7 +685,7 @@ function renderBT(){
       <div class="hz">${[1,3,5].map(h => `<button data-h="${h}" class="${h===HZ?"on":""}">${h}일 뒤</button>`).join("")}</div>
     </div>
     <div class="card bt"><h3>상승 점수 계산법</h3><div class="note">기본 30점에서 조건 하나당 +10점 (최고 70점). 과거 120거래일 데이터로 정한 규칙이에요.</div>
-      <div class="note"><b>단타</b> · 당일 +12% 이하 · 20일선 대비 +12% 이하 · 기관 20일 중 10일 이상 순매수 · 60일 고점보다 20% 이상 아래</div>
+      <div class="note"><b>단타 (피노형, 10점 + 조건당 10점)</b> · 거래대금 평소 2.5배 이상 · +3~15% 반등 · 양봉 고가권 마감 · 전날까지 10일 고점 대비 10% 이상 눌림 · 20일선 아래·근처(+3% 이하) · 60일 고점보다 20% 이상 아래</div>
       <div class="note" style="margin-bottom:0"><b>스윙</b> · 당일 보합·하락(눌림) · 고가권 마감 아님 · 당일 외국인+기관 추격 매수 적음 · 누적 순매수가 과하지 않음</div></div>
     ${["단타","스윙"].map(t => `<div class="card bt"><h3>${t}</h3>${btTable(BT.groups?.[t])}${verdict(BT.groups?.[t])}</div>`).join("")}
     ${t3 ? `<div class="card bt"><h3>매일 상위 3종목만 샀다면</h3>
