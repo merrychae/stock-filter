@@ -26,8 +26,8 @@ def _x(v, default):
 
 
 def scalp_points(s):
-    """단타 점수 (피노형): 눌려 있던 종목이 거래대금을 실어 양봉으로 반등한 정도. 조건 하나당 +10 (10~70)."""
-    return 10 + 10 * sum(bool(v) for v in (s.get("scalp_checks") or {}).values())
+    """단타 점수 (KAI형): 눌림 뒤 바닥을 지키며 5일선을 되찾는 반등 양봉에 얼마나 가까운가. 7개 조건 하나당 +10 (0~70)."""
+    return 10 * sum(bool(v) for v in (s.get("scalp_checks") or {}).values())
 
 
 def swing_points(s):
