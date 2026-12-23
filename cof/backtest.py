@@ -19,7 +19,7 @@ from .data import KST, log
 from .scenario import rule_score
 
 TEST_DAYS = 120
-VERSION = 3
+VERSION = 4
 HORIZONS = (1, 3, 5)
 OUT = os.path.join(os.path.dirname(__file__), "..", "docs", "data", "backtest.json")
 OUT_SIG = os.path.join(os.path.dirname(__file__), "..", "docs", "data", "backtest_signals.json")
@@ -123,7 +123,8 @@ def main():
                        "cumrel": round(fs["both_cum"] / avgv, 3) if avgv else None,
                        "todayrel": round(fs["both_today"] / p["value"], 3) if p["value"] else None,
                        "val": round(p["value"] / 1e8), "ss": p["scalp_score"], "ws": p["swing_score"],
-                       "theme": p["scalp_checks"]["테마 동반"], "aligned": p["swing_checks"]["정배열"],
+                       "pull": round(p["pullback"], 2) if p.get("pullback") is not None else None,
+                       "aligned": p["swing_checks"]["정배열"],
                    }}
             for h in HORIZONS:
                 c0, c1 = close.iloc[k].get(t), close.iloc[k + h].get(t)
@@ -160,7 +161,7 @@ def main():
         "generated_at": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
         "period": [test_days[0], test_days[-1]],
         "test_days": len(test_days),
-        "note": "신호일 종가 매수 가정, 수수료·세금 제외. 점수 규칙은 이 기간 데이터로 정했으므로 실제 성과는 이보다 낮을 수 있음.",
+        "note": "신호일 종가 매수 가정, 수수료·세금 제외. 단타는 피노형(눌림 뒤 거래대금 반등 양봉) 규칙, 스윙 점수는 이 기간 데이터로 정한 규칙이라 실제 성과는 이보다 낮을 수 있음.",
         "groups": groups,
         "top3_daily": summarize(top3),
         "recent": [{k: v for k, v in s.items() if k != "x"} for s in signals if s["date"] >= test_days[-5]],
