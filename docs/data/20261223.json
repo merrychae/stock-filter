@@ -1,6 +1,6 @@
 {
  "date": "20261223",
- "generated_at": "2026-12-24 06:34",
+ "generated_at": "2026-12-24 06:56",
  "live": false,
  "criteria": {
   "단타": "KAI형 · 10일 고점 대비 10% 눌림 뒤 +2~10% 반등 양봉 · 고가권 마감 · 5일선 회복 · 저점 지지 · 20일선 아래 (5/7 이상)",
@@ -3454,9 +3454,9 @@
     },
     {
      "date": "12-23",
-     "title": "한화시스템, 방위사업청에 1653억 규모 레이저대공무기 Block-I 추가물량 양산",
-     "source": "FA저널",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PWmRzelJqQXhPWUxwTnBKZkpicEZkaTJrOXJXV2Y4XzBRWlZFYVhfaURNRjZfUFY2RFkxaFRXcWo5bkpYSjNmSGh0T19kbXFmZFMtdzhvME1JcjVaNi1EdHk1RFVMY19VVk5Z?oc=5"
+     "title": "한화시스템, 레이저 대공무기 '천광' 추가 양산 계약…1653억원 규모",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sT1JRN2RCOGUwcG1mUEx5bzRUSTVkR1czRDdkWXIxb1dQYmkyMm50X3g2ekYzWHd6OVBRSTN5UTNxckF1ZEdUc3lnZDhkM1ZrbmZUNG9UOVNzQQ?oc=5"
     }
    ],
    "scenario": {
@@ -4816,7 +4816,7 @@
     },
     {
      "date": "12-23",
-     "title": "해운업종 매수세 유입…HMM·팬오션·대한해운 동반 '벳노래'",
+     "title": "해운업종 매수세 유입…HMM·팬오션·대한해운 동반 '뱃노래'",
      "source": "핀포인트뉴스",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sVzFULXFVU3FhUUl6eEN3TnluYUJLSllhOVpCZWNBQkVWT1JBZ3VzdUxRWkFoTlZSS1c4YkJvUUFqejJCN0RwTWJBelZOU0owU1cyU2twZGgzNlhIUTYtSFBMNUgycHFpc01DaHhpclUzUDTSAXdBVV95cUxPa0RCX0pwbnQ0Y1J5aU51cVBQZnpkRTJndF9xR2NHaXVOaXBnTHB4aWNxOGl0R0hBOXRqZjlCVXdqUWp6WTJ4TkJ1ckJjT04yZS11Ul9FSTJmdU9WUktxazl0MWYzSnJDVkZmWHRWdEdOQXFpa3k5NA?oc=5"
     },
@@ -4834,7 +4834,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-23 흥아해운, 내년 1월 4일 본사 부산 이전...팬오션부산빌딩에서 새로운 도약 다짐 / 12-23 해운업종 매수세 유입…HMM·팬오션·대한해운 동반 '벳노래' / 12-22 부두마다 선박 적체 심화?... HMM·팬오션 몸값 치솟는다",
+    "재료": "12-23 흥아해운, 내년 1월 4일 본사 부산 이전...팬오션부산빌딩에서 새로운 도약 다짐 / 12-23 해운업종 매수세 유입…HMM·팬오션·대한해운 동반 '뱃노래' / 12-22 부두마다 선박 적체 심화?... HMM·팬오션 몸값 치솟는다",
     "자금": "외국인 20일 중 18일 순매수, 누적 +211.9억, 당일 +8.8억 · 기관 당일 +9.3억, 누적 -136.5억",
     "위치": "20일선 대비 +1.7%, 거래대금 평소 0.8배, 고가권 마감",
     "up": 70,
@@ -5510,6 +5510,12 @@
     },
     {
      "date": "12-23",
+     "title": "롯데쇼핑 '엘.아너스 클럽' 2회차에 제타 쿠폰 추가···28일까지 매수해야 혜택",
+     "source": "그린포스트코리아",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TUTNKa3d5TDlod3dxSXZETkJaMzk3MlA2dmF6SGdJb3plQjJXcnNfbndSLWg1NzF6MmJJQTBiYks1QUFrZWpiMTl0Vmo1dk50cDE4R0tWcHBTeGxoZnNTcGRSMmthTncyeUdWSnZIVUtwdXdtaHfSAXpBVV95cUxPY2xTbFBqYjBWajlFNjFRU1hDaHFPZl85NUVRVWVZVVVqM3lvOXU5YnFPeWdrTlVzV0ZvOGZsUXV3NzBUSW1kaWtFdmJtY25haUk5WWhyS25CYTRGYXllWk9RWENGb0RzMEZBUjRWbzNLV29SN09pNWx0dw?oc=5"
+    },
+    {
+     "date": "12-23",
      "title": "롯데쇼핑, 주주 우대 멤버십 확대…‘롯데마트 제타’ 혜택 추가",
      "source": "주간한국",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vZVFldnFYT1JTMDhNdE5Pc3JYanJMRzlxdUJhMHJ5Tjk3VGktUEdJeXRVOHQ4Sk84RTNzcHk0VHFOVGp4eGpobWk4VjBOQ0lPWHR2M2RIMjBIUzc0bGlsM3BCdWZhZElOS2tJazcxMU7SAXRBVV95cUxPeVRDMkFtVVkzSGpGQkpsTm9ST2ZqODhtSnFDajJBZXNrVEVxSlZBb1h4NlR6czZmSzdPQ0ExVkhWUDk1MlJHRS1ZbmxzMXFLOGdqSlVoZERVUzhlOGJnRDJuWW5sbE8tajFLSGxYYkpHbUo1Zg?oc=5"
@@ -5519,16 +5525,10 @@
      "title": "롯데쇼핑,‘엘.아너스 클럽’ 혜택 확대···롯데마트 제타 할인 추가",
      "source": "CNB뉴스",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11dWVnc2lMNU54b0gxdVQzd3gxWFctM3hIMGRKUWxzc0ZNb3VCWVptMXY1eWh5dlRpS1NzTjhUb0RJWVpHNXpIYWZqYWFpLXdrOHNNSTdDZW1DX05XU1ZsRXB1WjlXaWs5QjRz?oc=5"
-    },
-    {
-     "date": "12-23",
-     "title": "롯데쇼핑, 주주 멤버십 ‘엘.아너스 클럽’ 혜택 확대",
-     "source": "메트로신문",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSRjY4MlYxMlB2TkVGNjAtSC1aQ3JCaVQySnp3aXA5UHpISlhkVkVFSVIyYUk3ZXJOdE9UWERMTnJsWGxZcjJBOW5fXzhZT1B1SkZUY2I0eXlyNlVsUWZJOQ?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-23 주주를 고객으로…롯데쇼핑, 주식 보유량 따라 쿠폰·백화점 라운지 이용권 제공 / 12-23 배당 넘어 장보기 할인까지…롯데쇼핑, 주주 우대 멤버십 확대 / 12-23 롯데쇼핑, 주주 우대 멤버십 확대…‘롯데마트 제타’ 혜택 추가",
+    "재료": "12-23 주주를 고객으로…롯데쇼핑, 주식 보유량 따라 쿠폰·백화점 라운지 이용권 제공 / 12-23 배당 넘어 장보기 할인까지…롯데쇼핑, 주주 우대 멤버십 확대 / 12-23 롯데쇼핑 '엘.아너스 클럽' 2회차에 제타 쿠폰 추가···28일까지 매수해야 혜택",
     "자금": "외국인 20일 중 12일 순매수, 누적 -40.5억, 당일 +20.2억 · 기관 당일 -1.0억, 누적 -210.2억",
     "위치": "20일선 대비 -2.2%, 거래대금 평소 0.8배, 고가권 마감",
     "up": 70,
@@ -7577,9 +7577,16 @@
      "i": -33.4
     }
    ],
-   "news": [],
+   "news": [
+    {
+     "date": "12-22",
+     "title": "에이치브이엠(295310)밀릴때마다 물량 모아둘 기회로 보이며 이후 전망 및 대응전략.",
+     "source": "ThinkPool",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ra2I2NldtaERveHZPRnFTemNiekRyeUtBSnpqRlUtMU91WVpsZVNtRVNBSHNyRjE5WWtjUmZ1MnowZEdqVjF6Q3hjeTQzZjNiUzBqRzdaYll1aDll?oc=5"
+    }
+   ],
    "scenario": {
-    "재료": "직접 재료 기사 없음",
+    "재료": "12-22 에이치브이엠(295310)밀릴때마다 물량 모아둘 기회로 보이며 이후 전망 및 대응전략.",
     "자금": "외국인 20일 중 8일 순매수, 누적 -73.8억, 당일 +21.3억 · 기관 당일 -33.4억, 누적 +256.3억",
     "위치": "20일선 대비 +10.0%, 거래대금 평소 1.2배, 고가 대비 밀린 마감",
     "up": 60,
@@ -9643,6 +9650,12 @@
     },
     {
      "date": "12-23",
+     "title": "[Biz 포커스] 삼양식품, 중국 자싱공장 준공…연간 라면 11억개 생산",
+     "source": "뉴시안",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6a2J5d1NlQm56dFhZZmp4VWswdUhkQzNRSkllWWJzRmJTRUJxSXlMMU1DSFY5X0YzTlpWX1NXalRpOVVneTNEVDV1MVAwT1FBY0RjNmIzTjFHc0ozTHdmdVZBbGNkeGhoOWRrbw?oc=5"
+    },
+    {
+     "date": "12-23",
      "title": "삼양식품, 중국 자싱에 첫 해외공장 준공…연 최대 11억개 생산",
      "source": "연합뉴스",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1COVZScEtseHZJcnRQQUoyeS1jcDBJOGdvYURGV0pLSWRSNmVXXy1FQS1GQVJ0U1Jsd2hVa0Y2Mk9Hd0hBY0hkbVZIb2RhS2NMNFJSUDRZdWpoYnfSAWBBVV95cUxPeWNZNndIUFZkMlZwdTNWVDhzUTNvaFJ5aG8tV2c3bEN4OHlTZmpJc0JLSDBpSUczYWNpR2ktRVNBMlU3aEZDTHVaTGMtek1acHEyeXBwWllMdFl4WFlyOUo?oc=5"
@@ -9652,16 +9665,10 @@
      "title": "삼양식품, 중국서 '불닭' 직접 만든다…현지 공장 준공",
      "source": "비즈워치",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xNU9maEltVzF0cjJ1ZnUwMVNiUmxtd05iSlg4bXVJREx5TjNiclFmUU1jRWI2d0Y4ZDM2Y0R5TFBvaEYxQnQtOWFlb2FPZVpaekpCdGhWU25XdW1kOFBQSUZzT2FhMlJnd1E0bw?oc=5"
-    },
-    {
-     "date": "12-23",
-     "title": "불닭볶음면 맛·품질 그대로…삼양식품, 중국 현지 생산 시작",
-     "source": "뉴스티앤티",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fSER2dkg5aEJHSDVJQkNQWnV0LV9kcFpxcTlOM0x3c0EwSEc3ZXcxbWpBc3dHazZVNVFNZ1B1MlRWSjJvQlpvN0pMY1ZjRVl3RUxYS3lPYjNfX1dZRVRjRWJlWDdILWZ3V0E?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-23 삼양식품, 中서 불닭 만든다…\"美·유럽 수출 여력 확대\" / 12-23 ‘불닭’ 11억개 중국서 만든다…삼양식품, 中 자싱공장 준공 / 12-23 삼양식품, 중국 자싱에 첫 해외공장 준공…연 최대 11억개 생산",
+    "재료": "12-23 삼양식품, 中서 불닭 만든다…\"美·유럽 수출 여력 확대\" / 12-23 ‘불닭’ 11억개 중국서 만든다…삼양식품, 中 자싱공장 준공 / 12-23 [Biz 포커스] 삼양식품, 중국 자싱공장 준공…연간 라면 11억개 생산",
     "자금": "외국인 20일 중 11일 순매수, 누적 +582.9억, 당일 +43.9억 · 기관 당일 +5.1억, 누적 -1,437.1억",
     "위치": "20일선 대비 -7.2%, 거래대금 평소 0.9배, 고가 대비 밀린 마감",
     "up": 50,
@@ -11037,15 +11044,15 @@
     },
     {
      "date": "12-23",
-     "title": "LG전자, 3분기 글로벌 올레드 TV 점유율 52.5% … 4분기 연속 상승",
-     "source": "뉴데일리 경제",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KbWYzbjdWeDFpRUZoQVdmR1ZjdkhmQUZ3ZnpFOU9jQzgtMUg2Wjh3TWxmSzk1MDJUQV9OZDVaSzBucjAxQWkzZ0MtNjVrZjNISFlka2Q4cEdnNHhMS05ac29ELS0tNTlWWFFKR2hIQkFsTFpMaHk4MWJKbw?oc=5"
+     "title": "빅테크가 줄 서서 사가는 AI기판 ... 삼성전기·LG이노텍 주목할 이유",
+     "source": "매일경제",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qdXh3c1VSaDJfVGVxTlAyQTZtTW5aeXZZTlRtdHk5OXdncGlxdTJkU2poMXpvM3ZHTl9aQ1VNa3dHMVNqaHVhTk5SdHlSdw?oc=5"
     },
     {
      "date": "12-23",
-     "title": "누가 더 쓸만할까… 삼성·LG 로봇, CES서 맞대결",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2RW92Qkt4WVEtYnZWcHNrODhpYnBfMy1TRVV3ZTBXaXNtVDZCcy1KMXZKdVVyUEtCaVNIM2dMYkNLTlN4Z1RqOVEtRlE4bmpoTzRmOE9GZ2FhaTFmZGZ1TVZrR09tb1h3bkh2V9IBckFVX3lxTE9JY2Z4a25KYnlIckFHaXFZUC1JRy1ycV94aGZ4S2Q3SGd6SkNiV1I1aEdXMFdxd2g3c3FaN0VRTms0RG1GTEpDaThMN3IxUDEzWlhUVWU4MHBYQnpodDN4c1FvNGxBQmVUOVpWdFJEZWVZdw?oc=5"
+     "title": "LG전자, 3분기 글로벌 올레드 TV 점유율 52.5% … 4분기 연속 상승",
+     "source": "뉴데일리 경제",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KbWYzbjdWeDFpRUZoQVdmR1ZjdkhmQUZ3ZnpFOU9jQzgtMUg2Wjh3TWxmSzk1MDJUQV9OZDVaSzBucjAxQWkzZ0MtNjVrZjNISFlka2Q4cEdnNHhMS05ac29ELS0tNTlWWFFKR2hIQkFsTFpMaHk4MWJKbw?oc=5"
     }
    ],
    "scenario": {
@@ -13771,15 +13778,15 @@
    "news": [
     {
      "date": "12-23",
-     "title": "[헬로스톡] 12/23 주목할 종목 : CJ대한통운·오리온·고려아연·포스코인터내셔널",
-     "source": "헬로티",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40Um1lT25CYnpsWWp6bDBFMzgyVlFOSGRvZmNvNTRKcktKRkcwQ2hVX2JfbTN6U3R0clVCZThlVkFrNVhibl9XR25yRlpTZ0gxY3RENUd3LUl0M2dLUmpB?oc=5"
-    },
-    {
-     "date": "12-23",
      "title": "MP머터리얼즈·USA레어어스 강세… 유니온·고려아연도 관심 가져라",
      "source": "핀포인트뉴스",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zQ2dDUGRjRmdKMWREZ3BXRW1fSlU5N09VcWZpVmV0S1JlbUZqa0lGamFGQ3NwNkdSUl8zSmdSUHZHaWh6R2M5b1pIcmpQTkpqaE1EMkRRdjd6N1Z1ZHdGS0cxcjM2M3RDZWt6azEwOWNSdlnSAXdBVV95cUxQNmt0eG42cEcyUEdhN0YyaG9PaktpN1QyZlQxdWdxSmxFeGd3QWdRVDBTc0t2aUhVSFkycVZiYmczdm1UWlNUaHVNWUtfWHVDWjd1cHhYVGJQeEItT2NGWUpTVzI4ZnJaYlVmRlpUalE5Vi14WjhxYw?oc=5"
+    },
+    {
+     "date": "12-23",
+     "title": "[헬로스톡] 12/23 주목할 종목 : CJ대한통운·오리온·고려아연·포스코인터내셔널",
+     "source": "헬로티",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40Um1lT25CYnpsWWp6bDBFMzgyVlFOSGRvZmNvNTRKcktKRkcwQ2hVX2JfbTN6U3R0clVCZThlVkFrNVhibl9XR25yRlpTZ0gxY3RENUd3LUl0M2dLUmpB?oc=5"
     },
     {
      "date": "12-23",
@@ -13801,7 +13808,7 @@
     }
    ],
    "scenario": {
-    "재료": "12-23 [헬로스톡] 12/23 주목할 종목 : CJ대한통운·오리온·고려아연·포스코인터내셔널 / 12-23 MP머터리얼즈·USA레어어스 강세… 유니온·고려아연도 관심 가져라 / 12-23 고려아연, ‘희소금속’ 가격 프리미엄 누린다…장기 수요 확보",
+    "재료": "12-23 MP머터리얼즈·USA레어어스 강세… 유니온·고려아연도 관심 가져라 / 12-23 [헬로스톡] 12/23 주목할 종목 : CJ대한통운·오리온·고려아연·포스코인터내셔널 / 12-23 고려아연, ‘희소금속’ 가격 프리미엄 누린다…장기 수요 확보",
     "자금": "외국인 20일 중 5일 순매수, 누적 -598.8억, 당일 -165.9억 · 기관 당일 +224.0억, 누적 +1,019.8억",
     "위치": "20일선 대비 +14.6%, 거래대금 평소 3.7배, 고가 대비 밀린 마감",
     "up": 40,
@@ -17265,9 +17272,9 @@
     },
     {
      "date": "12-23",
-     "title": "삼성물산·GS건설, 공간-핀테크 융합과 20년 사회공헌 가치 확장",
-     "source": "라이센스뉴스",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Fek5Vdl9nUTRwMUoxWjdfbmhoWGRkYkgtVzJHc0EtQWdXUVM2by0zWVJHSUs5d0ZGQmtFQ2R6Yzhrc0JDTU85Z2R1S0s2TTVDTkRlUk1lSG5XMUEta3k1YldYUFllaFhNYy1N?oc=5"
+     "title": "GS건설, '사회공헌 20주년 기념 음악회' 성료…아이들과 이웃 위한 따뜻한 나눔 실천",
+     "source": "비즈월드",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qMEN2VWk2V0s5YmtZUVBUaDBNd2JWM3NnblBzUmNfY0dCbURlUF90d2phcFNFR3BPYVo2TFhWSlc3OHgyTjJEVlpRbzNrV2dVRDNESXhITXdBSXdqT3ZSclRLWU4zTHpfaGc?oc=5"
     }
    ],
    "scenario": {
@@ -18605,15 +18612,15 @@
    "news": [
     {
      "date": "12-23",
-     "title": "28일까지 사야 받는다…삼성전자 결산배당 ’주당 6270원’ 전망, 지금 주가는 적정할까",
-     "source": "Investing.com 한국어",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBNXNWR2tKN2o1MTIzdkdXeEpVRXlqQnV3SS1hX2VLWm5kZDBwemlqRkN2TWVzTWYtVzhJeTRhclBMTzZPcDZhR3BKWVJuUThlS0c5ZGR4dGZrc3FmUU9Uc1NmcUFfQWxsbW4wZEd3SFQ?oc=5"
-    },
-    {
-     "date": "12-23",
      "title": "[뉴스줌인]삼성전자, 새해 영업이익 목표 580조 배경은...'메모리 장기 공급으로 안정적 수익'",
      "source": "전자신문",
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xcXlfYVkzdGlERmlxNVVub2U2WEtpNjU0VGFBaEdDYWhXWVN6am9KU3FyMGtFNjlWX3VOcnYxaF9sRENUcloxa0VfTDlZUQ?oc=5"
+    },
+    {
+     "date": "12-23",
+     "title": "코스피 5200선인데 내년 1만까지 간다고?…삼성전자·SK하이닉스에 달렸다",
+     "source": "데일리25",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uYkRob2JTZ0Jmb25kVGNpQm56WlREVkdhWlpQX3NRRlpfTVhfdTNjdUxxQWY3WFhIX1hObmxNSXZNUFJmRXE0TzZ4R1Y0aFE5YTR2OXc2c1pYS1JScDBsSEliRWxlbTZiblE2akxR?oc=5"
     },
     {
      "date": "12-23",
@@ -18628,14 +18635,14 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhYVBSYkJVVE02aWplM1RJMFQwNzJ5Mm1hNW9pTVdvSjg3ODJYNDJlMzZLSk1OTEliTmJoektPYmRrYWpGRFoxd3hHdWNCY096SGJYdy1lcTRfQdIBX0FVX3lxTE8wQ3ZPVjFGSkdhRlI1ekJ6MkZLdlBsbnpfMmNFdm9mblB1akR6dFNmbFBlMVhjVWFxQlAwaTE5MHpGTGJlUW9pMTg1aEJfRmR1cXB4bk50NnlPV0ZBNmpB?oc=5"
     },
     {
-     "date": "12-23",
-     "title": "[증시 PICK] 삼성전자 배당금 11배 뛸 전망…같은 돈 투자해도 더 많이 받는 주식 있다",
-     "source": "데일리25",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oSVVYM0FCdmlBeEdPbTJhMjByRWFsd19kYWRfN2F3NVp0NXZUQk5pRmtlekNWZF9qT0w4Sk1JcTJIMk8zZEdBb1huNk1MN3NtS1dHWGIzenViYnJGcUZHdkpVVzg5YWs0X0ZXeXBn?oc=5"
+     "date": "12-22",
+     "title": "삼성전자 하반기 성과급, 메모리 100%…모바일·TV는 25%(종합)",
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoaXJMTEoyOXZRZlg2U3FHWWtBVXZkcHdwSThUQ2lvZU93UG9jQ0M2SU02eEdBaTB1ZzV0OWpNWUY0Z0pXX3FXQ2w3LWwtWXdPQUxwendXdWhXclHSAWBBVV95cUxOdFh5ZnNSZW42OFJxaUFvTVF4bnN1eGUzc3FaMWVacDYyUU1NcVk2SDYzQ1U3Q25OQi1uekIxT0ZrVUlFSGVSWGVjYzh2VG5uX3NZNUV2RnVXMEV0WWFQbzg?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-23 28일까지 사야 받는다…삼성전자 결산배당 ’주당 6270원’ 전망, 지금 주가는 적정할까 / 12-23 [뉴스줌인]삼성전자, 새해 영업이익 목표 580조 배경은...'메모리 장기 공급으로 안정적 수익' / 12-23 삼성전자, 스마트빌딩 설계·인증 묶어 B2B 공략",
+    "재료": "12-23 [뉴스줌인]삼성전자, 새해 영업이익 목표 580조 배경은...'메모리 장기 공급으로 안정적 수익' / 12-23 코스피 5200선인데 내년 1만까지 간다고?…삼성전자·SK하이닉스에 달렸다 / 12-23 삼성전자, 스마트빌딩 설계·인증 묶어 B2B 공략",
     "자금": "외국인 20일 중 7일 순매수, 누적 -20,821.9억, 당일 +1,692.9억 · 기관 당일 +2,420.6억, 누적 +20,235.8억",
     "위치": "20일선 대비 -1.3%, 거래대금 평소 0.9배, 고가 대비 밀린 마감",
     "up": 50,
@@ -19324,9 +19331,9 @@
     },
     {
      "date": "12-23",
-     "title": "SK하이닉스, 강남 신사옥 매입…삼성전자와 이웃사촌",
-     "source": "뉴스톱",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sYkZENnNXVXZzal8wUjBNY0tKUXRuMmhra3ZUME4zbmp5ZXA0N1NIcEVRMmF0T3AwcTNBQlRvUmNjSU15WjhSaTF3cUhKaTRPTmdudkxVWjRtbmJveUE?oc=5"
+     "title": "[경제 PICK] 삼성전자·SK하이닉스 10조원 가까이 던진 외국인…14거래일 만에 돌아왔다",
+     "source": "데일리25",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NNDhkM0UteW15c3lra05NUDAweDVwTGFYQ3FvV0xxa2hUYTRiME9BaEtZcGtIc1RVSUZWdmtndExqcHFUYVRTYUs1OWMyRGlWcHJkc0RqQzJ2ellIc2JwSEJsajhQclNBM19VX19B?oc=5"
     }
    ],
    "scenario": {
@@ -19995,12 +20002,6 @@
    "news": [
     {
      "date": "12-23",
-     "title": "빅테크가 줄 서서 사가는 AI기판 ... 삼성전기·LG이노텍 주목할 이유",
-     "source": "매일경제",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qdXh3c1VSaDJfVGVxTlAyQTZtTW5aeXZZTlRtdHk5OXdncGlxdTJkU2poMXpvM3ZHTl9aQ1VNa3dHMVNqaHVhTk5SdHlSdw?oc=5"
-    },
-    {
-     "date": "12-23",
      "title": "[AI 시대, 부품사의 도약上] 공장 짓는 돈까지 대는 빅테크…‘귀한 몸’ 된 삼성전기",
      "source": "투데이신문",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12cFFZbjNjSk1hREkweDJ5S0RwQ2lEYW9RVTBoMU1vbV9MaG1mNU1uOWpzeHZvZ25UMTE5QmFURVBpSkxJQ0ttb1ZTcG1lMl91X1RFYXZ6QjFFVnBFNkZCOFRjRWlJa1BjTG5F0gFvQVVfeXFMTVFOSWt0Y09jS3JuOVFUWHVnbzVZaDZqb3VhOWc3MEl0MzVBcUdiTmE2RTdkSXVXcnlCVW5OY1YwM1FmUnNjMlEyMUUwcUtOUEt4d1JDWGl3TnhkZFJFRWdJYUFEbjFGMENPdzkzN2Rz?oc=5"
@@ -20018,14 +20019,20 @@
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WbmFGbzV3WExRQUlIZUhta0VNNTBURzJiQ1N0empWSGNEdVRKN09UQXVMQi1feFBSVEcyalFUYVRTQWJxTGJ6dU5mZlFlZk94R1A2Q2IweVlDNzRSYXlmc2t1amJuR3Z2QTdQWE5BZkYtOVk?oc=5"
     },
     {
+     "date": "12-23",
+     "title": "빅테크가 줄 서서 사가는 AI기판 ... 삼성전기·LG이노텍 주목할 이유",
+     "source": "mkbn.mk.co.kr",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GVnBpdXRPUTVSdFdMTGNOZC1oWHVnWUtpZmtTTU1VVnN2ZEE2NEZDTWFxdV9SWUZqVzJyeHctamtteUlOaXpjRy1YXzdZM3M?oc=5"
+    },
+    {
      "date": "12-22",
-     "title": "\"카메라 부진 메우는 AI\" 삼성전기, 연간 영업익 2조 넘길까",
-     "source": "비즈워치",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SR2FqaEltcWN6V0hfYVR3OFBzMFg2cm5jNndDeVRxbmVLWkkxN3loZTQ5TURraWZldmN6eVV4b0dhMmdvSWM3VEY4LU85NDhXMWVXTmgtRENoR2tlZC1nRDZiaG9OSzJ6dVQ1eg?oc=5"
+     "title": "AI 흐름 올라탄 삼성전기·LG이노텍, 지난해보다 2배 벌었다",
+     "source": "전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoT1ZuVHdEN3ltWEN2UmJqZ1pRb0JBZ0RVcnFKRzNreDYxVll4QkxiUThBQnVOd3BlWDBYUmw5YVVqNWdnZFcwSjdiNHZSQQ?oc=5"
     }
    ],
    "scenario": {
-    "재료": "12-23 빅테크가 줄 서서 사가는 AI기판 ... 삼성전기·LG이노텍 주목할 이유 / 12-23 [AI 시대, 부품사의 도약上] 공장 짓는 돈까지 대는 빅테크…‘귀한 몸’ 된 삼성전기 / 12-23 '남의 집 잔치'였던 성과급···삼성전기·SDI의 달라진 연말",
+    "재료": "12-23 [AI 시대, 부품사의 도약上] 공장 짓는 돈까지 대는 빅테크…‘귀한 몸’ 된 삼성전기 / 12-23 '남의 집 잔치'였던 성과급···삼성전기·SDI의 달라진 연말 / 12-23 삼성전기 '중-일 갈등' 기회 삼나, 장덕현 'MLCC 세계 1위' 일본기업 희토류 리스크 공략한다",
     "자금": "외국인 20일 중 11일 순매수, 누적 +3,053.4억, 당일 -292.1억 · 기관 당일 -348.4억, 누적 +4,341.0억",
     "위치": "20일선 대비 -1.3%, 거래대금 평소 0.6배, 고가 대비 밀린 마감",
     "up": 70,
