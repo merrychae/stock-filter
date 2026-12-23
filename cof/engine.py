@@ -35,6 +35,7 @@ def indicators(panel):
         "open": opn.loc[today],
         "prev_close": close.iloc[-2] if len(close) > 1 else close.loc[today],
         "max10": close.iloc[-11:-1].max() if len(close) > 1 else close.loc[today],  # 전날까지 10일 종가 고점
+        "low5": low.iloc[-6:-1].min() if len(low) > 1 else low.loc[today],           # 전날까지 5일 최저가
     })
     df = df.apply(pd.to_numeric, errors="coerce").astype(float)  # 빈 값은 NaN으로 통일
     rng = (df["high"] - df["low"]).replace(0, np.nan)
@@ -51,11 +52,16 @@ def prefilter(ind, names):
     """수급을 조회할 후보를 거래대금 기준으로 줄인다."""
     ok = ind[(ind["value"] >= C.MIN_VALUE_WON) & (ind["close"] > 0)]
     ok = ok[[not any(k in names.get(t, "") for k in C.EXCLUDE_NAME_KEYWORDS) for t in ok.index]]
-    scalp = ok[(ok["turnover_x"] >= C.SCALP_TURNOVER_X * 0.8) & (ok["chg"] >= C.SCALP_CHG_MIN * 0.8)
-               & (ok["chg"] <= C.SCALP_CHG_MAX) & ok["bull"]]
+    scalp = ok[(ok["turnover_x"] >= C.SCALP_MIN_TURNOVER) & (ok["chg"] >= C.SCALP_CHG_MIN * 0.8)
+               & (ok["chg"] <= C.SCALP_CHG_MAX) & ok["bull"]].copy()
+    # KAI형 조건을 미리 세어서 많이 맞는 종목부터 (수급 조회 수 제한 때문)
+    hi60 = (scalp["close"] / scalp["high60"] - 1) * 100
+    scalp["pre"] = ((scalp["pullback"] <= -C.SCALP_PULLBACK).astype(int) + (scalp["clv"] >= C.SCALP_CLV_MIN).astype(int)
+                    + (scalp["close"] > scalp["ma5"]).astype(int) + (scalp["low"] >= scalp["low5"] * (1 - C.SCALP_LOW_HOLD / 100)).astype(int)
+                    + (scalp["disparity"] <= C.SCALP_MAX_DISPARITY).astype(int) + (hi60 <= -C.SCALP_HIGH60_GAP).astype(int))
     swing = ok[ok["aligned"] & (ok["disparity"] >= C.SWING_MIN_DISPARITY)
                & (ok["disparity"] <= C.SWING_MAX_DISPARITY)]
-    scalp = scalp.sort_values("turnover_x", ascending=False)
+    scalp = scalp.sort_values(["pre", "value"], ascending=False)
     swing = swing.sort_values("value", ascending=False)
     picked = list(scalp.index[: C.MAX_FLOW_CANDIDATES // 2])
     for t in swing.index:
@@ -105,11 +111,12 @@ def judge(ind, flows, sectors, force=False):
             continue
         sec = sectors.get(t, {}).get("sector", "")
         hi60 = (r["close"] / r["high60"] - 1) * 100 if r["high60"] else 0
-        scalp = {  # 피노형: 눌림 → 거래대금 실린 반등 양봉
-            "거래대금 급증": bool(r["turnover_x"] >= C.SCALP_TURNOVER_X),
-            "반등 등락률": bool(C.SCALP_CHG_MIN <= r["chg"] <= C.SCALP_CHG_MAX),
-            "양봉 고가권": bool(r["bull"] and r["clv"] >= C.SCALP_CLV_MIN),
+        scalp = {  # KAI형: 2주 눌림 → 바닥 지키며 5일선 되찾는 반등 양봉
             "눌림 후": bool(_f(r["pullback"]) is not None and r["pullback"] <= -C.SCALP_PULLBACK),
+            "반등 양봉": bool(r["bull"] and C.SCALP_CHG_MIN <= r["chg"] <= C.SCALP_CHG_MAX),
+            "고가권 마감": bool(r["clv"] >= C.SCALP_CLV_MIN),
+            "5일선 회복": bool(_f(r["ma5"]) is not None and r["close"] > r["ma5"]),
+            "저점 지지": bool(_f(r["low5"]) is not None and r["low"] >= r["low5"] * (1 - C.SCALP_LOW_HOLD / 100)),
             "20일선 아래": bool(r["disparity"] <= C.SCALP_MAX_DISPARITY),
             "고점 대비 낙폭": bool(hi60 <= -C.SCALP_HIGH60_GAP),
         }
@@ -121,7 +128,8 @@ def judge(ind, flows, sectors, force=False):
             "이격": bool(C.SWING_MIN_DISPARITY <= r["disparity"] <= C.SWING_MAX_DISPARITY),
         }
         s_score, w_score = sum(scalp.values()), sum(swing.values())
-        is_scalp = scalp["거래대금 급증"] and scalp["반등 등락률"] and bool(r["bull"]) and s_score >= C.SCALP_MIN_SCORE
+        is_scalp = (scalp["반등 양봉"] and scalp["눌림 후"] and s_score >= C.SCALP_MIN_SCORE
+                    and (r["turnover_x"] or 0) >= C.SCALP_MIN_TURNOVER)
         is_swing = all(swing.values())
         if not (is_scalp or is_swing or force):
             continue
