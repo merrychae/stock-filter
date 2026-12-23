@@ -115,8 +115,8 @@ def main():
         "generated_at": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
         "live": live,  # 장중 잠정 결과 여부 (수급은 전일까지 반영)
         "criteria": {
-            "단타": f"피노형 · 10일 고점 대비 {C.SCALP_PULLBACK:g}% 눌림 뒤 거래대금 x{C.SCALP_TURNOVER_X:g} · "
-                   f"+{C.SCALP_CHG_MIN:g}~{C.SCALP_CHG_MAX:g}% 양봉 고가권 · 20일선 아래 ({C.SCALP_MIN_SCORE}/6 이상)",
+            "단타": f"KAI형 · 10일 고점 대비 {C.SCALP_PULLBACK:g}% 눌림 뒤 +{C.SCALP_CHG_MIN:g}~{C.SCALP_CHG_MAX:g}% 반등 양봉 · "
+                   f"고가권 마감 · 5일선 회복 · 저점 지지 · 20일선 아래 ({C.SCALP_MIN_SCORE}/7 이상)",
             "스윙": f"순매수일 {int(C.SWING_BUY_DAY_RATIO * 100)}% · 누적 양수 · 정배열 · "
                    f"이격 {C.SWING_MIN_DISPARITY:g}~{C.SWING_MAX_DISPARITY:g}%",
         },
