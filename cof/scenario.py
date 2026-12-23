@@ -26,14 +26,8 @@ def _x(v, default):
 
 
 def scalp_points(s):
-    """단타 점수 (120거래일 검증으로 정한 규칙): 덜 오르고, 덜 이격되고, 기관이 꾸준히 산 종목이 나았다."""
-    f = s["flow"]
-    hi60 = (s["close"] / s["high60"] - 1) * 100 if s.get("high60") else 0
-    return (30
-            + 10 * (_x(s["chg"], 99) <= 12)          # 당일 +12% 이하 (과열 아님)
-            + 10 * (_x(s["disparity"], 99) <= 12)    # 20일선 대비 +12% 이하
-            + 10 * (f["inst_buy_days"] >= 10)        # 기관 20일 중 10일 이상 순매수
-            + 10 * (hi60 <= -20))                    # 60일 고점보다 20% 이상 아래
+    """단타 점수 (피노형): 눌려 있던 종목이 거래대금을 실어 양봉으로 반등한 정도. 조건 하나당 +10 (10~70)."""
+    return 10 + 10 * sum(bool(v) for v in (s.get("scalp_checks") or {}).values())
 
 
 def swing_points(s):
