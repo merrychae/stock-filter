@@ -19,7 +19,7 @@ from .data import KST, log
 from .scenario import rule_score
 
 TEST_DAYS = 120
-VERSION = 6
+VERSION = 7
 HORIZONS = (1, 3, 5)
 OUT = os.path.join(os.path.dirname(__file__), "..", "docs", "data", "backtest.json")
 OUT_SIG = os.path.join(os.path.dirname(__file__), "..", "docs", "data", "backtest_signals.json")
@@ -161,7 +161,7 @@ def main():
         "generated_at": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
         "period": [test_days[0], test_days[-1]],
         "test_days": len(test_days),
-        "note": "신호일 종가 매수 가정, 수수료·세금 제외. 단타는 KAI형(눌림 뒤 바닥 지지·5일선 회복 반등 양봉) 규칙, 스윙 점수는 이 기간 데이터로 정한 규칙이라 실제 성과는 이보다 낮을 수 있음.",
+        "note": "신호일 종가 매수 가정, 수수료·세금 제외. 점수 규칙은 이 기간 데이터로 정했으므로 실제 성과는 이보다 낮을 수 있음.",
         "groups": groups,
         "top3_daily": summarize(top3),
         "recent": [{k: v for k, v in s.items() if k != "x"} for s in signals if s["date"] >= test_days[-5]],
